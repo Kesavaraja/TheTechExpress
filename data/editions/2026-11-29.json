@@ -1,0 +1,566 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T08:38:45.752Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3743,
+    "published": 57,
+    "sources": 20,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+    "publishedAt": "2026-11-29T08:30:58.000Z",
+    "source": "SecurityWeek",
+    "region": "North America",
+    "desk": "DevOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "asyncio Queue Worker Pools in Python: Backpressure, Errors and Shutdown",
+          "url": "https://dev.to/dmaxdev/asyncio-queue-worker-pools-in-python-backpressure-errors-and-shutdown-13di",
+          "summary": "TL;DR For a big batch of I/O jobs, start a fixed number of workers that pull from an asyncio.Queue(maxsize=...) inside a TaskGroup. Don't wrap every job in its own task. On 100,000 simulated network calls, gather() created 100,000 tasks and the process…",
+          "publishedAt": "2026-11-29T08:31:09.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Designing Consistent API Error Responses in Laravel",
+          "url": "https://dev.to/sanratul/designing-consistent-api-error-responses-in-laravel-4g55",
+          "summary": "Why predictable error structures matter more than returning the right HTTP status code. An API can return the correct HTTP status code and still be difficult to integrate with. Imagine consuming an API where one endpoint returns: { \"message\": \"Validation…",
+          "publishedAt": "2026-11-29T08:30:19.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+          "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during…",
+          "publishedAt": "2026-11-29T08:08:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "summary": "",
+          "publishedAt": "2026-11-29T01:14:32.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "This new sports app is designed specifically for women’s sports",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+          "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+          "publishedAt": "2026-11-28T16:43:39.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to…",
+          "publishedAt": "2026-11-28T16:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "url": "https://thenewstack.io/karpathy-claude-code-map/",
+          "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared…",
+          "publishedAt": "2026-11-28T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "summary": "",
+          "publishedAt": "2026-11-28T10:37:40.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How Bengaluru’s cosmopolitan nature connects art markets across regions, themes and genres",
+          "url": "https://yourstory.com/2026/11/bengaluru-art-exhibition-creativity-photography",
+          "summary": "In this photo essay, we feature more highlights from the Namma Art Bengaluru festival, as well as curator insights.",
+          "publishedAt": "2026-11-28T04:14:41.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "RBI Clubs 25 Card Payment Circulars Into A Single Framework",
+          "url": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
+          "summary": "The Reserve Bank of India (RBI) has clubbed 25 existing circulars, governing debit, credit and prepaid card transactions, under a…",
+          "publishedAt": "2026-11-27T20:31:12.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "AWS Nitro Sandboxes give AI agents a place to run",
+          "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
+          "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack.",
+          "publishedAt": "2026-11-27T19:16:41.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+          "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar…",
+          "publishedAt": "2026-11-27T14:36:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
+          "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
+          "summary": "A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added…",
+          "publishedAt": "2026-11-28T14:40:58.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Testing"
+        },
+        {
+          "title": "Supercoin’s Gideon Greaves sees a business in moving money without dollars",
+          "url": "https://techcabal.com/2026/11/27/supercoin-gideon-greaves-payment-strategy/",
+          "summary": "The commercial test is whether Supercoin can trade enough rand and shillings to give payment companies a better rate and deliver the money as quickly as their existing providers.",
+          "publishedAt": "2026-11-27T11:14:31.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "Indie web browser Ladybird enters alpha testing",
+          "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
+          "summary": "Upstart engine gets downloadable macOS and Linux builds, but no security guarantees",
+          "publishedAt": "2026-11-26T18:15:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Test Automation Days, Hilversum, Netherlands, March 3-4 2027",
+          "url": "https://www.softwaretestingmagazine.com/conferences/test-automation-day/",
+          "summary": "Test Automation Day is a multitracks software testing conference organized for software testers and IT professionals in the Netherlands. It features talks and workshops by international speakers focused on Test Automation. The Test Automation Day…",
+          "publishedAt": "2026-11-26T05:00:26.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Visualize Test Coverage & Prioritization with Quality Criteria",
+          "url": "https://www.softwaretestingmagazine.com/videos/visualize-test-coverage-prioritization-with-quality-criteria/",
+          "summary": "In software development, organizations often prioritize functional testing while overlooking critical quality dimensions like usability, installability or maintainability, creating blind spots that risk product success. As a test manager, the presenter has…",
+          "publishedAt": "2026-11-25T15:28:12.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
+          "url": "https://testguild.com/podcast/a613-donovan/",
+          "summary": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on […]",
+          "publishedAt": "2026-11-24T21:17:30.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Prompt Injection Fixes Need Regression Tests",
+          "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
+          "summary": "",
+          "publishedAt": "2026-11-24T16:24:41.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "How to Test Applications Under Poor Network Conditions with Bean Network Tester",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-to-test-applications-under-poor-network-conditions-with-bean-network-tester/",
+          "summary": "What happens when the application we’re testing suddenly encounters poor network conditions? Limited download/upload speeds, a sudden loss of connection, blocked connections, high ping and jitter, or something else? Will the famous “It works on my machine”…",
+          "publishedAt": "2026-11-23T17:32:56.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Code coverage uploads now flag invalid report formats",
+          "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
+          "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the… The post Code coverage uploads now flag invalid report formats appeared…",
+          "publishedAt": "2026-11-23T15:28:36.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "url": "https://github.com/Zabaca/peat",
+          "summary": "",
+          "publishedAt": "2026-11-28T22:39:20.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+          "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+          "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack.",
+          "publishedAt": "2026-11-28T20:51:19.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "What’s next for Kalyan Krishnamurthy after Flipkart? 5 possible paths",
+          "url": "https://yourstory.com/2026/11/whats-next-for-kalyan-krishnamurthy-after-flipkart-5-possible-paths",
+          "summary": "From building a startup and backing founders to running another company, joining a board or advising the government, Kalyan Krishnamurthy has several paths open after nearly a decade at Flipkart’s helm.",
+          "publishedAt": "2026-11-27T12:36:08.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
+          "summary": "Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia",
+          "publishedAt": "2026-11-27T11:32:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "AWS adds virtual iPhones to its cloud",
+          "url": "https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457",
+          "summary": "Emulating Android, too, but offers just two handsets and one tablet",
+          "publishedAt": "2026-11-27T05:13:32.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
+          "url": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
+          "summary": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
+          "publishedAt": "2026-11-25T19:49:25.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+          "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+          "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
+          "publishedAt": "2026-11-25T18:22:38.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Prove your AI agent guardrails work",
+          "url": "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/",
+          "summary": "Coding agents can reach more than their task needs. See how Docker AI Governance controls network, filesystem, credential, and MCP access, then test it.",
+          "publishedAt": "2026-11-25T16:57:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+          "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+          "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
+          "publishedAt": "2026-11-25T16:47:14.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
+          "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
+          "publishedAt": "2026-11-25T14:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+          "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+          "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+          "publishedAt": "2026-11-24T22:05:34.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Hacker Laws",
+          "url": "https://github.com/dwmkerr/hacker-laws",
+          "summary": "",
+          "publishedAt": "2026-11-29T03:42:13.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+          "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+          "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?…",
+          "publishedAt": "2026-11-28T17:00:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Pensions and benefits services still down after 'cyber incident'",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+          "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+          "publishedAt": "2026-11-28T16:01:09.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "publishedAt": "2026-11-28T11:35:34.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+          "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and…",
+          "publishedAt": "2026-11-28T07:57:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+          "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+          "publishedAt": "2026-11-28T01:30:50.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+          "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+          "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+          "publishedAt": "2026-11-27T15:27:20.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+          "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+          "publishedAt": "2026-11-27T14:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+          "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+          "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New…",
+          "publishedAt": "2026-11-27T11:00:00.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "British social security system techies yank services offline following 'cyber incident'",
+          "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+          "summary": "Pensioners assured their funds will arrive as normal",
+          "publishedAt": "2026-11-27T10:01:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "100,000 Potentially Impacted by Colorado Data Breach",
+          "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+          "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
+          "publishedAt": "2026-11-27T09:30:54.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Sandboxes, secure inference, and keeping agents from going rogue",
+          "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/",
+          "summary": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
+          "publishedAt": "2026-11-27T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Skillware v0.6.3: Tamper-Evident Audit Trails, Multi-Jurisdiction Tax Forms, Bundle Integrity & Agent Micropayments",
+          "url": "https://dev.to/arpa/skillware-v063-tamper-evident-audit-trails-multi-jurisdiction-tax-forms-bundle-integrity--5a3b",
+          "summary": "When AI agents move from chat demos to real operations, say filling tax forms, running corporate due diligence, signing bounded micropayments, or executing local workflows, the hard part is rarely the LLM prompt, but most likely everything around it…",
+          "publishedAt": "2026-11-29T08:31:12.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Week in the lab: CSS learns to roll dice",
+          "url": "https://dev.to/richicodes/week-in-the-lab-css-learns-to-roll-dice-52be",
+          "summary": "This note has an interactive demo. Try it in the original This was the week CSS learned to roll dice. On November 24 Firefox 161 shipped the random() function, which picks a random value within a range, optionally in steps. According to MDN's compatibility…",
+          "publishedAt": "2026-11-29T08:30:41.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
+          "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+          "summary": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart’s headquarters in Bentonville in Arkansas for what should have been…",
+          "publishedAt": "2026-11-29T05:30:38.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Almost every great Black Friday deal is still available",
+          "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+          "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had…",
+          "publishedAt": "2026-11-29T00:29:18.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Indian Startup IPO Tracker 2026",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "publishedAt": "2026-11-29T00:22:54.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "publishedAt": "2026-11-28T22:28:01.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot…",
+          "publishedAt": "2026-11-28T21:15:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "publishedAt": "2026-11-28T20:45:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "A tech girlie’s Black Friday guide to fabulous nails",
+          "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+          "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays…",
+          "publishedAt": "2026-11-28T20:15:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "People are pissed about Shrek 5’s new look",
+          "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+          "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post…",
+          "publishedAt": "2026-11-28T20:04:57.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "publishedAt": "2026-11-28T17:46:47.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 Cr claims",
+          "url": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims",
+          "summary": "The logistics company alleges it identified certain losses after acquiring Ecom Express in July 2025 and has sought indemnification from the sellers British International Investment PLC, Warburg Pincus affiliate Eaglebay Investment Ltd, and PG Esmeralda…",
+          "publishedAt": "2026-11-28T16:18:20.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
