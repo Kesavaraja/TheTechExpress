@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Tech Express — Sunday, 29 November 2026</title>
-<meta name="description" content="The Tech Express, Sunday, 29 November 2026: 57 stories from 20 technology wires, filed under Development, Testing, DevOps and DevSecOps.">
+<title>The Tech Express — Monday, 30 November 2026</title>
+<meta name="description" content="The Tech Express, Monday, 30 November 2026: 58 stories from 20 technology wires, filed under Development, Testing, DevOps and DevSecOps.">
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,9 +13,9 @@
 
 <header class="masthead">
   <div class="ear">
-    <span>Vol. I · No. 30</span>
-    <span class="ear-date">Sunday, 29 November 2026</span>
-    <span>Final edition · 08:38 UTC</span>
+    <span>Vol. I · No. 31</span>
+    <span class="ear-date">Monday, 30 November 2026</span>
+    <span>Final edition · 07:58 UTC</span>
   </div>
   <h1 class="wordmark">The Tech Express</h1>
   <p class="tagline">All the code that&rsquo;s fit to ship</p>
@@ -33,22 +33,22 @@
 <main id="main">
   <div class="front">
     <article class="lead">
-        <p class="kicker">DevOps desk</p>
-        <h2 class="lead-title"><a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/" target="_blank" rel="noopener noreferrer">Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h2>
-        <p class="standfirst">The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.</p>
-        <p class="byline"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T08:30:58.000Z">08:30 UTC</time></p>
+        <p class="kicker">Development desk</p>
+        <h2 class="lead-title"><a href="https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h2>
+        <p class="standfirst">Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch()…</p>
+        <p class="byline"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T06:46:00.000Z">06:46 UTC</time></p>
       </article>
     <aside class="ledger" aria-label="In this edition">
       <h2 class="ledger-title">Inside</h2>
       <ul class="ledger-list">
-          <li><a href="#development"><span>Development</span><span class="n">12</span></a></li>
-          <li><a href="#testing"><span>Testing</span><span class="n">9</span></a></li>
-          <li><a href="#devops"><span>DevOps</span><span class="n">11</span></a></li>
+          <li><a href="#development"><span>Development</span><span class="n">11</span></a></li>
+          <li><a href="#testing"><span>Testing</span><span class="n">10</span></a></li>
+          <li><a href="#devops"><span>DevOps</span><span class="n">12</span></a></li>
           <li><a href="#devsecops"><span>DevSecOps</span><span class="n">12</span></a></li>
           <li><a href="#etc"><span>Etc</span><span class="n">12</span></a></li>
       </ul>
       <dl class="ledger-stats">
-        <div><dt>Stories</dt><dd>57</dd></div>
+        <div><dt>Stories</dt><dd>58</dd></div>
         <div><dt>Wires</dt><dd>20</dd></div>
         <div><dt>Regions</dt><dd>5</dd></div>
       </dl>
@@ -58,27 +58,47 @@
 
   <div class="desks">
     <section class="desk" id="development">
-      <h2 class="desk-title"><span>Development</span><span class="count">12</span></h2>
+      <h2 class="desk-title"><span>Development</span><span class="count">11</span></h2>
       <ol class="stories">
       <li class="story">
-        <h3 class="story-title"><a href="https://dev.to/dmaxdev/asyncio-queue-worker-pools-in-python-backpressure-errors-and-shutdown-13di" target="_blank" rel="noopener noreferrer">asyncio Queue Worker Pools in Python: Backpressure, Errors and Shutdown<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">TL;DR For a big batch of I/O jobs, start a fixed number of workers that pull from an asyncio.Queue(maxsize=...) inside a TaskGroup. Don't wrap every job in its own task. On 100,000 simulated network calls, gather() created 100,000 tasks and the process…</p>
-        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:31:09.000Z">08:31 UTC</time></p>
+        <h3 class="story-title"><a href="https://dev.to/ivan_sushkov/7-223-orbital-launches-from-one-tsv-what-69-years-of-gcat-data-look-like-27o7" target="_blank" rel="noopener noreferrer">7 223 orbital launches from one TSV: what 69 years of GCAT data look like<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A note for developers: GCAT's launch list is one TSV of 76 041 rows, and a small parser keeps only the rows whose launch code starts with O, unchanged. The counts in this article come from that file. The data is CC BY 4.0, the code is MIT. The launch…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T07:53:35.000Z">07:53 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://dev.to/sanratul/designing-consistent-api-error-responses-in-laravel-4g55" target="_blank" rel="noopener noreferrer">Designing Consistent API Error Responses in Laravel<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Why predictable error structures matter more than returning the right HTTP status code. An API can return the correct HTTP status code and still be difficult to integrate with. Imagine consuming an API where one endpoint returns: { &quot;message&quot;: &quot;Validation…</p>
-        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:30:19.000Z">08:30 UTC</time></p>
+        <h3 class="story-title"><a href="https://dev.to/adityareddy_dev/why-lcp-was-noisy-on-gitlab-repository-pages-and-what-i-built-instead-4m75" target="_blank" rel="noopener noreferrer">Why LCP Was Noisy on GitLab Repository Pages (and What I Built Instead)<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">I started poking around GitLab's frontend performance issues back on November 3, mostly because web performance is what I spend my day job thinking about anyway. Looked through epic &amp;3284 first, which says around 52% of the JavaScript shipped on every…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T07:52:31.000Z">07:52 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254" target="_blank" rel="noopener noreferrer">Microsoft binning Telnet client in future Windows release<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Cisco also losing enthusiasm for internet legend John Postel’s unencrypted remote access protocol</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-30T05:26:40.000Z">05:26 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/" target="_blank" rel="noopener noreferrer">Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Accel-backed vibe coding startup Rocket will shut down operations on December 31 following the collapse of a proposed funding round…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T05:13:10.000Z">05:13 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener noreferrer">Self-hosted software development factory<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T23:36:19.000Z">29 Nov · 23:36 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener noreferrer">Nearly 2B credentials exposed in a publicly accessible database<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T17:26:09.000Z">29 Nov · 17:26 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener noreferrer">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T17:12:02.000Z">29 Nov · 17:12 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Pinecone Introduces Open Source Vector Search Extension for PostgreSQL<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         <p class="story-dek">Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during…</p>
-        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:08:00.000Z">08:08 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://adamgreenough.net/blog/wordpress-php-versions/" target="_blank" rel="noopener noreferrer">Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That's EOL by Jan<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        
-        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T01:14:32.000Z">01:14 UTC</time></p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:08:00.000Z">29 Nov · 08:08 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/" target="_blank" rel="noopener noreferrer">This new sports app is designed specifically for women’s sports<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
@@ -95,50 +115,25 @@
         <p class="story-dek">Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared…</p>
         <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T15:30:00.000Z">28 Nov · 15:30 UTC</time></p>
       </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener noreferrer">Does Task Framing Change How Claude Code Works? A Preliminary Study<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        
-        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-28T10:37:40.000Z">28 Nov · 10:37 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://yourstory.com/2026/11/bengaluru-art-exhibition-creativity-photography" target="_blank" rel="noopener noreferrer">How Bengaluru’s cosmopolitan nature connects art markets across regions, themes and genres<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">In this photo essay, we feature more highlights from the Namma Art Bengaluru festival, as well as curator insights.</p>
-        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-28T04:14:41.000Z">28 Nov · 04:14 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/" target="_blank" rel="noopener noreferrer">RBI Clubs 25 Card Payment Circulars Into A Single Framework<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">The Reserve Bank of India (RBI) has clubbed 25 existing circulars, governing debit, credit and prepaid card transactions, under a…</p>
-        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-27T20:31:12.000Z">27 Nov · 20:31 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://thenewstack.io/aws-nitro-sandboxes-agents/" target="_blank" rel="noopener noreferrer">AWS Nitro Sandboxes give AI agents a place to run<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack.</p>
-        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-27T19:16:41.000Z">27 Nov · 19:16 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar…</p>
-        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-27T14:36:00.000Z">27 Nov · 14:36 UTC</time></p>
-      </li>
       </ol>
     </section>
     <section class="desk" id="testing">
-      <h2 class="desk-title"><span>Testing</span><span class="count">9</span></h2>
+      <h2 class="desk-title"><span>Testing</span><span class="count">10</span></h2>
       <ol class="stories">
       <li class="story">
-        <h3 class="story-title"><a href="https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/" target="_blank" rel="noopener noreferrer">Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added…</p>
-        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-28T14:40:58.000Z">28 Nov · 14:40 UTC</time></p>
+        <h3 class="story-title"><a href="https://dev.to/reelboop/check-a-vertical-video-export-with-ffmpeg-and-ffprobe-1n36" target="_blank" rel="noopener noreferrer">Check a vertical video export with FFmpeg and ffprobe<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A vertical video can look fine in a player and still have the wrong stored dimensions, a rotation tag or the wrong frame rate. Here is a short FFmpeg check you can run locally before sending a cut for review. Make a known-good test clip This uses a…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T07:53:26.000Z">07:53 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv" target="_blank" rel="noopener noreferrer">Astrobase Space Technologies raises $75M in Series A led by Peak XV<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T05:06:28.000Z">05:06 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://techcabal.com/2026/11/27/supercoin-gideon-greaves-payment-strategy/" target="_blank" rel="noopener noreferrer">Supercoin’s Gideon Greaves sees a business in moving money without dollars<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         <p class="story-dek">The commercial test is whether Supercoin can trade enough rand and shillings to give payment companies a better rate and deliver the money as quickly as their existing providers.</p>
         <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-11-27T11:14:31.000Z">27 Nov · 11:14 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914" target="_blank" rel="noopener noreferrer">Indie web browser Ladybird enters alpha testing<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Upstart engine gets downloadable macOS and Linux builds, but no security guarantees</p>
-        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-26T18:15:00.000Z">26 Nov · 18:15 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://www.softwaretestingmagazine.com/conferences/test-automation-day/" target="_blank" rel="noopener noreferrer">Test Automation Days, Hilversum, Netherlands, March 3-4 2027<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
@@ -166,6 +161,11 @@
         <p class="story-meta"><span class="wire">Software Testing Magazine</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-23T17:32:56.000Z">23 Nov · 17:32 UTC</time></p>
       </li>
       <li class="story">
+        <h3 class="story-title"><a href="https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes" target="_blank" rel="noopener noreferrer">AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.</p>
+        <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-23T16:17:21.000Z">23 Nov · 16:17 UTC</time></p>
+      </li>
+      <li class="story">
         <h3 class="story-title"><a href="https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats" target="_blank" rel="noopener noreferrer">Code coverage uploads now flag invalid report formats<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         <p class="story-dek">The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the… The post Code coverage uploads now flag invalid report formats appeared…</p>
         <p class="story-meta"><span class="wire">GitHub Changelog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-23T15:28:36.000Z">23 Nov · 15:28 UTC</time></p>
@@ -173,32 +173,37 @@
       </ol>
     </section>
     <section class="desk" id="devops">
-      <h2 class="desk-title"><span>DevOps</span><span class="count">11</span></h2>
+      <h2 class="desk-title"><span>DevOps</span><span class="count">12</span></h2>
       <ol class="stories">
       <li class="story">
-        <h3 class="story-title"><a href="https://github.com/Zabaca/peat" target="_blank" rel="noopener noreferrer">Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        
-        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-28T22:39:20.000Z">28 Nov · 22:39 UTC</time></p>
+        <h3 class="story-title"><a href="https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/" target="_blank" rel="noopener noreferrer">AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">INFRAGORA has signed a preliminary agreement with Lagos Free Zone to develop an AI-ready data centre campus as part of AFRIDATA’s proposed $650 million–$1 billion investment in Nigeria’s digital infrastructure. The project targets 100MW of computing and…</p>
+        <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-11-30T07:56:24.000Z">07:56 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://dev.to/toolpotion/agents-vs-automation-pick-rails-before-you-pick-a-model-gf6" target="_blank" rel="noopener noreferrer">Agents vs Automation: Pick Rails Before You Pick a Model<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Most teams do not have an &quot;agent problem.&quot; They have eight copy-paste jobs between systems, a backlog of brittle Zapier zaps, and a demo that made agents look inevitable. This post is for the engineer or ops lead who has to choose what to build next…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T07:53:01.000Z">07:53 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/" target="_blank" rel="noopener noreferrer">The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Vodacom's plan to build data centres in Kenya has a demand problem.</p>
+        <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-11-29T14:19:48.000Z">29 Nov · 14:19 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-" target="_blank" rel="noopener noreferrer">Kolkata records 50% rise in data centre pipeline<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The number of proposed data centre facilities in Kolkata increased to three in Q3 2026 from two in 2025.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-29T12:13:02.000Z">29 Nov · 12:13 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/" target="_blank" rel="noopener noreferrer">Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.</p>
+        <p class="story-meta"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T08:30:58.000Z">29 Nov · 08:30 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/" target="_blank" rel="noopener noreferrer">CloudBolt wants to show which Kubernetes pods run up the GPU bill<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         <p class="story-dek">A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack.</p>
         <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T20:51:19.000Z">28 Nov · 20:51 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://yourstory.com/2026/11/whats-next-for-kalyan-krishnamurthy-after-flipkart-5-possible-paths" target="_blank" rel="noopener noreferrer">What’s next for Kalyan Krishnamurthy after Flipkart? 5 possible paths<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">From building a startup and backing founders to running another company, joining a board or advising the government, Kalyan Krishnamurthy has several paths open after nearly a decade at Flipkart’s helm.</p>
-        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-27T12:36:08.000Z">27 Nov · 12:36 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120" target="_blank" rel="noopener noreferrer">Europe's AI sovereignty push: Lots of cloud, not much silver lining<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia</p>
-        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-27T11:32:00.000Z">27 Nov · 11:32 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457" target="_blank" rel="noopener noreferrer">AWS adds virtual iPhones to its cloud<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Emulating Android, too, but offers just two handsets and one tablet</p>
-        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-27T05:13:32.000Z">27 Nov · 05:13 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/" target="_blank" rel="noopener noreferrer">How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
@@ -236,9 +241,34 @@
       <h2 class="desk-title"><span>DevSecOps</span><span class="count">12</span></h2>
       <ol class="stories">
       <li class="story">
-        <h3 class="story-title"><a href="https://github.com/dwmkerr/hacker-laws" target="_blank" rel="noopener noreferrer">Hacker Laws<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <h3 class="story-title"><a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener noreferrer">Post-quantum encryption adoption<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         
-        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T03:42:13.000Z">03:42 UTC</time></p>
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T23:31:48.000Z">29 Nov · 23:31 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener noreferrer">The best Cyber Monday deals you can already shop<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has…</p>
+        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T22:21:43.000Z">29 Nov · 22:21 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theverge.com/tech/1045947/runescape-breach" target="_blank" rel="noopener noreferrer">RuneScape breached, dev says change your password ASAP<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator…</p>
+        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T20:02:26.000Z">29 Nov · 20:02 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale" target="_blank" rel="noopener noreferrer">Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for…</p>
+        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T20:00:00.000Z">29 Nov · 20:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026" target="_blank" rel="noopener noreferrer">These are some of our favorite Cyber Monday deals under $100<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve…</p>
+        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T19:48:46.000Z">29 Nov · 19:48 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://thenewstack.io/attribute-aws-ai-spend/" target="_blank" rel="noopener noreferrer">Three AI agents share one IAM role. Which one ran up the bill?<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack.</p>
+        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T16:00:00.000Z">29 Nov · 16:00 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://thenewstack.io/cisa-kev-vulnerability-exposure/" target="_blank" rel="noopener noreferrer">CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
@@ -251,14 +281,14 @@
         <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-28T16:01:09.000Z">28 Nov · 16:01 UTC</time></p>
       </li>
       <li class="story">
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/" target="_blank" rel="noopener noreferrer">Sakana AI’s CEO says its homegrown models are about more than Japan’s national security<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T14:00:00.000Z">28 Nov · 14:00 UTC</time></p>
+      </li>
+      <li class="story">
         <h3 class="story-title"><a href="https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">OpenAI counter-sues Apple over alleged theft of trade secrets<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
         <p class="story-dek">The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.</p>
         <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-28T11:35:34.000Z">28 Nov · 11:35 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and…</p>
-        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-28T07:57:00.000Z">28 Nov · 07:57 UTC</time></p>
       </li>
       <li class="story">
         <h3 class="story-title"><a href="https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">How gamers are using AI and leaked files to clone Grand Theft Auto 6<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
@@ -270,95 +300,70 @@
         <p class="story-dek">The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.</p>
         <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-27T15:27:20.000Z">27 Nov · 15:27 UTC</time></p>
       </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc" target="_blank" rel="noopener noreferrer">'God Mode' Flaws Could Wreak Border-Control Havoc<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.</p>
-        <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-27T14:00:00.000Z">27 Nov · 14:00 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/" target="_blank" rel="noopener noreferrer">In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New…</p>
-        <p class="story-meta"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-27T11:00:00.000Z">27 Nov · 11:00 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522" target="_blank" rel="noopener noreferrer">British social security system techies yank services offline following 'cyber incident'<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Pensioners assured their funds will arrive as normal</p>
-        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-27T10:01:00.000Z">27 Nov · 10:01 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/" target="_blank" rel="noopener noreferrer">100,000 Potentially Impacted by Colorado Data Breach<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.</p>
-        <p class="story-meta"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-27T09:30:54.000Z">27 Nov · 09:30 UTC</time></p>
-      </li>
-      <li class="story">
-        <h3 class="story-title"><a href="https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/" target="_blank" rel="noopener noreferrer">Sandboxes, secure inference, and keeping agents from going rogue<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.</p>
-        <p class="story-meta"><span class="wire">Stack Overflow Blog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-27T08:40:00.000Z">27 Nov · 08:40 UTC</time></p>
-      </li>
       </ol>
     </section>
     <section class="desk" id="etc">
       <h2 class="desk-title"><span>Etc</span><span class="count">12</span></h2>
       <ol class="stories">
       <li class="story">
-        <h3 class="story-title"><a href="https://dev.to/arpa/skillware-v063-tamper-evident-audit-trails-multi-jurisdiction-tax-forms-bundle-integrity--5a3b" target="_blank" rel="noopener noreferrer">Skillware v0.6.3: Tamper-Evident Audit Trails, Multi-Jurisdiction Tax Forms, Bundle Integrity &amp; Agent Micropayments<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">When AI agents move from chat demos to real operations, say filling tax forms, running corporate due diligence, signing bounded micropayments, or executing local workflows, the hard part is rarely the LLM prompt, but most likely everything around it…</p>
-        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:31:12.000Z">08:31 UTC</time></p>
+        <h3 class="story-title"><a href="https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital" target="_blank" rel="noopener noreferrer">Physical AI startup Ripik.ai raises $14M led by Gaja Capital<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Ripik.ai will use the fresh capital to strengthen its proprietary Vision AI models, extend the platform beyond vision into a comprehensive Asset Command Center spanning digital twins and robotics, and expand its customer base across India and international…</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T07:09:46.000Z">07:09 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://dev.to/richicodes/week-in-the-lab-css-learns-to-roll-dice-52be" target="_blank" rel="noopener noreferrer">Week in the lab: CSS learns to roll dice<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">This note has an interactive demo. Try it in the original This was the week CSS learned to roll dice. On November 24 Firefox 161 shipped the random() function, which picks a random value within a range, optionally in steps. According to MDN's compatibility…</p>
-        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-29T08:30:41.000Z">08:30 UTC</time></p>
+        <h3 class="story-title"><a href="https://www.theregister.com/on-prem/2026/11/30/nervous-repair-tech-made-magic-smoke-the-stuff-that-burns-a-lot-of-money-and-time/5312465" target="_blank" rel="noopener noreferrer">Nervous repair tech made 'magic smoke' – the stuff that burns a lot of money and time<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Under the withering gaze of management, the wrong plug somehow found its way into the wrong place</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-30T06:31:00.000Z">06:31 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/" target="_blank" rel="noopener noreferrer">Flipkart’s Losing Its Edge, And Walmart’s Patience<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart’s headquarters in Bentonville in Arkansas for what should have been…</p>
-        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-29T05:30:38.000Z">05:30 UTC</time></p>
+        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Microsoft Foundry Adds an Optimization Loop for Production Agents<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally…</p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-11-30T06:31:00.000Z">06:31 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener noreferrer">Almost every great Black Friday deal is still available<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had…</p>
-        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-29T00:29:18.000Z">00:29 UTC</time></p>
+        <h3 class="story-title"><a href="https://techcabal.com/2026/11/30/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-ioco-scores-a-hat-trick/" target="_blank" rel="noopener noreferrer">👨🏿‍🚀TechCabal Daily – iOCO scores a hat-trick<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">In today's edition: iOCO makes third acquisition || Nigeria targets $1.5 billion monthly remittances || Canal+ sues Disney for $150m || Mauritel opens network control centre</p>
+        <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-11-30T06:12:54.000Z">06:12 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://inc42.com/features/indian-startup-ipo-tracker-2026/" target="_blank" rel="noopener noreferrer">Indian Startup IPO Tracker 2026<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…</p>
-        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-29T00:22:54.000Z">00:22 UTC</time></p>
+        <h3 class="story-title"><a href="https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Three questions facing Nvidia's Jensen Huang as he appears before Congress<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.</p>
+        <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-30T06:02:15.000Z">06:02 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank" rel="noopener noreferrer">Iran reportedly used Starlink in military operations against U.S.<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Sounds like SpaceX CEO Elon Musk was not happy when he found out.</p>
-        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T22:28:01.000Z">28 Nov · 22:28 UTC</time></p>
+        <h3 class="story-title"><a href="https://inc42.com/buzz/gujarat-police-book-comedian-bhuvan-bam-over-alleged-obscenity-at-university-show/" target="_blank" rel="noopener noreferrer">Gujarat Police Book Comedian Bhuvan Bam Over Alleged Obscenity At University Show<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">YouTuber and comedian Bhuvan Bam has been booked by Gujarat Police for allegedly making obscene remarks and performing an obscene…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T05:59:17.000Z">05:59 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale" target="_blank" rel="noopener noreferrer">Govee’s smart outdoor lights are 30 percent off just in time for the holidays<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot…</p>
-        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T21:15:00.000Z">28 Nov · 21:15 UTC</time></p>
+        <h3 class="story-title"><a href="https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/" target="_blank" rel="noopener noreferrer">CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 Mn (about ₹700 Cr) in a Series A funding round led…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T04:13:48.000Z">04:13 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank" rel="noopener noreferrer">Anthropic denies that Claude is ‘trained to sabotage work’<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</p>
-        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T20:45:00.000Z">28 Nov · 20:45 UTC</time></p>
+        <h3 class="story-title"><a href="https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production" target="_blank" rel="noopener noreferrer">Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platform closes.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T03:22:56.000Z">03:22 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday" target="_blank" rel="noopener noreferrer">A tech girlie’s Black Friday guide to fabulous nails<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays…</p>
-        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T20:15:00.000Z">28 Nov · 20:15 UTC</time></p>
+        <h3 class="story-title"><a href="https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246" target="_blank" rel="noopener noreferrer">2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero'<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Head of computing outlines how the project plans to turn on its data firehose in 2030</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-30T02:53:36.000Z">02:53 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look" target="_blank" rel="noopener noreferrer">People are pissed about Shrek 5’s new look<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post…</p>
-        <p class="story-meta"><span class="wire">The Verge</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T20:04:57.000Z">28 Nov · 20:04 UTC</time></p>
+        <h3 class="story-title"><a href="https://inc42.com/buzz/the-agentic-commerce-catch-22-weekly-funding-rundown-more/" target="_blank" rel="noopener noreferrer">The Agentic Commerce Catch-22, Weekly Funding Rundown &amp; More<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Two Sides Of The Agentic Commerce Coin The agentic commerce era is here. From ordering groceries to booking tickets, AI…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-30T02:30:11.000Z">02:30 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" target="_blank" rel="noopener noreferrer">OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</p>
-        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-28T17:46:47.000Z">28 Nov · 17:46 UTC</time></p>
+        <h3 class="story-title"><a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239" target="_blank" rel="noopener noreferrer">Chinese giants use only local tech on best open-weight model to date<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-11-30T00:09:45.000Z">00:09 UTC</time></p>
       </li>
       <li class="story">
-        <h3 class="story-title"><a href="https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims" target="_blank" rel="noopener noreferrer">Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 Cr claims<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
-        <p class="story-dek">The logistics company alleges it identified certain losses after acquiring Ecom Express in July 2025 and has sought indemnification from the sellers British International Investment PLC, Warburg Pincus affiliate Eaglebay Investment Ltd, and PG Esmeralda…</p>
-        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-11-28T16:18:20.000Z">28 Nov · 16:18 UTC</time></p>
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/" target="_blank" rel="noopener noreferrer">India’s Astrobase raises $75M to build SpaceX-style reusable rockets<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-11-30T00:00:00.000Z">00:00 UTC</time></p>
       </li>
       </ol>
     </section>
@@ -405,7 +410,8 @@
   <section class="back-issues">
     <h2>Back Issues</h2>
     <ul>
-            <li class="current"><a href="editions/2026-11-29.html">29 November 2026</a></li>
+            <li class="current"><a href="editions/2026-11-30.html">30 November 2026</a></li>
+            <li><a href="editions/2026-11-29.html">29 November 2026</a></li>
             <li><a href="editions/2026-11-28.html">28 November 2026</a></li>
             <li><a href="editions/2026-11-27.html">27 November 2026</a></li>
             <li><a href="editions/2026-11-26.html">26 November 2026</a></li>
@@ -434,13 +440,12 @@
             <li><a href="editions/2026-11-03.html">3 November 2026</a></li>
             <li><a href="editions/2026-11-02.html">2 November 2026</a></li>
             <li><a href="editions/2026-11-01.html">1 November 2026</a></li>
-            <li><a href="editions/2026-10-31.html">31 October 2026</a></li>
     </ul>
   </section>
   <div class="imprint">
     <p class="imprint-mark">The Tech Express</p>
-    <p>Compiled automatically from 40 public RSS wires on Sunday, 29 November 2026. Headlines and excerpts belong to their publishers and link back to the original reporting.</p>
-    <p class="small">39/40 wires answered the phone. 3743 items received, 57 went to press.</p>
+    <p>Compiled automatically from 40 public RSS wires on Monday, 30 November 2026. Headlines and excerpts belong to their publishers and link back to the original reporting.</p>
+    <p class="small">39/40 wires answered the phone. 3743 items received, 58 went to press.</p>
   </div>
 </footer>
 <script type="module" src="app.js"></script>
