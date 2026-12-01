@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T10:44:18.936Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 40,
+    "fetched": 3764,
+    "published": 54,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": []
+  },
+  "lead": {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers…",
+    "publishedAt": "2026-12-01T10:25:16.000Z",
+    "source": "MIT Technology Review",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Türkiye için ücretsiz maaş, vergi ve kredi hesaplama API'si (anahtarsız + MCP)",
+          "url": "https://dev.to/netkac/turkiye-icin-ucretsiz-maas-vergi-ve-kredi-hesaplama-apisi-anahtarsiz-mcp-2g9g",
+          "summary": "Türkiye'de bordro, vergi ve tazminat kuralları her yıl, bazen yılda iki kez değişiyor. Asgari ücret, gelir vergisi dilimleri, SGK tavanı, kıdem tazminatı tavanı, KKDF/BSMV ve stopaj oranlarını kendi uygulamanızda güncel tutmak ayrı bir iş yükü. Bu yüzden…",
+          "publishedAt": "2026-12-01T10:36:04.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+          "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+          "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
+          "publishedAt": "2026-12-01T10:15:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
+          "publishedAt": "2026-12-01T10:08:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+          "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+          "summary": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
+          "publishedAt": "2026-12-01T09:41:45.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Hetzner Inference API",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "summary": "",
+          "publishedAt": "2026-12-01T08:51:47.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How can you trust your code when you didn’t write it?",
+          "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+          "summary": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires…",
+          "publishedAt": "2026-12-01T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "AWS once again tries to make its Amplify app platform a thing",
+          "url": "https://thenewstack.io/aws-amplify-coding-agents/",
+          "summary": "AWS is taking a third swing at Amplify, the company’s service for hosting web apps and running their backends. At The post AWS once again tries to make its Amplify app platform a thing appeared first on The New Stack.",
+          "publishedAt": "2026-12-01T03:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "AWS says its new tool finds the bugs the best AI models miss",
+          "url": "https://thenewstack.io/aws-c2-automated-reasoning/",
+          "summary": "AWS on Monday announced Project C2, a service that uses large language models to write mathematical proofs about code in The post AWS says its new tool finds the bugs the best AI models miss appeared first on The New Stack.",
+          "publishedAt": "2026-12-01T03:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+          "url": "https://thenewstack.io/aws-kiro-crew-shared-teams/",
+          "summary": "AWS’s Kiro Crew already lets developers give work to a group of AI coding agents. But until now, it’s only The post AWS’s Kiro Crew goes multiplayer with shared AI agent crews appeared first on The New Stack.",
+          "publishedAt": "2026-12-01T03:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "How to Build a Secure Password Generator with Python",
+          "url": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+          "summary": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+          "publishedAt": "2026-11-30T23:06:53.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30…",
+          "publishedAt": "2026-11-30T21:12:27.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "When should startups buy health insurance for employees? A founder's guide",
+          "url": "https://yourstory.com/2026/11/when-should-startups-buy-health-insurance-employees-founders-guide",
+          "summary": "From minimum team size and family coverage to waiting periods and onboarding new hires, here's what founders should check before choosing a group health insurance plan. A startup can buy health cover for its team once it meets the insurer's minimum group…",
+          "publishedAt": "2026-12-01T09:52:43.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Testing"
+        },
+        {
+          "title": "Quality Assurance and Risk Mitigation During B2B eCommerce Replatforming",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/quality-assurance-and-risk-mitigation-during-b2b-ecommerce-replatforming/",
+          "summary": "Migrating an enterprise B2B storefront is one of the highest-stakes release events a software quality team can face. Unlike a routine feature deployment where a single microservice can be rolled back behind a feature flag, a platform transition touches…",
+          "publishedAt": "2026-11-30T15:20:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Test Automation Days, Hilversum, Netherlands, March 3-4 2027",
+          "url": "https://www.softwaretestingmagazine.com/conferences/test-automation-day/",
+          "summary": "Test Automation Day is a multitracks software testing conference organized for software testers and IT professionals in the Netherlands. It features talks and workshops by international speakers focused on Test Automation. The Test Automation Day…",
+          "publishedAt": "2026-11-26T05:00:26.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Visualize Test Coverage & Prioritization with Quality Criteria",
+          "url": "https://www.softwaretestingmagazine.com/videos/visualize-test-coverage-prioritization-with-quality-criteria/",
+          "summary": "In software development, organizations often prioritize functional testing while overlooking critical quality dimensions like usability, installability or maintainability, creating blind spots that risk product success. As a test manager, the presenter has…",
+          "publishedAt": "2026-11-25T15:28:12.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
+          "url": "https://testguild.com/podcast/a613-donovan/",
+          "summary": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on […]",
+          "publishedAt": "2026-11-24T21:17:30.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Prompt Injection Fixes Need Regression Tests",
+          "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
+          "summary": "",
+          "publishedAt": "2026-11-24T16:24:41.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+          "summary": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
+          "publishedAt": "2026-12-01T05:51:17.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Enterprise Live Migrations is now generally available",
+          "url": "https://devblogs.microsoft.com/devops/elm/",
+          "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged…",
+          "publishedAt": "2026-12-01T02:01:57.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CNCF Accepts KubeRay as a Sandbox Project",
+          "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+          "publishedAt": "2026-11-30T22:51:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+          "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+          "publishedAt": "2026-11-30T19:36:32.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Alice Muhuhu is using AI to make cardiac monitoring more accessible across Africa",
+          "url": "https://techcabal.com/2026/11/30/alice-muhuhu-ai-cardiac-monitoring-africa/",
+          "summary": "Alice Muhuhu did not set out to build a health-tech company. But an experience during a cardiology exchange programme at the University of Warsaw, Poland changed how she viewed cardiac care and the role technology could play in saving lives.",
+          "publishedAt": "2026-11-30T14:15:10.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "From managed to self-driving infrastructure: Aiven’s bet on the agentic AI era",
+          "url": "https://tech.eu/2026/11/30/from-managed-to-self-driving-infrastructure-aivens-bet-on-the-agentic-ai-era/",
+          "summary": "As AI agents reshape how software is built, deployed and operated, the infrastructure underpinning these applications is also evolving. For Finnish cloud data infrastructure company Aiven, the agentic...",
+          "publishedAt": "2026-11-30T13:00:00.000Z",
+          "source": "Tech.eu",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
+          "url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+          "summary": "Italian construction technology startup Now Vision has raised €2million in a pre-seed funding round led by Techshop Capital, with participationfrom CDP Venture Capital through CrossConnect, its infrat...",
+          "publishedAt": "2026-11-30T10:25:00.000Z",
+          "source": "Tech.eu",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ex-Adyen staffers get €1.5 Million for payment infrastructure startup",
+          "url": "https://tech.eu/2026/11/30/ex-adyen-staffers-get-eur15-million-for-payment-infrastructure-startup/",
+          "summary": "A Dutch infrastructure fintech founded by former Adyen staffers has raised €1.5 million in a pre-seed round.Briqs is a type of embedded lending fintech, helping payment companies offer financing to me...",
+          "publishedAt": "2026-11-30T10:18:00.000Z",
+          "source": "Tech.eu",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Villgro, Cisco join hands to deploy climate-tech solutions in Maharasthra",
+          "url": "https://yourstory.com/2026/11/villgro-cisco-join-hands-deploy-climate-tech-solutions-maharasthra",
+          "summary": "Villgro and Cisco's 40 Communities initiative have launched the third edition of TVARAN 3.0 to help climate-tech startups validate and deploy solutions for urban waste and water management across Mumbai, Thane and Mira-Bhayandar.",
+          "publishedAt": "2026-11-30T09:38:19.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+          "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+          "publishedAt": "2026-11-29T08:30:58.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+          "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+          "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack.",
+          "publishedAt": "2026-11-28T20:51:19.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Grafana Begins its Biggest UI Refresh Since Version 7",
+          "url": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
+          "publishedAt": "2026-11-27T12:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Kedacom Phoenix exposure: separate a recognizable video platform from a vulnerable appliance",
+          "url": "https://dev.to/ioneyrezende/kedacom-phoenix-exposure-separate-a-recognizable-video-platform-from-a-vulnerable-appliance-167a",
+          "summary": "Kedacom Phoenix exposure: separate a recognizable video platform from a vulnerable appliance CVE-2023-54425 describes an unauthenticated file-upload path in the Kedacom Phoenix streaming media server through release 1R2SP8Fix5L. The endpoint is…",
+          "publishedAt": "2026-12-01T10:38:48.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "SC Asks Banks To Release Frozen Cyber Fraud Funds In 48 Hours",
+          "url": "https://inc42.com/buzz/sc-asks-banks-to-release-frozen-cyber-fraud-funds-in-48-hours/",
+          "summary": "The Supreme Court (SC) has reportedly directed banks to release funds frozen or marked as lien in accounts linked to…",
+          "publishedAt": "2026-12-01T09:17:40.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+          "publishedAt": "2026-12-01T08:40:34.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+          "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+          "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new…",
+          "publishedAt": "2026-12-01T06:08:37.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The best last-minute deals to grab for Cyber Monday",
+          "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber…",
+          "publishedAt": "2026-12-01T06:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+          "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+          "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+          "publishedAt": "2026-12-01T04:19:46.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+          "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+          "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the…",
+          "publishedAt": "2026-12-01T03:12:56.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub…",
+          "publishedAt": "2026-11-30T23:04:03.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+          "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+          "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+          "publishedAt": "2026-11-30T23:02:20.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+          "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+          "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+          "publishedAt": "2026-11-30T22:09:52.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "China’s new export rules may block US access to robotics hardware",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+          "publishedAt": "2026-11-30T22:07:30.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "A Safer Data Model for Crypto Price Widgets: Quotes, Scenarios and Costs",
+          "url": "https://dev.to/li_eisen_791108fcf808176b/a-safer-data-model-for-crypto-price-widgets-quotes-scenarios-and-costs-26im",
+          "summary": "A price widget can show a current market value, a projected value and a purchase estimate within a few pixels of one another. All three may use the same currency symbol. They are still different kinds of data. This matters when you build crypto research…",
+          "publishedAt": "2026-12-01T10:37:07.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Giải mã NVIDIA Aerial Sense: Chạy song song 5G CUDA và Neural MTI trên một trạm thu phát biên",
+          "url": "https://dev.to/tintucai/giai-ma-nvidia-aerial-sense-chay-song-song-5g-cuda-va-neural-mti-tren-mot-tram-thu-phat-bien-40cn",
+          "summary": "Đối với các kỹ sư hệ thống nhúng và AI tại biên, việc biến hạ tầng viễn thông thành hệ thống radar thụ động luôn vấp phải nút thắt cổ chai về tài nguyên tính toán. Mới đây, NVIDIA đã phát hành mã nguồn mở NVIDIA Aerial Sense — bộ công cụ bao gồm phần mềm…",
+          "publishedAt": "2026-12-01T10:36:32.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "How Nvidia became a money-making machine worth trillions",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+          "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+          "publishedAt": "2026-12-01T10:22:28.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Mobile Retailers’ Body Raises Alarm Over Smartphone Price Hikes, Used Chips",
+          "url": "https://inc42.com/buzz/mobile-retailers-body-raises-alarm-over-smartphone-price-hikes-used-chips/",
+          "summary": "Amid a slowdown in smart device sales, the All India Mobile Retailers Association (AIMRA) has raised concerns over sharp price…",
+          "publishedAt": "2026-12-01T10:08:37.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+          "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+          "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one…",
+          "publishedAt": "2026-12-01T10:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Literal Labs makes large AI models nine times smaller with Whittle",
+          "url": "https://tech.eu/2026/12/01/literal-labs-makes-large-ai-models-nine-times-smaller-with-whittle/",
+          "summary": "Literal Labs, a frontier AI lab specialising in hyper-efficient models, has unveiled Whittle, a new technique for creating low-cost, low-compute deep learning models. Reducing the size and energy cons...",
+          "publishedAt": "2026-12-01T09:46:12.000Z",
+          "source": "Tech.eu",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Korvio Coin Crypto Fraud: ED Attaches Assets Worth ₹63.79 Cr",
+          "url": "https://inc42.com/buzz/korvio-coin-crypto-fraud-ed-attaches-assets-worth-%e2%82%b963-79-cr/",
+          "summary": "Adding to its ongoing squeeze on illicit crypto activities in India, the Enforcement Directorate (ED) has now attached 26 immovable…",
+          "publishedAt": "2026-12-01T09:30:57.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "UK Departure Boards gives trainspotters a reason to look up",
+          "url": "https://www.theregister.com/offbeat/2026/12/01/uk-departure-boards-gives-trainspotters-a-reason-to-look-up/5313342",
+          "summary": "Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra",
+          "publishedAt": "2026-12-01T09:30:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Nyle, Epic Edges back Kenyan beverage maker African Originals with $423,000",
+          "url": "https://techcabal.com/2026/12/01/nyle-epic-edges-back-kenyan-drinks-maker/",
+          "summary": "Nyle Investment Group has partnered with Epic Edges to facilitate a $423,000 equity investment in African Originals, a Kenyan beverage manufacturer.",
+          "publishedAt": "2026-12-01T09:21:42.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        },
+        {
+          "title": "Exovolt Energy acquires majority stake in Austrian-based my-PV",
+          "url": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+          "summary": "Through its European operations, Exovolt will be able to offer the market additional products and services, such as energy management and battery energy solutions.",
+          "publishedAt": "2026-12-01T09:10:01.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+          "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+          "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-01T09:01:01.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Chowdeck raises $21 million to accelerate its West African expansion",
+          "url": "https://techcabal.com/2026/12/01/chowdeck-raises-21-million-for-expansion/",
+          "summary": "Chowdeck has raised $21 million in Series B to expand into more cities across West Africa and grow its quick-commerce business.",
+          "publishedAt": "2026-12-01T09:00:45.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
