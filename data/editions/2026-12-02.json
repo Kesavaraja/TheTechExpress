@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:50:42.779Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3744,
+    "published": 56,
+    "sources": 23,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+    "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+    "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek.",
+    "publishedAt": "2026-12-02T08:15:56.000Z",
+    "source": "SecurityWeek",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "How to accept USDT (TRC-20) payments in your app",
+          "url": "https://dev.to/blocksreader/how-to-accept-usdt-trc-20-payments-in-your-app-42oo",
+          "summary": "USDT on Tron is the most common way people move dollars in crypto: fees are low and almost every exchange supports it. If your app lets customers top up, pay invoices or fund a wallet, TRC-20 USDT is usually the first network they ask for. This guide shows…",
+          "publishedAt": "2026-12-02T08:47:49.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Which Tech Stack Is Most Discussed on LinkedIn — and Why AI Agents Are Winning the Conversation",
+          "url": "https://dev.to/ai_dev_planner/which-tech-stack-is-most-discussed-on-linkedin-and-why-ai-agents-are-winning-the-conversation-2a65",
+          "summary": "By Obaid Tariq, Founder & Lead Engineer, AI Dev Planner — 2 December 2026 Originally published on LinkedIn: Which Tech Stack Is Most Discussed on LinkedIn — and Why AI Agents Are Winning the Conversation Scroll LinkedIn for ten minutes right now and you'll…",
+          "publishedAt": "2026-12-02T08:47:49.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Abstraction as an API for Vulnerability (Part 1): Why Being Honest Needs an Interface",
+          "url": "https://dev.to/professorjs/abstraction-as-an-api-for-vulnerability-part-1-why-being-honest-needs-an-interface-8no",
+          "summary": "Opening up about something painful is hard—not always because we lack courage, but because we don't know how to package the problem without overwhelming ourselves or the person listening. When a system fails in software, you don't hand a user a raw memory…",
+          "publishedAt": "2026-12-02T08:46:45.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "AI agents write code faster than humans ever could. So why does it still take so long to ship?",
+          "url": "https://thenewstack.io/engineers-become-process-engineers/",
+          "summary": "For most of software’s history, the scarce resource was people who could write code. Every process the industry built accepted The post AI agents write code faster than humans ever could. So why does it still take so long to ship? appeared first on The New…",
+          "publishedAt": "2026-12-02T03:58:48.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "summary": "",
+          "publishedAt": "2026-12-02T01:56:11.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "publishedAt": "2026-12-01T23:25:16.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+          "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+          "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+          "publishedAt": "2026-12-01T21:10:04.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+          "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+          "summary": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared…",
+          "publishedAt": "2026-12-01T20:58:30.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+          "publishedAt": "2026-12-01T20:50:04.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+          "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+          "summary": "Cursor, one of the most prominent players in AI coding, is no more — in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack.",
+          "publishedAt": "2026-12-01T20:32:47.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Meta is launching a new app to help you find local events",
+          "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+          "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App…",
+          "publishedAt": "2026-12-01T20:18:03.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The GitHub command palette, rebuilt",
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+          "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to… The post The GitHub command palette, rebuilt appeared…",
+          "publishedAt": "2026-12-01T20:08:10.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+          "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+          "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+          "publishedAt": "2026-12-01T21:09:18.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+          "publishedAt": "2026-12-01T18:59:25.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Can a coding assistant fix a failing test for the wrong reason? A QA team’s guide to comparing repair costs",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/can-a-coding-assistant-fix-a-failing-test-for-the-wrong-reason/",
+          "summary": "If your QA team is choosing a coding assistant, ask what a repair costs after someone has checked the behaviour it might break. An assistant can turn a bug report into a candidate patch in minutes. Your job is to decide whether that patch is safe to merge…",
+          "publishedAt": "2026-12-01T16:10:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+          "url": "https://testguild.com/podcast/a614-imran/",
+          "summary": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
+          "publishedAt": "2026-12-01T15:07:15.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AWS Device Farm Adds Android Emulators and iOS Simulators",
+          "url": "https://www.techrepublic.com/article/news-aws-device-farm-android-emulators-ios-simulators/",
+          "summary": "AWS Device Farm now supports Android emulators and iOS simulators. See how to run app tests, what the service costs, and when to keep using real phones. The post AWS Device Farm Adds Android Emulators and iOS Simulators appeared first on TechRepublic.",
+          "publishedAt": "2026-11-30T17:19:41.000Z",
+          "source": "TechRepublic Developer",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Quality Assurance and Risk Mitigation During B2B eCommerce Replatforming",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/quality-assurance-and-risk-mitigation-during-b2b-ecommerce-replatforming/",
+          "summary": "Migrating an enterprise B2B storefront is one of the highest-stakes release events a software quality team can face. Unlike a routine feature deployment where a single microservice can be rolled back behind a feature flag, a platform transition touches…",
+          "publishedAt": "2026-11-30T15:20:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Test Automation Days, Hilversum, Netherlands, March 3-4 2027",
+          "url": "https://www.softwaretestingmagazine.com/conferences/test-automation-day/",
+          "summary": "Test Automation Day is a multitracks software testing conference organized for software testers and IT professionals in the Netherlands. It features talks and workshops by international speakers focused on Test Automation. The Test Automation Day…",
+          "publishedAt": "2026-11-26T05:00:26.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Visualize Test Coverage & Prioritization with Quality Criteria",
+          "url": "https://www.softwaretestingmagazine.com/videos/visualize-test-coverage-prioritization-with-quality-criteria/",
+          "summary": "In software development, organizations often prioritize functional testing while overlooking critical quality dimensions like usability, installability or maintainability, creating blind spots that risk product success. As a test manager, the presenter has…",
+          "publishedAt": "2026-11-25T15:28:12.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
+          "url": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/",
+          "summary": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty and the growing influence of the US…",
+          "publishedAt": "2026-12-02T08:40:03.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+          "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+          "summary": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\" mindset, why PR counts are a flawed metric in the age…",
+          "publishedAt": "2026-12-02T05:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
+          "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
+          "summary": "A few Ascend 950s get out, Nvidia hardware can’t (officially) get in",
+          "publishedAt": "2026-12-02T01:45:10.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Congress passed a giant infrastructure bill",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+          "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects…",
+          "publishedAt": "2026-12-01T22:59:01.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+          "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+          "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
+          "publishedAt": "2026-12-01T19:15:38.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Faced with AI agent quack-up, AWS embraces Duck",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+          "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+          "publishedAt": "2026-12-01T18:03:35.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
+          "url": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
+          "summary": "For years, I used cloud-based password managers like Bitwarden, 1Password, and LastPass. With my new LAN-based option, I feel more secure and in control.",
+          "publishedAt": "2026-12-01T16:08:45.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Announcing Docker VMM GA",
+          "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+          "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+          "publishedAt": "2026-12-01T14:07:23.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Benin spent a decade digitising government. Now it is turning to AI.",
+          "url": "https://techcabal.com/2026/12/01/francophone-weekly-by-techcabal-050/",
+          "summary": "Visitors to Cotonou’s Village de l’Innovation could apply for an ID card and leave with it in hand. Francophone Weekly looks at the public digital infrastructure that made it possible, how an insurer uses it to verify vehicle records, and why Zindi wants…",
+          "publishedAt": "2026-12-01T12:09:53.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate…",
+          "publishedAt": "2026-12-01T12:00:00.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Enterprise Live Migrations is now generally available",
+          "url": "https://devblogs.microsoft.com/devops/elm/",
+          "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged…",
+          "publishedAt": "2026-12-01T02:01:57.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CNCF Accepts KubeRay as a Sandbox Project",
+          "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+          "publishedAt": "2026-11-30T22:51:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+          "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+          "publishedAt": "2026-12-02T07:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+          "summary": "",
+          "publishedAt": "2026-12-02T00:52:21.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Could hackers take control of your car?",
+          "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+          "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+          "publishedAt": "2026-12-02T00:49:42.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+          "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+          "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+          "publishedAt": "2026-12-01T23:38:28.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+          "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+          "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The…",
+          "publishedAt": "2026-12-01T21:27:12.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an…",
+          "publishedAt": "2026-12-01T21:07:43.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+          "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+          "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one…",
+          "publishedAt": "2026-12-01T19:39:34.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+          "publishedAt": "2026-12-01T19:35:47.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+          "publishedAt": "2026-12-01T19:17:08.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "easyDNS Data Breach Impacts Customer Information",
+          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+          "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-01T13:37:38.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+          "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+          "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-01T13:27:50.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Why Local LLMs Slow Down on Apple Silicon: Memory Bandwidth, KV Cache Math, and 24/7 Mac mini Gear",
+          "url": "https://dev.to/autotoollab/why-local-llms-slow-down-on-apple-silicon-memory-bandwidth-kv-cache-math-and-247-mac-mini-gear-ic6",
+          "summary": "If you have ever loaded a quantized LLM onto a Mac mini, watched the first few replies stream smoothly, and then wondered why everything suddenly crawls once you paste a long file or increase the context window—you are running into two physical ceilings at…",
+          "publishedAt": "2026-12-02T08:47:47.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr",
+          "url": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/",
+          "summary": "VC firm Kae Capital sold shares worth ₹250 Cr in B2B manufacturing company Zetwerk through a block deal yesterday. Kae…",
+          "publishedAt": "2026-12-02T08:14:17.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+          "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+          "publishedAt": "2026-12-02T07:15:18.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "The battle for South African e-commerce is getting tougher for Takealot",
+          "url": "https://techcabal.com/2026/12/02/takealot-sa-e-commerce-competition/",
+          "summary": "Takealot has spent more than a decade building its marketplace, logistics network and technology. As Amazon, Shein, Temu and local retailers expand their online operations, the South African e-commerce leader faces a tougher challenge: turning its scale…",
+          "publishedAt": "2026-12-02T07:14:27.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        },
+        {
+          "title": "Building future-ready students: Why learning must go beyond textbooks.",
+          "url": "https://yourstory.com/2026/12/building-future-ready-students-why-learning-must-go-beyond-textbooks",
+          "summary": "At TechSparks 2026, education and technology leaders discussed why student engagement, teacher training, and personalized learning are essential to preparing children for a changing world.",
+          "publishedAt": "2026-12-02T07:08:53.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "India’s next productivity gap is on the court. A sports policy for the 35-to-60 workforce can help close it.",
+          "url": "https://yourstory.com/2026/12/india-productivity-gap-sports-policy-for-35-to-60-workforce-can-close-it",
+          "summary": "Sport can extend India’s finite demographic dividend by serving the whole workforce, not only future medallists. The author bats for five policy and mindset shifts worth considering.",
+          "publishedAt": "2026-12-02T07:05:42.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Baaz Bikes Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+          "url": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/",
+          "summary": "EV startup Baaz Bikes has raised $5 Mn (about ₹45 Cr) in the first close of its Series B funding…",
+          "publishedAt": "2026-12-02T07:03:24.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+          "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+          "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+          "publishedAt": "2026-12-02T07:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Accel Sells 70 Lakh Swiggy Shares, Cuts Stake To 2.23%",
+          "url": "https://inc42.com/buzz/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-2-23/",
+          "summary": "VC firm Accel’s investment entity Accel Leaders 3 Holdings (Mauritius) sold 70 Lakh Swiggy shares through open-market transactions on Monday…",
+          "publishedAt": "2026-12-02T06:37:57.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic, K'taka govt to partner to train students in AI skills, boost citizen services",
+          "url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
+          "summary": "The initiative was announced after a meeting in Bengaluru on Wednesday between Mariano-Florentino (Tino) Cuéllar, Anthropic’s Chief Global Affairs Officer and the Minister for Home, Electronics, IT and BT, and e-Governance, Priyank Kharge.",
+          "publishedAt": "2026-12-02T06:29:38.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Deloitte In Talks To Acquihire Rocket’s 50-Member Team Ahead Of Shutdown: Report",
+          "url": "https://inc42.com/buzz/deloitte-in-talks-to-acquihire-rockets-50-member-team-ahead-of-shutdown-report/",
+          "summary": "Consulting firm Deloitte is in talks to acquihire around 50 employees of Accel-backed AI startup Rocket, which is winding down…",
+          "publishedAt": "2026-12-02T06:14:58.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech for 74.14 Cr",
+          "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-30-stake-college-vidya-rs-60-cr-51-teamlease-edtech-741-cr",
+          "summary": "PhysicsWallah said it will acquire a 30% stake in College Vidya for over Rs 60 crore and TeamLease Edtech for Rs 74.14 crore in the first tranche of the deal, the company said in a late-night regulatory filing on Tuesday.",
+          "publishedAt": "2026-12-02T06:01:10.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
