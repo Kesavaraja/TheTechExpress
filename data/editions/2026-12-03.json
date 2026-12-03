@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T11:21:35.186Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3747,
+    "published": 60,
+    "sources": 25,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+    "publishedAt": "2026-12-03T10:52:23.000Z",
+    "source": "BBC Technology",
+    "region": "Europe",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Verifying Git Webhooks Across GitHub, GitLab, Gitea, and Forgejo Without Timing or Replay Bugs",
+          "url": "https://dev.to/hoagminh/verifying-git-webhooks-across-github-gitlab-gitea-and-forgejo-without-timing-or-replay-bugs-bcc",
+          "summary": "Supporting \"push to deploy\" across multiple Git hosts sounds like a weekend feature: expose POST /api/webhooks/:id, check a signature header, parse the JSON body, and kick off a build. Then the edge cases start piling up: Gitea and Forgejo send…",
+          "publishedAt": "2026-12-03T11:19:40.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "What it takes to compile a GTA VI runtime from Rust source on Windows",
+          "url": "https://dev.to/victorygtavi/what-it-takes-to-compile-a-gta-vi-runtime-from-rust-source-on-windows-38cg",
+          "summary": "When people search for a GTA VI PC build they mostly find fake installers and short-lived download pages. A different corner of the community takes the opposite approach: publish a clean-room runtime as source code, ship no game files, and ask you to…",
+          "publishedAt": "2026-12-03T11:18:52.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "JavaScript Box Plot: Charting Ten Million Latency Samples by the Hour",
+          "url": "https://dev.to/charttech/javascript-box-plot-charting-ten-million-latency-samples-by-the-hour-5e2h",
+          "summary": "TL;DR A box plot shrinks a large group of numbers into five values: the minimum, the first quartile, the median, the third quartile and the maximum. With millions of raw samples, the slow part is computing those numbers and drawing the outliers, because…",
+          "publishedAt": "2026-12-03T11:18:45.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
+          "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+          "summary": "Company’s private training college to focus on medical instruments and chips instead",
+          "publishedAt": "2026-12-03T03:15:30.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "4 million tokens for 40 cents — the economics of RAG just changed",
+          "url": "https://thenewstack.io/subquadratic-savant-context-window/",
+          "summary": "The economics of long-context inference have shaped how developers architect AI agents. Cheaper multimillion-token inference could reduce context management outside The post 4 million tokens for 40 cents — the economics of RAG just changed appeared first…",
+          "publishedAt": "2026-12-02T21:31:38.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "summary": "",
+          "publishedAt": "2026-12-02T20:28:54.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+          "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+          "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+          "publishedAt": "2026-12-02T19:10:51.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which…",
+          "publishedAt": "2026-12-02T19:01:43.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Xbox is cracking down on achievement stacking",
+          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+          "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what…",
+          "publishedAt": "2026-12-02T19:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation",
+          "url": "https://thenewstack.io/cncf-tech-radar-2026/",
+          "summary": "A tool can be thoroughly unexciting and still be the first thing a developer recommends. Liam Bollmann-Dodd of SlashData hears The post The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation appeared first on The…",
+          "publishedAt": "2026-12-02T18:57:05.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Zig gets improved float parser/formatter",
+          "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+          "summary": "",
+          "publishedAt": "2026-12-02T18:42:21.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub…",
+          "publishedAt": "2026-12-02T18:30:34.000Z",
+          "source": "GitHub Blog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Test Form Recovery: Keep the Work When Validation Fails",
+          "url": "https://dev.to/acadify_fef2ecf72cca30a3d/test-form-recovery-keep-the-work-when-validation-fails-4b3n",
+          "summary": "A form can reject a single field and still fail the whole user journey. If the response wipes the other answers, the person pays for a validation rule with their time. Here is a practical way to test recovery in a web form, including accessibility, privacy…",
+          "publishedAt": "2026-12-03T11:19:13.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+          "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability…",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Here's what we know about China's recent test of a space weapon",
+          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+          "summary": "The test unfolded several hundred miles above Earth in late October.",
+          "publishedAt": "2026-12-03T00:54:35.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+          "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+          "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
+          "publishedAt": "2026-12-02T21:41:40.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Why intent-based testing is critical to removing AIDLC bottlenecks in 2027",
+          "url": "https://sdtimes.com/software-testing/why-intent-based-testing-is-critical-to-removing-aidlc-bottlenecks-in-2027/",
+          "summary": "Intent-based testing is the key to removing the SDLC bottleneck that, despite so many innovations, has still not gone away. This decisive shift from script-centric execution to outcome-driven validation, grounded in business intent and context, is set to…",
+          "publishedAt": "2026-12-02T17:14:46.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+          "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds…",
+          "publishedAt": "2026-12-02T15:59:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+          "url": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and substantially reducing CI runtime. By Sergio De Simone",
+          "publishedAt": "2026-12-02T11:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+          "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+          "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+          "publishedAt": "2026-12-01T21:09:18.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Can a coding assistant fix a failing test for the wrong reason? A QA team’s guide to comparing repair costs",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/can-a-coding-assistant-fix-a-failing-test-for-the-wrong-reason/",
+          "summary": "If your QA team is choosing a coding assistant, ask what a repair costs after someone has checked the behaviour it might break. An assistant can turn a bug report into a candidate patch in minutes. Your job is to decide whether that patch is safe to merge…",
+          "publishedAt": "2026-12-01T16:10:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+          "url": "https://testguild.com/podcast/a614-imran/",
+          "summary": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
+          "publishedAt": "2026-12-01T15:07:15.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AWS Device Farm Adds Android Emulators and iOS Simulators",
+          "url": "https://www.techrepublic.com/article/news-aws-device-farm-android-emulators-ios-simulators/",
+          "summary": "AWS Device Farm now supports Android emulators and iOS simulators. See how to run app tests, what the service costs, and when to keep using real phones. The post AWS Device Farm Adds Android Emulators and iOS Simulators appeared first on TechRepublic.",
+          "publishedAt": "2026-11-30T17:19:41.000Z",
+          "source": "TechRepublic Developer",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Quality Assurance and Risk Mitigation During B2B eCommerce Replatforming",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/quality-assurance-and-risk-mitigation-during-b2b-ecommerce-replatforming/",
+          "summary": "Migrating an enterprise B2B storefront is one of the highest-stakes release events a software quality team can face. Unlike a routine feature deployment where a single microservice can be rolled back behind a feature flag, a platform transition touches…",
+          "publishedAt": "2026-11-30T15:20:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "UK government promises British suppliers a bigger slice of cloud spending",
+          "url": "https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016",
+          "summary": "Centralized purchasing returns for another outing, with US giants still dominating",
+          "publishedAt": "2026-12-03T10:15:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+          "url": "https://github.com/dellarb/registreasy",
+          "summary": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords…",
+          "publishedAt": "2026-12-03T04:53:34.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+          "publishedAt": "2026-12-02T21:42:03.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "pull_request_target enforcement begins December 2",
+          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+          "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins…",
+          "publishedAt": "2026-12-02T13:44:10.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
+          "url": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/",
+          "summary": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty and the growing influence of the US…",
+          "publishedAt": "2026-12-02T08:40:03.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+          "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+          "summary": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\" mindset, why PR counts are a flawed metric in the age…",
+          "publishedAt": "2026-12-02T05:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
+          "url": "https://thenewstack.io/kubernetes-workload-portability-vmware/",
+          "summary": "A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware’s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack.",
+          "publishedAt": "2026-12-01T18:15:52.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
+          "url": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
+          "summary": "For years, I used cloud-based password managers like Bitwarden, 1Password, and LastPass. With my new LAN-based option, I feel more secure and in control.",
+          "publishedAt": "2026-12-01T16:08:45.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Announcing Docker VMM GA",
+          "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+          "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+          "publishedAt": "2026-12-01T14:07:23.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate…",
+          "publishedAt": "2026-12-01T12:00:00.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Enterprise Live Migrations is now generally available",
+          "url": "https://devblogs.microsoft.com/devops/elm/",
+          "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged…",
+          "publishedAt": "2026-12-01T02:01:57.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CNCF Accepts KubeRay as a Sandbox Project",
+          "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+          "publishedAt": "2026-11-30T22:51:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Anthropic, OpenAI, Google, Microsoft and others make joint statement on higher digital security standards",
+          "url": "https://yourstory.com/2026/12/anthropic-amazon-openai-google-microsoft-make-joint-statement-on-higher-digital-security-standards",
+          "summary": "Leading US technology companies have supported the American government’s call to combat potential threats from quantum computing.",
+          "publishedAt": "2026-12-03T11:04:17.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+          "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+          "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-03T10:32:11.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+          "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+          "summary": "The company lost millions of dollars",
+          "publishedAt": "2026-12-03T10:30:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement…",
+          "publishedAt": "2026-12-03T10:28:30.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+          "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-03T09:29:48.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+          "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+          "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+          "publishedAt": "2026-12-03T00:52:38.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+          "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+          "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+          "publishedAt": "2026-12-02T21:57:23.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+          "publishedAt": "2026-12-02T19:29:16.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with…",
+          "publishedAt": "2026-12-02T18:23:07.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Your Android’s best security feature just got a big update – how to get it",
+          "url": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
+          "summary": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.",
+          "publishedAt": "2026-12-02T17:49:05.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+          "publishedAt": "2026-12-02T17:43:28.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Madras HC nudges TVS family towards mediation in Lakshmi Venu's asset dispute",
+          "url": "https://yourstory.com/2026/12/madras-hc-nudges-tvs-family-mediation-lakshmi-venus-asset-dispute",
+          "summary": "The Madras High Court has given time to the warring parties till December 10 to indicate whether they would be willing to pursue an out-of-court settlement.",
+          "publishedAt": "2026-12-03T11:12:17.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "\"I will always be cheering for you\": Kalyan Krishnamurthy's farewell note to Flipkart",
+          "url": "https://yourstory.com/2026/12/i-will-always-be-cheering-for-you-kalyan-krishnamurthy-farewell-note-flipkart",
+          "summary": "In a farewell LinkedIn post, Kalyan Krishnamurthy thanked Flipkart's founders, employees, investors and customers, reflecting on his 13-year journey with the ecommerce major.",
+          "publishedAt": "2026-12-03T11:10:23.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Tiny Hat puts old PCs back in the game",
+          "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940",
+          "summary": "Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions",
+          "publishedAt": "2026-12-03T11:07:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+          "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+          "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+          "publishedAt": "2026-12-03T11:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+          "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+          "summary": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+          "publishedAt": "2026-12-03T10:59:02.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+          "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+          "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-03T10:54:19.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
+          "url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
+          "summary": "Healthtech unicorn Pristyn Care’s statutory auditor B S R & Co. LLP has resigned after the startup proposed a significant…",
+          "publishedAt": "2026-12-03T10:43:48.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Actor Huma Qureshi Launches Premium Cosmetics Brand Riceē",
+          "url": "https://inc42.com/buzz/actor-huma-qureshi-launches-premium-cosmetics-brand-ricee/",
+          "summary": "Bollywood actor Huma Qureshi has entered India’s D2C beauty sector, cofounding premium colour cosmetics brand Riceē alongside Priya Singh and…",
+          "publishedAt": "2026-12-03T10:43:47.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Razorpay Hit By Cybersecurity Incidents Involving ₹76.9 Cr Ahead Of IPO",
+          "url": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/",
+          "summary": "IPO-bound fintech major Razorpay suffered two cybersecurity incidents involving approximately ₹76.9 Cr in diverted funds and financial losses across its…",
+          "publishedAt": "2026-12-03T10:34:44.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Amazon just broke its own record for the largest launch contract in history",
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+          "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+          "publishedAt": "2026-12-03T10:31:08.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
+          "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+          "summary": "Gaming startup MetaMob Studios, founded by former Nazara Technologies and Absolute Sports executives, has raised $5.7 Mn (about ₹53 Cr)…",
+          "publishedAt": "2026-12-03T10:26:45.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "OpenAI and SpaceX end 3-month standoff as GPT models land in Grok Build. The compute question looms large.",
+          "url": "https://thenewstack.io/openai-spacex-grok-build/",
+          "summary": "More than three months after OpenAI declared that it would withdraw direct access to its models from Cursor following the The post OpenAI and SpaceX end 3-month standoff as GPT models land in Grok Build. The compute question looms large. appeared first on…",
+          "publishedAt": "2026-12-03T10:05:14.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
