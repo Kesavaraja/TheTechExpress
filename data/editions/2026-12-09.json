@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:35:25.910Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3753,
+    "published": 58,
+    "sources": 24,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "url": "https://daemonless.io/",
+    "summary": "",
+    "publishedAt": "2026-12-09T04:05:02.000Z",
+    "source": "Hacker News",
+    "region": "Global",
+    "desk": "DevOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "summary": "",
+          "publishedAt": "2026-12-09T03:30:24.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
+          "summary": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies",
+          "publishedAt": "2026-12-08T23:50:58.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+          "url": "https://thenewstack.io/anthropic-agent-identity-wag/",
+          "summary": "Revoking a compromised API key can take an entire fleet of AI agents offline when they share credentials to access The post Anthropic wants to kill shared API keys — and give AI agents their own identities appeared first on The New Stack.",
+          "publishedAt": "2026-12-08T22:55:44.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Manage custom pattern dry runs via REST API",
+          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+          "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-08T21:56:25.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Apple’s robot HomeView may launch next year",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+          "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular…",
+          "publishedAt": "2026-12-08T21:25:51.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Viral month data transfer costs on the new AWS Amplify and other hosts",
+          "url": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/",
+          "summary": "This blog post compares what a viral month costs for data transfer and CDN requests on Amplify Pro Plus, Vercel Pro, Netlify Pro and Firebase Blaze, using list prices for a team of 5 developers. The example site sends 1 TB in a normal month and 3 TB in a…",
+          "publishedAt": "2026-12-08T20:55:32.000Z",
+          "source": "AWS DevOps",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+          "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million…",
+          "publishedAt": "2026-12-08T20:49:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "pgEdge ColdFront 1.0 Tiers Cold Postgres Data to Iceberg Without Breaking SQL Access",
+          "url": "https://sdtimes.com/data/pgedge-coldfront-1-0-tiers-cold-postgres-data-to-iceberg-without-breaking-sql-access/",
+          "summary": "pgEdge has released ColdFront 1.0, a tool that moves older PostgreSQL data onto low-cost object storage in the Apache Iceberg format while keeping that data queryable and updatable through the database’s original tables and standard SQL, with no code…",
+          "publishedAt": "2026-12-08T19:18:18.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+          "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+          "summary": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
+          "publishedAt": "2026-12-08T19:08:25.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
+          "url": "https://thenewstack.io/serval-no-product-managers/",
+          "summary": "When a customer requests a new feature, Jack Gaul can put a coding agent to work while the customer is The post This $3 billion AI startup scaled to 200 employees without a single product manager appeared first on The New Stack.",
+          "publishedAt": "2026-12-08T19:05:13.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+          "url": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+          "summary": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
+          "publishedAt": "2026-12-08T19:04:15.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress'…",
+          "publishedAt": "2026-12-08T18:21:20.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "How I Test an AI Video Editor Before Trusting It With a Client Video",
+          "url": "https://dev.to/vasanikrish/how-i-test-an-ai-video-editor-before-trusting-it-with-a-client-video-1439",
+          "summary": "AI video editors promise a finished video in minutes. That promise is real for a rough draft, and risky for a client video. Before I let any AI tool near a real project, I run it through a short test. Feed it real footage Give it a messy clip, not a clean…",
+          "publishedAt": "2026-12-09T05:31:57.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+          "publishedAt": "2026-12-08T19:44:47.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "New Lightfield detector, fewer Google false positives",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+          "summary": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-08T19:32:08.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Google’s Nano Banana 3 Makes AI Images Easier to Edit",
+          "url": "https://www.techrepublic.com/article/news-google-nano-banana-3-image-editing/",
+          "summary": "Google’s Nano Banana 3 adds layered image editing and editable text via API. See how businesses can access it, what it costs, and what to test first. The post Google’s Nano Banana 3 Makes AI Images Easier to Edit appeared first on TechRepublic.",
+          "publishedAt": "2026-12-08T19:09:18.000Z",
+          "source": "TechRepublic Developer",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+          "url": "https://testguild.com/podcast/a615-tommy/",
+          "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
+          "publishedAt": "2026-12-08T18:01:46.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+          "summary": "Academic researchers say the prevalence of benchmark gag clauses has surged",
+          "publishedAt": "2026-12-08T16:00:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "2026: The year Africa’s two telecoms giants went shopping",
+          "url": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
+          "summary": "MTN and Vodacom logos. Source: MTN website and Vodacom/X. Graphics: Progress Godfrey/TechCabal For years, MTN and Vodacom competed for customers, network coverage and market share across Africa. In 2026, however, some of their biggest moves had little to…",
+          "publishedAt": "2026-12-08T14:14:16.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "California orders wireless carriers to publish accurate signal strength maps",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+          "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+          "publishedAt": "2026-12-07T21:41:12.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+          "url": "https://testguild.com/podcast/n201-dec07/",
+          "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
+          "publishedAt": "2026-12-07T21:15:36.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "A Practical Test for Saved Playwright Logins",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/a-practical-test-for-saved-playwright-logins/",
+          "summary": "You ran a local Chromium fixture with a session cookie, a localStorage marker, an IndexedDB entry and an unsubmitted form field. The default Playwright export restored the cookie and localStorage in a fresh context. Enabling IndexedDB in the export…",
+          "publishedAt": "2026-12-07T15:33:21.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+          "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+          "summary": "Terraform Enterprise 2.1 introduces new capabilities to strengthen infrastructure governance, streamline automation, and simplify enterprise infrastructure operations.",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "source": "HashiCorp",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "December patches for Azure DevOps Server",
+          "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+          "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published…",
+          "publishedAt": "2026-12-09T01:09:05.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Dependabot self-hosted runners will require Docker 23+",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require…",
+          "publishedAt": "2026-12-08T22:21:55.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+          "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is…",
+          "publishedAt": "2026-12-08T21:48:06.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "US government loosens block on wind power approvals",
+          "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+          "summary": "The recent infrastructure law may be driving the approvals.",
+          "publishedAt": "2026-12-08T20:14:43.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell…",
+          "publishedAt": "2026-12-08T19:23:46.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+          "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
+          "summary": "Knowing what happened inside a piece of industrial equipment 30 minutes ago is useful. Knowing what is likely to happen The post How InfluxDB takes physical AI to the cloud — and into the future appeared first on The New Stack.",
+          "publishedAt": "2026-12-08T17:58:11.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Vercel CTO: The container is dying",
+          "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
+          "summary": "The container is on its way out, at least according to Vercel CTO Malte Ubl. Vercel, Ubl tells The New The post Vercel CTO: The container is dying appeared first on The New Stack.",
+          "publishedAt": "2026-12-08T17:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Use Docker Sandboxes with Aider",
+          "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+          "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
+          "publishedAt": "2026-12-08T14:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Build a Container Runtime in Go",
+          "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "summary": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "publishedAt": "2026-12-07T22:53:45.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to use Docker Sandboxes with Zed and Claude Code",
+          "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+          "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+          "publishedAt": "2026-12-07T17:09:52.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Kubio and ExtendThemes Supply Chain Attack: Check Your WordPress Admin Accounts",
+          "url": "https://dev.to/vijay_mishra_14dd027a16ee/kubio-and-extendthemes-supply-chain-attack-check-your-wordpress-admin-accounts-1k85",
+          "summary": "What happened, in plain terms On 6 December, researchers found that attackers had taken over the notification feeds behind eight WordPress plugins from ExtendThemes. Nobody had to install anything unusual. On an affected site, an administrator opening the…",
+          "publishedAt": "2026-12-09T05:31:28.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+          "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+          "publishedAt": "2026-12-09T02:45:21.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+          "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+          "publishedAt": "2026-12-09T02:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "publishedAt": "2026-12-09T01:52:49.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+          "summary": "December's release included patches for two zero-days under active exploitation and a critical.Net flaw dubbed \"NemesIIS.\"",
+          "publishedAt": "2026-12-08T22:35:06.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+          "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+          "summary": "Record-setting year for Redmond's security flaws",
+          "publishedAt": "2026-12-08T21:46:25.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+          "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+          "publishedAt": "2026-12-08T21:38:32.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to…",
+          "publishedAt": "2026-12-08T21:31:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+          "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+          "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+          "publishedAt": "2026-12-08T21:20:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-08T20:06:26.000Z",
+          "source": "GitHub Blog",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Chainguard expands Repository to secure dev/agent pulls and builds",
+          "url": "https://sdtimes.com/security/chainguard-expands-repository-to-secure-dev-agent-pulls-and-builds/",
+          "summary": "Every modern software story starts the same way: a developer pulls a package, a build runs, and an artifact is produced. But until now, protecting what you pulled and managing what you built lived in two completely separate worlds. Starting today…",
+          "publishedAt": "2026-12-08T19:45:41.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "publishedAt": "2026-12-08T19:45:07.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Make vs Zapier vs n8n: The Same Workflow Costs $2.70, $26.65 and €8.00 per 1,000 Runs",
+          "url": "https://dev.to/workcheatkeyai/make-vs-zapier-vs-n8n-the-same-workflow-costs-270-2665-and-eu800-per-1000-runs-1ond",
+          "summary": "Every automation comparison ends the same way: Zapier is expensive, Make is cheap, n8n is free if you host it. Then everyone nods and picks a tool. The plan price is not what decides your bill. What decides your bill is what the vendor puts in the meter…",
+          "publishedAt": "2026-12-09T05:32:17.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "How we model clay tile roof weight in a cost calculator",
+          "url": "https://dev.to/codexsolofficial/how-we-model-clay-tile-roof-weight-in-a-cost-calculator-2o0n",
+          "summary": "Most roofing cost calculators treat a roof as an area and a material price. Clay tile breaks that model, because the first question is not how much tile costs — it is whether the structure underneath can carry it. Weight is a structural input, not a…",
+          "publishedAt": "2026-12-09T05:31:41.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+          "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+          "summary": "Thermal energy storage startup EarthEn Energy has raised $4.2 Mn (about ₹38.87 Cr) in a seed funding round led by…",
+          "publishedAt": "2026-12-09T04:53:37.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
+          "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
+          "summary": "Bengaluru-based kids’ lifestyle brand Basil has raised Rs 60 crore in a Series A funding round led by Vertex Ventures SEA & India to expand its product portfolio and strengthen its online and offline presence.",
+          "publishedAt": "2026-12-09T04:12:30.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
+          "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/",
+          "summary": "IPO-bound digital payments major PhonePe reported its first consolidated net profit of ₹201.2 Cr in the six months ended September…",
+          "publishedAt": "2026-12-09T03:48:09.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "How Pratilipi built for India’s evolving storytelling landscape",
+          "url": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
+          "summary": "Pratilipi, the Bengaluru storytelling platform with over 21 million stories in 12 languages, plans an IPO and expects profitability from January 2027.",
+          "publishedAt": "2026-12-09T03:47:39.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Ahead of IPO, PhonePe posts maiden profit of Rs 201 Cr",
+          "url": "https://yourstory.com/2026/12/phonepe-turns-profitable",
+          "summary": "The Walmart-backed fintech reported a 25% rise in revenue to Rs 4,889 crore, with lending revenue more than doubling and merchant services accounting for 44% of its top line.",
+          "publishedAt": "2026-12-09T03:31:43.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "The Mega Funding Feast, 2026’s New Fund Launches & More",
+          "url": "https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/",
+          "summary": "Return Of The Big Cheques Mega deals are lighting up the Indian startup ecosystem. slice and Navi raised $100 Mn…",
+          "publishedAt": "2026-12-09T02:30:57.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Will SpiceJet get a €3 billion lifeline? Women founders making digital spaces safer for women",
+          "url": "https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer",
+          "summary": "US-based Cow Group is eyeing a stake in SpiceJet with a €3 billion turnaround plan. Meanwhile, women founders are working to make the internet a safer and more inclusive space for women.",
+          "publishedAt": "2026-12-09T02:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "AI may have become dangerously radioactive, Microsoft president warns",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+          "summary": "Calls for government to take over research and cloudy rivals to vet users",
+          "publishedAt": "2026-12-09T01:55:55.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "GameStop exits its entire Bitcoin position at below purchase price",
+          "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "summary": "https://investor.gamestop.com/news-releases/news-details/202...",
+          "publishedAt": "2026-12-09T00:32:14.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+          "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+          "summary": "D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by…",
+          "publishedAt": "2026-12-09T00:30:54.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
