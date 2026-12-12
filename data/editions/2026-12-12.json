@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:58:58.940Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3756,
+    "published": 56,
+    "sources": 26,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+    "publishedAt": "2026-12-12T10:06:50.000Z",
+    "source": "SecurityWeek",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "I built a backend framework for Effect",
+          "url": "https://dev.to/elregaldo/i-built-a-backend-framework-for-effect-215e",
+          "summary": "what it is i have written this framework three times. go first, then typescript, then typescript on effect. the effect version is the one i actually want to ship. brick is a backend framework for effect, on bun. you write actions and tables in typescript…",
+          "publishedAt": "2026-12-12T10:50:53.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+          "publishedAt": "2026-12-12T09:30:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+          "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+          "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
+          "publishedAt": "2026-12-12T08:33:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Nature, art, stories: the journey of studio Alaya Artistry",
+          "url": "https://yourstory.com/2026/12/nature-art-stories-studio-alaya-artistry-creativity-photography",
+          "summary": "In this photo essay, we feature the unique artworks of this Mumbai-based studio, the founder journey, and entrepreneurship tips.",
+          "publishedAt": "2026-12-12T02:45:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Discord is ditching Electron for a new Rust-based client",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+          "publishedAt": "2026-12-11T22:24:07.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+          "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+          "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+          "publishedAt": "2026-12-11T21:56:04.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Three Laws of Programming Definitely Aren’t Enough",
+          "url": "https://sdtimes.com/softwaredev/three-laws-of-programming-definitely-arent-enough/",
+          "summary": "Robots got three laws that fit on an index card. Programmers got a code of ethics most of us have never read. I think about Isaac Asimov’s Three Laws of Robotics a lot these days, for reasons that are probably obvious to anyone who’s been near a keyboard…",
+          "publishedAt": "2026-12-11T19:07:26.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenAI’s new GPT-6.3 Astra can code for a day straight",
+          "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+          "summary": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, The post OpenAI’s new GPT-6.3 Astra can code for a day straight appeared first on The New Stack.",
+          "publishedAt": "2026-12-11T19:03:05.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Why dim software factories are the way forward",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in…",
+          "publishedAt": "2026-12-11T18:23:07.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+          "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+          "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+          "publishedAt": "2026-12-11T17:45:13.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Weight Space Programming Explained",
+          "url": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+          "summary": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
+          "publishedAt": "2026-12-11T17:06:20.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+          "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained…",
+          "publishedAt": "2026-12-11T16:19:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first…",
+          "publishedAt": "2026-12-12T00:36:06.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI-generated tests: When they verify and when they lie",
+          "url": "https://thenewstack.io/ai-generated-tests-false-passes/",
+          "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack.",
+          "publishedAt": "2026-12-11T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "v1.66.0",
+          "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+          "summary": "🔁 More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message. The largest matching count applies, and the…",
+          "publishedAt": "2026-12-10T20:33:27.000Z",
+          "source": "Playwright Releases",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Lessons Learned from the Insurance Domain in API Testing",
+          "url": "https://www.softwaretestingmagazine.com/videos/lessons-learned-from-the-insurance-domain-in-api-testing/",
+          "summary": "Traditional API testing approaches fall short when dealing with complex business domains. While e-commerce APIs typically involve straightforward CRUD operations with simple JSON payloads, complex industries such as insurance present unique challenges with…",
+          "publishedAt": "2026-12-09T13:31:54.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Google’s Nano Banana 3 Makes AI Images Easier to Edit",
+          "url": "https://www.techrepublic.com/article/news-google-nano-banana-3-image-editing/",
+          "summary": "Google’s Nano Banana 3 adds layered image editing and editable text via API. See how businesses can access it, what it costs, and what to test first. The post Google’s Nano Banana 3 Makes AI Images Easier to Edit appeared first on TechRepublic.",
+          "publishedAt": "2026-12-08T19:09:18.000Z",
+          "source": "TechRepublic Developer",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+          "url": "https://testguild.com/podcast/a615-tommy/",
+          "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
+          "publishedAt": "2026-12-08T18:01:46.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+          "url": "https://testguild.com/podcast/n201-dec07/",
+          "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
+          "publishedAt": "2026-12-07T21:15:36.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "A Practical Test for Saved Playwright Logins",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/a-practical-test-for-saved-playwright-logins/",
+          "summary": "You ran a local Chromium fixture with a session cookie, a localStorage marker, an IndexedDB entry and an unsubmitted form field. The default Playwright export restored the cookie and localStorage in a fresh context. Enabling IndexedDB in the export…",
+          "publishedAt": "2026-12-07T15:33:21.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Improvements to GitHub Copilot usage reporting",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting…",
+          "publishedAt": "2026-12-12T00:11:13.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+          "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+          "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone…",
+          "publishedAt": "2026-12-11T15:19:49.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+          "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+          "summary": "Terraform Enterprise 2.1 introduces new capabilities to strengthen infrastructure governance, streamline automation, and simplify enterprise infrastructure operations.",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "source": "HashiCorp",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+          "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+          "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-11T09:33:14.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Turning watts into tokens without melting the rack",
+          "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+          "summary": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization are shaping AI infrastructure, and why real-time industrial…",
+          "publishedAt": "2026-12-11T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+          "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability. By Mark Silvester",
+          "publishedAt": "2026-12-10T20:10:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+          "url": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/",
+          "summary": "In the middle of the night two years ago, TensorWave DevOps and Infrastructure manager Josh O’Brien was trying to figure The post The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs appeared first on The New Stack.",
+          "publishedAt": "2026-12-10T18:49:37.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Amazon ECR Public: One registry for free and premium container content",
+          "url": "https://thenewstack.io/ecr-public-premium-repositories/",
+          "summary": "Developers rely on container images from third-party software publishers throughout the application development lifecycle. Teams need access to trusted container The post Amazon ECR Public: One registry for free and premium container content appeared first…",
+          "publishedAt": "2026-12-10T17:50:21.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
+          "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
+          "summary": "AWS CloudFormation and AWS CDK now support 88 AWS managed proactive controls for data protection and business continuity. The controls run before any resource changes to help developers and AI agents catch common deployment mistakes, such as deleting a…",
+          "publishedAt": "2026-12-09T18:50:31.000Z",
+          "source": "AWS DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ito.ai is Joining Docker",
+          "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+          "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the…",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "December patches for Azure DevOps Server",
+          "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+          "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published…",
+          "publishedAt": "2026-12-09T01:09:05.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Use Docker Sandboxes with Aider",
+          "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+          "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
+          "publishedAt": "2026-12-08T14:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Is your software post-quantum safe? Check it from your SBOM in two minutes",
+          "url": "https://dev.to/simonpn/is-your-software-post-quantum-safe-check-it-from-your-sbom-in-two-minutes-374",
+          "summary": "Originally published at cbom.app. Written with AI assistance; every command was run before publishing. Customers and security questionnaires have started to ask a new question: which cryptography does your product use, and what happens to it when quantum…",
+          "publishedAt": "2026-12-12T10:51:40.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Keycloak and post-quantum: what signs your tokens",
+          "url": "https://dev.to/simonpn/keycloak-and-post-quantum-what-signs-your-tokens-1ii",
+          "summary": "Originally published at cbom.app, where the SBOM and raw outputs behind this post can be downloaded. Written with AI assistance and checked by hand against the Keycloak source. Keycloak 26.8.2 signs tokens and SAML assertions with RSA by default and has no…",
+          "publishedAt": "2026-12-12T10:51:21.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
+          "url": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/",
+          "summary": "Gaming company Nazara Technologies has disclosed a cybersecurity incident involving its subsidiary and Kiddopia parent Paper Boat Apps. The cyber…",
+          "publishedAt": "2026-12-12T09:59:35.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "publishedAt": "2026-12-12T07:37:42.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "publishedAt": "2026-12-11T21:49:15.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "VMware now requires “entitlement-verified logins” to access support articles",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+          "publishedAt": "2026-12-11T21:21:37.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+          "publishedAt": "2026-12-11T21:14:28.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+          "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+          "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+          "publishedAt": "2026-12-11T21:13:30.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+          "publishedAt": "2026-12-11T20:56:01.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+          "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+          "publishedAt": "2026-12-11T19:31:02.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Bamboo issues second security alert in two months after account breach",
+          "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+          "summary": "The latest breach affected accounts on Bamboo’s own platform, where customers buy and sell shares, and withdraw money. It comes as the firm expands access to Nigeria’s stock market.",
+          "publishedAt": "2026-12-11T18:36:11.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Teaching a Local LLM to Say “I Don't Know”: RAG with Ollama",
+          "url": "https://dev.to/sascha-ms/teaching-a-local-llm-to-say-i-dont-know-rag-with-ollama-m7d",
+          "summary": "Picture this: you ask your private notes a question, and a local model answers confidently, fluently, and completely made up. Your notes never mentioned the topic. The model just did what language models are trained to do: sound helpful. That is the…",
+          "publishedAt": "2026-12-12T10:52:03.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "One-shot fifteen minute game creation as an AI benchmark",
+          "url": "https://news.ycombinator.com/item?id=50864361",
+          "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game…",
+          "publishedAt": "2026-12-12T10:19:00.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listings",
+          "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
+          "summary": "Fintech company Navi has filed its draft red herring prospectus (DRHP) for an initial public offering (IPO), comprising solely a…",
+          "publishedAt": "2026-12-12T10:13:29.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
+          "url": "https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/",
+          "summary": "Go Digit General Insurance has received an arbitration notice from InsuranceDekho parent Girnar Insurance Brokers over alleged unpaid brokerage dues…",
+          "publishedAt": "2026-12-12T09:47:04.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
+          "url": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/",
+          "summary": "An American CEO falls for the charms of a Chinese “spy”. When the affair comes to light, the whole world…",
+          "publishedAt": "2026-12-12T09:30:44.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+          "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while…",
+          "publishedAt": "2026-12-12T07:54:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+          "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+          "summary": "Founders can complete key incorporation steps through a conversation with RAY, from selecting a business structure to preparing documents for MCA filing From idea to incorporation: How Razorpay Rize is using AI to help founders get started OR Razorpay Rize…",
+          "publishedAt": "2026-12-12T05:30:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "url": "https://rdui.app",
+          "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying…",
+          "publishedAt": "2026-12-12T03:38:42.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
+          "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
+          "summary": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
+          "publishedAt": "2026-12-12T03:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Why DeepTech needs a different investment playbook: What VCs look for beyond revenue and valuations",
+          "url": "https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations",
+          "summary": "DeepTech startups need a different yardstick for assessing their potential, with investors looking beyond revenue and growth to technical milestones, IP strength and commercialisation readiness.",
+          "publishedAt": "2026-12-12T02:35:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+          "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+          "publishedAt": "2026-12-12T01:00:00.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+          "publishedAt": "2026-12-12T00:11:21.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
