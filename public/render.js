@@ -130,16 +130,61 @@ const PERSONAL = `<section class="my-edition" id="my-edition" aria-labelledby="m
 
 `;
 
+// Back issues are a calendar, not a wall of links.
+const ARCHIVE_START = '2026-11-01';
+const DOW = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+const pad2 = (n) => String(n).padStart(2, '0');
+
+/** One small month grid per month of the archive, each day linking to its edition. */
+function calendarMonths(dates, currentDate, href) {
+  const available = [...new Set(dates.filter((d) => d >= ARCHIVE_START))].sort();
+  if (!available.length) return '';
+  const have = new Set(available);
+  const last = available.at(-1);
+  const [y0, m0] = available[0].split('-').map(Number);
+  const [y1, m1] = last.split('-').map(Number);
+
+  const months = [];
+  const stop = Date.UTC(y1, m1 - 1, 1);
+  for (let cursor = Date.UTC(y0, m0 - 1, 1); cursor <= stop; ) {
+    const at = new Date(cursor);
+    const year = at.getUTCFullYear();
+    const month = at.getUTCMonth();
+    const days = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+    const lead = (new Date(Date.UTC(year, month, 1)).getUTCDay() + 6) % 7; // weeks start Monday
+
+    const cells = DOW.map((d) => `<span class="cal-dow" aria-hidden="true">${d}</span>`);
+    for (let i = 0; i < lead; i += 1) cells.push('<span class="cal-day is-blank"></span>');
+
+    for (let day = 1; day <= days; day += 1) {
+      const iso = `${year}-${pad2(month + 1)}-${pad2(day)}`;
+      if (have.has(iso)) {
+        const current = iso === currentDate;
+        const label = new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+        cells.push(`<a class="cal-day${current ? ' is-current' : ''}" href="${href(iso)}"${current ? ' aria-current="page"' : ''} aria-label="${esc(label)}">${day}</a>`);
+      } else if (iso > last) {
+        cells.push('<span class="cal-day is-blank"></span>');
+      } else {
+        cells.push(`<span class="cal-day is-missing" aria-hidden="true">${day}</span>`);
+      }
+    }
+
+    const label = at.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    months.push(`<div class="cal">
+        <p class="cal-month">${esc(label)}</p>
+        <div class="cal-grid">${cells.join('')}</div>
+      </div>`);
+    cursor = Date.UTC(year, month + 1, 1);
+  }
+  return months.join('\n      ');
+}
+
 export function renderEdition(edition, { base = '', dates = [], number = 1, personal = false } = {}) {
   const { stats, date, generatedAt, sections } = edition;
   const filled = sections.filter((s) => s.stories.length > 0);
   const printed = stats.published;
   const editionPage = (d) => (base === '' ? `editions/${d}.html` : `${d}.html`);
-
-  const backIssues = dates
-    .slice(0, 30)
-    .map((d) => `<li${d === date ? ' class="current"' : ''}><a href="${esc(editionPage(d))}">${esc(longDate(d).replace(/^\w+, /, ''))}</a></li>`)
-    .join('\n            ');
+  const backIssues = calendarMonths(dates, date, editionPage);
 
   return `<!doctype html>
 <html lang="en">
@@ -176,9 +221,10 @@ ${personal ? `<p class="invite" id="invite" hidden>Read the paper from sources o
 ${personal ? PERSONAL : ''}<footer class="colophon">
   <section class="back-issues">
     <h2>Back Issues</h2>
-    <ul>
-            ${backIssues}
-    </ul>
+    <p class="back-issues-note">Every edition since 1 November 2026 — pick a day.</p>
+    <div class="calendar-months">
+      ${backIssues}
+    </div>
   </section>
   <div class="imprint">
     <p class="imprint-mark">The Tech Express</p>

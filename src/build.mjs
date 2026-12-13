@@ -73,7 +73,7 @@ async function main() {
   for (const failure of failures) console.log(`  ! ${failure}`);
 }
 
-async function renderAll() {
+export async function renderAll() {
   const files = (await readdir(EDITIONS)).filter((f) => f.endsWith('.json')).sort();
   const editions = await Promise.all(files.map(async (f) => JSON.parse(await readFile(join(EDITIONS, f), 'utf8'))));
   const dates = editions.map((e) => e.date).reverse(); // newest first

@@ -121,19 +121,37 @@ test('renderContent is the swappable half of the page and refuses javascript: li
 
 test('renders a page that links every story and escapes markup', () => {
   const html = renderEdition({
-    date: '2026-10-30',
-    generatedAt: '2026-10-30T18:00:00.000Z',
+    date: '2026-11-03',
+    generatedAt: '2026-11-03T18:00:00.000Z',
     stats: { wires: 3, wiresOk: 3, fetched: 9, published: 2, sources: 2, regions: ['Europe', 'Asia'], failures: [] },
-    lead: { title: 'A <script> lead', url: 'https://e.test/lead', summary: 'Big news & more.', source: 'Wire', region: 'Europe', publishedAt: '2026-10-30T17:00:00.000Z', desk: 'DevOps' },
+    lead: { title: 'A <script> lead', url: 'https://e.test/lead', summary: 'Big news & more.', source: 'Wire', region: 'Europe', publishedAt: '2026-11-03T17:00:00.000Z', desk: 'DevOps' },
     sections: [
-      { name: 'Development', slug: 'development', stories: [{ title: 'Dek story', url: 'https://e.test/d', summary: 'Ship it.', source: 'Wire', region: 'Asia', publishedAt: '2026-10-30T16:00:00.000Z', desk: 'Development' }] },
+      { name: 'Development', slug: 'development', stories: [{ title: 'Dek story', url: 'https://e.test/d', summary: 'Ship it.', source: 'Wire', region: 'Asia', publishedAt: '2026-11-03T16:00:00.000Z', desk: 'Development' }] },
       { name: 'Testing', slug: 'testing', stories: [] },
     ],
-  }, { base: '', dates: ['2026-10-29', '2026-10-30'], number: 2 });
+  }, { base: '', dates: ['2026-11-03', '2026-11-02'], number: 4 });
 
   assert.match(html, /The Tech Express/);
   assert.ok(html.includes('https://e.test/d'), 'story link is printed');
   assert.ok(!html.includes('<script>'), 'headline markup is escaped');
-  assert.ok(html.includes('editions/2026-10-29.html'), 'back issues link to archives');
+  assert.ok(html.includes('editions/2026-11-02.html'), 'the calendar links each day to its edition');
   assert.ok(!html.includes('id="testing"'), 'empty desks are omitted');
+});
+
+test('back issues are a calendar from 1 November, with gaps left unlinked', () => {
+  const html = renderEdition({
+    date: '2026-12-03',
+    generatedAt: '2026-12-03T18:00:00.000Z',
+    stats: { wires: 1, wiresOk: 1, fetched: 1, published: 1, sources: 1, regions: ['Europe'], failures: [] },
+    lead: { title: 'Lead', url: 'https://e.test/l', summary: '', source: 'Wire', region: 'Europe', publishedAt: '2026-12-03T17:00:00.000Z', desk: 'DevOps' },
+    sections: [{ name: 'Development', slug: 'development', stories: [] }],
+  }, { base: '', dates: ['2026-12-03', '2026-12-01', '2026-11-01', '2026-10-31'], number: 9 });
+
+  assert.ok(html.includes('November 2026'), 'the first month of the archive is rendered');
+  assert.ok(html.includes('December 2026'), 'and the latest');
+  assert.ok(html.includes('editions/2026-11-01.html'), 'the archive opens on 1 November');
+  assert.ok(!html.includes('editions/2026-10-31.html'), 'anything before 1 November is left out');
+  assert.ok(html.includes('cal-day is-missing'), 'days with no edition are shown but not linked');
+  assert.ok(html.includes('cal-day is-current'), 'the issue being read is marked');
+  assert.ok(html.includes('aria-current="page"'));
 });
