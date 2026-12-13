@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:23:33.435Z",
+  "generatedAt": "2026-12-13T09:39:07.943Z",
   "stats": {
     "wires": 40,
-    "wiresOk": 38,
-    "fetched": 3736,
-    "published": 59,
+    "wiresOk": 39,
+    "fetched": 3756,
+    "published": 60,
     "sources": 25,
     "regions": [
       "Africa",
@@ -15,33 +15,23 @@
       "North America"
     ],
     "failures": [
-      "Tech.eu: HTTP 403",
-      "Hacker News: fetch failed"
+      "Tech.eu: HTTP 403"
     ]
   },
   "lead": {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment…",
-    "publishedAt": "2026-12-12T19:13:02.000Z",
-    "source": "The Verge",
-    "region": "North America",
-    "desk": "DevSecOps"
+    "title": "RScode: A VSCode Clone in Rust",
+    "url": "https://github.com/rokartur/rscode",
+    "summary": "",
+    "publishedAt": "2026-12-13T04:45:00.000Z",
+    "source": "Hacker News",
+    "region": "Global",
+    "desk": "Development"
   },
   "sections": [
     {
       "name": "Development",
       "slug": "development",
       "stories": [
-        {
-          "title": "EV Charging Controllers: How Embedded Software Powers India's Electric Mobility Push",
-          "url": "https://dev.to/embeddskills_50e419edd868/ev-charging-controllers-how-embedded-software-powers-indias-electric-mobility-push-5902",
-          "summary": "A charging station is a power converter with a computer attached. The computer decides when the converter is allowed to touch the car. That decision runs through a 1 kHz pilot signal, a resistor in the cable, a contactor feedback and a temperature sensor…",
-          "publishedAt": "2026-12-13T09:19:58.000Z",
-          "source": "DEV Community",
-          "region": "Global",
-          "desk": "Development"
-        },
         {
           "title": "Decision models in GitHub Copilot",
           "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
@@ -56,6 +46,15 @@
           "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
           "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger…",
           "publishedAt": "2026-12-12T17:20:14.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+          "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+          "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The…",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
           "source": "The Verge",
           "region": "North America",
           "desk": "Development"
@@ -131,15 +130,6 @@
           "source": "The New Stack",
           "region": "North America",
           "desk": "Development"
-        },
-        {
-          "title": "Why dim software factories are the way forward",
-          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in…",
-          "publishedAt": "2026-12-11T18:23:07.000Z",
-          "source": "MIT Technology Review",
-          "region": "North America",
-          "desk": "Development"
         }
       ]
     },
@@ -154,6 +144,15 @@
           "publishedAt": "2026-12-13T02:30:00.000Z",
           "source": "YourStory",
           "region": "Asia",
+          "desk": "Testing"
+        },
+        {
+          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "summary": "",
+          "publishedAt": "2026-12-13T01:05:38.000Z",
+          "source": "Hacker News",
+          "region": "Global",
           "desk": "Testing"
         },
         {
@@ -367,10 +366,10 @@
       "slug": "devsecops",
       "stories": [
         {
-          "title": "Agent Skills Are Multiplying — Who Manages Versions, Permissions, and Audit Logs?",
-          "url": "https://dev.to/fenju_fu/agent-skills-are-multiplying-who-manages-versions-permissions-and-audit-logs-icg",
-          "summary": "Today's GitHub Trending tells a clear story: Agent capabilities are becoming pluggable modules. Three repos, same pattern. The Pattern: Skills, Not Scripts cloudflare/security-audit-skill wraps multi-phase security audits into a \"coding-agent skill\" — not…",
-          "publishedAt": "2026-12-13T09:20:00.000Z",
+          "title": "Small-office risk from cleartext Tenda A9 management traffic",
+          "url": "https://dev.to/facilishz/small-office-risk-from-cleartext-tenda-a9-management-traffic-3d90",
+          "summary": "Small-office risk from cleartext Tenda A9 management traffic A small device with a real management secret CVE-2026-146490 affects the Tenda A9 N300 Wireless Universal Range Extender. The vulnerable path sends login credentials and password change data over…",
+          "publishedAt": "2026-12-13T09:32:09.000Z",
           "source": "DEV Community",
           "region": "Global",
           "desk": "DevSecOps"
@@ -382,6 +381,15 @@
           "publishedAt": "2026-12-12T19:30:01.000Z",
           "source": "Inc42",
           "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment…",
+          "publishedAt": "2026-12-12T19:13:02.000Z",
+          "source": "The Verge",
+          "region": "North America",
           "desk": "DevSecOps"
         },
         {
@@ -472,19 +480,28 @@
       "slug": "etc",
       "stories": [
         {
-          "title": "Letting agents edit shared work safely",
-          "url": "https://dev.to/dks/letting-agents-edit-shared-work-safely-2lnk",
-          "summary": "Previously: Build your block once: what a product team gets. The first time a person sees an agent change a document they care about, they ask one question: \"What did it just do to my work?\" If you can't answer that in a few seconds, people stop letting…",
-          "publishedAt": "2026-12-13T09:19:52.000Z",
+          "title": "Adding an AI Shopping Assistant: What to Get Right First",
+          "url": "https://dev.to/axidort/adding-an-ai-shopping-assistant-what-to-get-right-first-2ke9",
+          "summary": "If you are about to add a chat assistant to a store, this is the checklist I would run before picking a vendor or a model. It first appeared on ByteSprint. An on-site AI assistant is easy to switch on and hard to get right. Most of the work is not the chat…",
+          "publishedAt": "2026-12-13T09:30:31.000Z",
           "source": "DEV Community",
           "region": "Global",
           "desk": "Etc"
         },
         {
-          "title": "Your AI assistant answers. Who keeps the work?",
-          "url": "https://dev.to/dks/your-ai-assistant-answers-who-keeps-the-work-5g2e",
-          "summary": "It is Monday morning, and a problem lands on your desk. It is not a hard problem, but it touches four systems at once. You need four answers before lunch, and each answer lives in a different product. So you do what anyone would do today: you ask each…",
-          "publishedAt": "2026-12-13T09:19:50.000Z",
+          "title": "Embedded systems in Indian healthcare: building a low-cost vital signs monitor",
+          "url": "https://dev.to/embeddskills_50e419edd868/embedded-systems-in-indian-healthcare-building-a-low-cost-vital-signs-monitor-88e",
+          "summary": "An ESP32, a pulse oximeter sensor and a body-temperature sensor can show a heart rate, a temperature and a ratio that looks like oxygen saturation on an OLED for about ₹3,000 in parts. A clinic can use that device only after the numbers have been compared…",
+          "publishedAt": "2026-12-13T09:30:29.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "SLO SLA training: a free 6-module course, from SLI to contract",
+          "url": "https://dev.to/spanobserver/slo-sla-training-a-free-6-module-course-from-sli-to-contract-1hl2",
+          "summary": "You talk about SLOs in meetings, but nobody agrees on what an error budget is, and the customer contract shows a figure the team has never measured? This free SLO SLA training fits in six modules: define SLI, SLO and SLA, compute an error budget and a burn…",
+          "publishedAt": "2026-12-13T09:30:19.000Z",
           "source": "DEV Community",
           "region": "Global",
           "desk": "Etc"
@@ -514,6 +531,15 @@
           "publishedAt": "2026-12-13T05:30:15.000Z",
           "source": "Inc42",
           "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "url": "https://news.ycombinator.com/item?id=50872798",
+          "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+          "publishedAt": "2026-12-13T04:16:47.000Z",
+          "source": "Hacker News",
+          "region": "Global",
           "desk": "Etc"
         },
         {
@@ -558,24 +584,6 @@
           "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
           "publishedAt": "2026-12-12T20:00:00.000Z",
           "source": "TechCrunch",
-          "region": "North America",
-          "desk": "Etc"
-        },
-        {
-          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-          "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-          "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-          "publishedAt": "2026-12-12T18:06:17.000Z",
-          "source": "TechCrunch",
-          "region": "North America",
-          "desk": "Etc"
-        },
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a…",
-          "publishedAt": "2026-12-12T17:24:57.000Z",
-          "source": "The Verge",
           "region": "North America",
           "desk": "Etc"
         }
