@@ -679,53 +679,38 @@ a:focus-visible {
   color: var(--ink-3);
 }
 
-.calendar-months {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(146px, 1fr));
-  gap: 1.1rem 1.8rem;
+.issue-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.7rem;
 }
 
-.cal-month {
-  margin: 0 0 0.3rem;
-  font: 700 9.5px/1.3 var(--sans);
+.issue-label {
+  font: 700 10px/1.4 var(--sans);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-2);
 }
 
-.cal-grid {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 1px;
-  font: 500 10.5px/1.65 var(--sans);
-}
-
-.cal-dow {
-  text-align: center;
-  font-size: 8.5px;
-  color: var(--ink-3);
-}
-
-.cal-day { text-align: center; color: var(--ink-3); }
-
-a.cal-day {
+#issue-date {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: #fffdf7;
   color: var(--ink);
-  text-decoration: none;
+  font: 500 12.5px/1.4 var(--sans);
 }
 
-a.cal-day:hover {
-  background: var(--ink);
-  color: var(--sheet);
+#issue-date:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
 }
 
-.cal-day.is-current {
-  background: var(--accent);
-  color: var(--sheet);
-  font-weight: 700;
+.issue-hint {
+  font: 400 11.5px/1.5 var(--sans);
+  color: var(--accent);
 }
-
-.cal-day.is-missing { color: #c2b8a4; }
-.cal-day.is-blank { visibility: hidden; }
 
 .imprint p {
   margin: 0 0 0.5rem;

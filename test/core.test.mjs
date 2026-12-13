@@ -133,12 +133,13 @@ test('renders a page that links every story and escapes markup', () => {
 
   assert.match(html, /The Tech Express/);
   assert.ok(html.includes('https://e.test/d'), 'story link is printed');
-  assert.ok(!html.includes('<script>'), 'headline markup is escaped');
-  assert.ok(html.includes('editions/2026-11-02.html'), 'the calendar links each day to its edition');
+  assert.ok(html.includes('A &lt;script&gt; lead'), 'headline markup is escaped');
+  assert.ok(html.includes('data-issue-template="editions/{date}.html"'), 'the picker knows how to build an archive URL');
+  assert.ok(html.includes('id="issue-date"'), 'back issues use the native date picker');
   assert.ok(!html.includes('id="testing"'), 'empty desks are omitted');
 });
 
-test('back issues are a calendar from 1 November, with gaps left unlinked', () => {
+test('back issues are a native date picker bounded to the archive', () => {
   const html = renderEdition({
     date: '2026-12-03',
     generatedAt: '2026-12-03T18:00:00.000Z',
@@ -147,11 +148,14 @@ test('back issues are a calendar from 1 November, with gaps left unlinked', () =
     sections: [{ name: 'Development', slug: 'development', stories: [] }],
   }, { base: '', dates: ['2026-12-03', '2026-12-01', '2026-11-01', '2026-10-31'], number: 9 });
 
-  assert.ok(html.includes('November 2026'), 'the first month of the archive is rendered');
-  assert.ok(html.includes('December 2026'), 'and the latest');
-  assert.ok(html.includes('editions/2026-11-01.html'), 'the archive opens on 1 November');
-  assert.ok(!html.includes('editions/2026-10-31.html'), 'anything before 1 November is left out');
-  assert.ok(html.includes('cal-day is-missing'), 'days with no edition are shown but not linked');
-  assert.ok(html.includes('cal-day is-current'), 'the issue being read is marked');
-  assert.ok(html.includes('aria-current="page"'));
+  assert.ok(html.includes('type="date"'), 'it is an HTML date input');
+  assert.ok(html.includes('min="2026-11-01"'), 'the archive starts on 1 November');
+  assert.ok(html.includes('max="2026-12-03"'), 'and ends at the latest edition');
+  assert.ok(html.includes('value="2026-12-03"'), 'the issue being read is preselected');
+
+  const dates = /data-issue-dates="([^"]+)"/.exec(html)[1].split(',');
+  assert.equal(dates[0], '2026-11-01');
+  assert.equal(dates.at(-1), '2026-12-03');
+  assert.ok(!dates.includes('2026-10-31'), 'anything before 1 November is left out');
+  assert.ok(html.includes('aria-live="polite"'), 'the "no edition that day" note is announced');
 });

@@ -130,61 +130,45 @@ const PERSONAL = `<section class="my-edition" id="my-edition" aria-labelledby="m
 
 `;
 
-// Back issues are a calendar, not a wall of links.
+// Back issues: the browser's own date picker, limited to the days that actually exist.
 const ARCHIVE_START = '2026-11-01';
-const DOW = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
-const pad2 = (n) => String(n).padStart(2, '0');
 
-/** One small month grid per month of the archive, each day linking to its edition. */
-function calendarMonths(dates, currentDate, href) {
+function issuePicker(dates, currentDate, template) {
   const available = [...new Set(dates.filter((d) => d >= ARCHIVE_START))].sort();
   if (!available.length) return '';
-  const have = new Set(available);
-  const last = available.at(-1);
-  const [y0, m0] = available[0].split('-').map(Number);
-  const [y1, m1] = last.split('-').map(Number);
+  const value = available.includes(currentDate) ? currentDate : available.at(-1);
 
-  const months = [];
-  const stop = Date.UTC(y1, m1 - 1, 1);
-  for (let cursor = Date.UTC(y0, m0 - 1, 1); cursor <= stop; ) {
-    const at = new Date(cursor);
-    const year = at.getUTCFullYear();
-    const month = at.getUTCMonth();
-    const days = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
-    const lead = (new Date(Date.UTC(year, month, 1)).getUTCDay() + 6) % 7; // weeks start Monday
-
-    const cells = DOW.map((d) => `<span class="cal-dow" aria-hidden="true">${d}</span>`);
-    for (let i = 0; i < lead; i += 1) cells.push('<span class="cal-day is-blank"></span>');
-
-    for (let day = 1; day <= days; day += 1) {
-      const iso = `${year}-${pad2(month + 1)}-${pad2(day)}`;
-      if (have.has(iso)) {
-        const current = iso === currentDate;
-        const label = new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-        cells.push(`<a class="cal-day${current ? ' is-current' : ''}" href="${href(iso)}"${current ? ' aria-current="page"' : ''} aria-label="${esc(label)}">${day}</a>`);
-      } else if (iso > last) {
-        cells.push('<span class="cal-day is-blank"></span>');
-      } else {
-        cells.push(`<span class="cal-day is-missing" aria-hidden="true">${day}</span>`);
-      }
-    }
-
-    const label = at.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-    months.push(`<div class="cal">
-        <p class="cal-month">${esc(label)}</p>
-        <div class="cal-grid">${cells.join('')}</div>
-      </div>`);
-    cursor = Date.UTC(year, month + 1, 1);
-  }
-  return months.join('\n      ');
+  return `<div class="issue-picker">
+      <label class="issue-label" for="issue-date">Read an issue</label>
+      <input type="date" id="issue-date" min="${available[0]}" max="${available.at(-1)}" value="${value}" data-issue-template="${esc(template)}" data-issue-dates="${available.join(',')}">
+      <span class="issue-hint" id="issue-hint" role="status" aria-live="polite"></span>
+    </div>
+    <script>
+      (function () {
+        var picker = document.getElementById('issue-date');
+        var hint = document.getElementById('issue-hint');
+        if (!picker || !hint) return;
+        var available = new Set(picker.dataset.issueDates.split(','));
+        picker.addEventListener('change', function () {
+          var value = picker.value;
+          if (!value) return;
+          if (!available.has(value)) {
+            var when = new Date(value + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+            hint.textContent = 'No edition on ' + when + '.';
+            return;
+          }
+          hint.textContent = '';
+          window.location.href = picker.dataset.issueTemplate.replace('{date}', value);
+        });
+      })();
+    </script>`;
 }
 
 export function renderEdition(edition, { base = '', dates = [], number = 1, personal = false } = {}) {
   const { stats, date, generatedAt, sections } = edition;
   const filled = sections.filter((s) => s.stories.length > 0);
   const printed = stats.published;
-  const editionPage = (d) => (base === '' ? `editions/${d}.html` : `${d}.html`);
-  const backIssues = calendarMonths(dates, date, editionPage);
+  const backIssues = issuePicker(dates, date, base === '' ? 'editions/{date}.html' : '{date}.html');
 
   return `<!doctype html>
 <html lang="en">
@@ -221,10 +205,8 @@ ${personal ? `<p class="invite" id="invite" hidden>Read the paper from sources o
 ${personal ? PERSONAL : ''}<footer class="colophon">
   <section class="back-issues">
     <h2>Back Issues</h2>
-    <p class="back-issues-note">Every edition since 1 November 2026 — pick a day.</p>
-    <div class="calendar-months">
-      ${backIssues}
-    </div>
+    <p class="back-issues-note">Every edition since 1 November 2026.</p>
+    ${backIssues}
   </section>
   <div class="imprint">
     <p class="imprint-mark">The Tech Express</p>
