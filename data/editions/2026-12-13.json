@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T02:46:46.428Z",
+  "generatedAt": "2026-12-13T09:23:33.435Z",
   "stats": {
     "wires": 40,
-    "wiresOk": 39,
-    "fetched": 3756,
+    "wiresOk": 38,
+    "fetched": 3736,
     "published": 59,
     "sources": 25,
     "regions": [
@@ -15,17 +15,18 @@
       "North America"
     ],
     "failures": [
-      "Tech.eu: HTTP 403"
+      "Tech.eu: HTTP 403",
+      "Hacker News: fetch failed"
     ]
   },
   "lead": {
-    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-    "summary": "",
-    "publishedAt": "2026-12-13T01:05:38.000Z",
-    "source": "Hacker News",
-    "region": "Global",
-    "desk": "Testing"
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment…",
+    "publishedAt": "2026-12-12T19:13:02.000Z",
+    "source": "The Verge",
+    "region": "North America",
+    "desk": "DevSecOps"
   },
   "sections": [
     {
@@ -33,19 +34,10 @@
       "slug": "development",
       "stories": [
         {
-          "title": "We scored 60 developer sites on AI-readability: mean 54/100, and 31 publish no JSON-LD at all",
-          "url": "https://dev.to/codered-engine/we-scored-60-developer-sites-on-ai-readability-mean-54100-and-31-publish-no-json-ld-at-all-28p1",
-          "summary": "Everyone says \"AI will read your site\". Almost nobody measures whether it can. So we measured 60 sites that developers use every day, with the same eleven checks our paid audit runs, one run per site, on 13 December 2026 between 02:36 and 02:38 UTC. Each…",
-          "publishedAt": "2026-12-13T02:44:12.000Z",
-          "source": "DEV Community",
-          "region": "Global",
-          "desk": "Development"
-        },
-        {
-          "title": "Gaming Workspace Membership API: Enforcing Multi-Tenant Boundaries After Phone Login",
-          "url": "https://dev.to/sunspirevalerius59/gaming-workspace-membership-api-enforcing-multi-tenant-boundaries-after-phone-login-1amc",
-          "summary": "Use an explicit workspace membership model for the gaming app's multi-tenant API, with phone one-time-code login as a separate authentication step. Check organization authorization on every protected request. The deciding constraint is abuse: proving…",
-          "publishedAt": "2026-12-13T02:43:48.000Z",
+          "title": "EV Charging Controllers: How Embedded Software Powers India's Electric Mobility Push",
+          "url": "https://dev.to/embeddskills_50e419edd868/ev-charging-controllers-how-embedded-software-powers-indias-electric-mobility-push-5902",
+          "summary": "A charging station is a power converter with a computer attached. The computer decides when the converter is allowed to touch the car. That decision runs through a 1 kHz pilot signal, a resistor in the cable, a contactor feedback and a temperature sensor…",
+          "publishedAt": "2026-12-13T09:19:58.000Z",
           "source": "DEV Community",
           "region": "Global",
           "desk": "Development"
@@ -139,6 +131,15 @@
           "source": "The New Stack",
           "region": "North America",
           "desk": "Development"
+        },
+        {
+          "title": "Why dim software factories are the way forward",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in…",
+          "publishedAt": "2026-12-11T18:23:07.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "Development"
         }
       ]
     },
@@ -180,6 +181,15 @@
           "publishedAt": "2026-12-12T00:36:06.000Z",
           "source": "GitHub Changelog",
           "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI-generated tests: When they verify and when they lie",
+          "url": "https://thenewstack.io/ai-generated-tests-false-passes/",
+          "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack.",
+          "publishedAt": "2026-12-11T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
           "desk": "Testing"
         },
         {
@@ -357,30 +367,21 @@
       "slug": "devsecops",
       "stories": [
         {
+          "title": "Agent Skills Are Multiplying — Who Manages Versions, Permissions, and Audit Logs?",
+          "url": "https://dev.to/fenju_fu/agent-skills-are-multiplying-who-manages-versions-permissions-and-audit-logs-icg",
+          "summary": "Today's GitHub Trending tells a clear story: Agent capabilities are becoming pluggable modules. Three repos, same pattern. The Pattern: Skills, Not Scripts cloudflare/security-audit-skill wraps multi-phase security audits into a \"coding-agent skill\" — not…",
+          "publishedAt": "2026-12-13T09:20:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
           "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
           "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
           "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
           "publishedAt": "2026-12-12T19:30:01.000Z",
           "source": "Inc42",
           "region": "Asia",
-          "desk": "DevSecOps"
-        },
-        {
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment…",
-          "publishedAt": "2026-12-12T19:13:02.000Z",
-          "source": "The Verge",
-          "region": "North America",
-          "desk": "DevSecOps"
-        },
-        {
-          "title": "Critical security update in Home Assistant 2026.12.2",
-          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-          "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
-          "publishedAt": "2026-12-12T17:04:55.000Z",
-          "source": "Hacker News",
-          "region": "Global",
           "desk": "DevSecOps"
         },
         {
@@ -408,6 +409,15 @@
           "publishedAt": "2026-12-12T10:06:50.000Z",
           "source": "SecurityWeek",
           "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
+          "url": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/",
+          "summary": "Gaming company Nazara Technologies has disclosed a cybersecurity incident involving its subsidiary and Kiddopia parent Paper Boat Apps. The cyber…",
+          "publishedAt": "2026-12-12T09:59:35.000Z",
+          "source": "Inc42",
+          "region": "Asia",
           "desk": "DevSecOps"
         },
         {
@@ -454,15 +464,6 @@
           "source": "BBC Technology",
           "region": "Europe",
           "desk": "DevSecOps"
-        },
-        {
-          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-          "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-          "publishedAt": "2026-12-11T19:31:02.000Z",
-          "source": "The Register",
-          "region": "Europe",
-          "desk": "DevSecOps"
         }
       ]
     },
@@ -471,21 +472,48 @@
       "slug": "etc",
       "stories": [
         {
-          "title": "Why your AI flashcard generator keeps failing on photos and notes (and a workflow that holds up)",
-          "url": "https://dev.to/glenkit/why-your-ai-flashcard-generator-keeps-failing-on-photos-and-notes-and-a-workflow-that-holds-up-2ajm",
-          "summary": "Someone on r/Anki put it bluntly this week: they feed notes and simple photos into a multimodal model to generate cards, and it \"was very efficient in older models\" — but now throws an error on every attempt, no matter how many times they retry. If you…",
-          "publishedAt": "2026-12-13T02:45:15.000Z",
+          "title": "Letting agents edit shared work safely",
+          "url": "https://dev.to/dks/letting-agents-edit-shared-work-safely-2lnk",
+          "summary": "Previously: Build your block once: what a product team gets. The first time a person sees an agent change a document they care about, they ask one question: \"What did it just do to my work?\" If you can't answer that in a few seconds, people stop letting…",
+          "publishedAt": "2026-12-13T09:19:52.000Z",
           "source": "DEV Community",
           "region": "Global",
           "desk": "Etc"
         },
         {
-          "title": "Structured Application Logging Across 3 Support Boundaries (JSON, Levels, PII Redaction)",
-          "url": "https://dev.to/ethanbrooks1647/structured-application-logging-across-3-support-boundaries-json-levels-pii-redaction-2nk",
-          "summary": "A support agent can finish an inference call while the customer is still waiting for an OTP or a useful reply. Structured JSON application logging helps a small SaaS investigate that gap, but indiscriminately logging every intermediate object buries the…",
-          "publishedAt": "2026-12-13T02:44:24.000Z",
+          "title": "Your AI assistant answers. Who keeps the work?",
+          "url": "https://dev.to/dks/your-ai-assistant-answers-who-keeps-the-work-5g2e",
+          "summary": "It is Monday morning, and a problem lands on your desk. It is not a hard problem, but it touches four systems at once. You need four answers before lunch, and each answer lives in a different product. So you do what anyone would do today: you ask each…",
+          "publishedAt": "2026-12-13T09:19:50.000Z",
           "source": "DEV Community",
           "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Voyager 1 resumes talking to engineers after a computer reset",
+          "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+          "summary": "Have you tried turning it off and on again? Allow two days for a reply",
+          "publishedAt": "2026-12-13T08:33:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+          "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal…",
+          "publishedAt": "2026-12-13T06:31:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+          "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+          "summary": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+          "publishedAt": "2026-12-13T05:30:15.000Z",
+          "source": "Inc42",
+          "region": "Asia",
           "desk": "Etc"
         },
         {
@@ -549,33 +577,6 @@
           "publishedAt": "2026-12-12T17:24:57.000Z",
           "source": "The Verge",
           "region": "North America",
-          "desk": "Etc"
-        },
-        {
-          "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
-          "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
-          "summary": "After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that…",
-          "publishedAt": "2026-12-12T16:57:42.000Z",
-          "source": "Inc42",
-          "region": "Asia",
-          "desk": "Etc"
-        },
-        {
-          "title": "You deleted the document. Why is your RAG assistant still quoting it?",
-          "url": "https://thenewstack.io/rag-failures-database-problems/",
-          "summary": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack.",
-          "publishedAt": "2026-12-12T16:20:00.000Z",
-          "source": "The New Stack",
-          "region": "North America",
-          "desk": "Etc"
-        },
-        {
-          "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
-          "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
-          "summary": "Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of…",
-          "publishedAt": "2026-12-12T15:22:32.000Z",
-          "source": "Inc42",
-          "region": "Asia",
           "desk": "Etc"
         }
       ]
