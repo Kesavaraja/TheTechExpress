@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T07:43:04.731Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3757,
+    "published": 60,
+    "sources": 25,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+    "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+    "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
+    "publishedAt": "2026-12-14T06:29:00.000Z",
+    "source": "The Register",
+    "region": "Europe",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Un 201 ne prouve pas une publication: lire l'état réel",
+          "url": "https://dev.to/devdusud/un-201-ne-prouve-pas-une-publication-lire-letat-reel-47lh",
+          "summary": "Le jour où l'API a dit oui et rien ne s'est passé Un script envoie un post à une API d'ordonnancement. Réponse: 201 Created. Le script logge « publié », le tableau de bord de l'outil affiche le post, et pendant des heures personne ne regarde plus loin. Le…",
+          "publishedAt": "2026-12-14T07:40:46.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How Can a Two-Character Fix Take 100,000 Input Tokens?",
+          "url": "https://dev.to/xiaodong_zhang_bd8dc835b3/how-can-a-two-character-fix-take-100000-input-tokens-42bl",
+          "summary": "I like using the case of a job that runs four times with retries set to zero to explain coding agent usage. If I show you the function first, you can probably fix it without opening an assistant. function attempts(config) { const retries = config.retries…",
+          "publishedAt": "2026-12-14T07:40:31.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Your coding agent has no idea what you did yesterday. Taset Neo wants to fix that — locally",
+          "url": "https://dev.to/ryan2027/your-coding-agent-has-no-idea-what-you-did-yesterday-taset-neo-wants-to-fix-that-locally-2jhn",
+          "summary": "Every coding agent session starts with the same amnesia. It knows your repo, but not the pricing page you stared at, the error thread you read, or the decision you made in a doc yesterday. Taset Neo, a brand-new open-source project (MIT, created December…",
+          "publishedAt": "2026-12-14T07:40:22.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Meta platforms face disruption reports in India",
+          "url": "https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india",
+          "summary": "Reported issues included messaging and app access on WhatsApp, app and feed problems on Instagram, and app, feed and publishing issues on Facebook.",
+          "publishedAt": "2026-12-14T06:05:39.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "High Disruption WhatsApp Business API",
+          "url": "https://metastatus.com/whatsapp-business-api",
+          "summary": "",
+          "publishedAt": "2026-12-14T05:34:22.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "url": "https://vurt.org/articles/leaving-canonical/",
+          "summary": "",
+          "publishedAt": "2026-12-13T23:31:19.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "summary": "",
+          "publishedAt": "2026-12-13T21:00:31.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "publishedAt": "2026-12-13T19:33:17.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+          "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half…",
+          "publishedAt": "2026-12-13T15:59:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Decision models in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-12T20:14:56.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Class54 is building an offline-first edtech app for African students",
+          "url": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/",
+          "summary": "How three founders built Class54, a Nigerian edtech platform that helps students prepare for examinations such as UTME and WASSCE.",
+          "publishedAt": "2026-12-12T11:19:47.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Development"
+        },
+        {
+          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+          "publishedAt": "2026-12-12T09:30:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "I’m running browser tests from my terminal in natural language",
+          "url": "https://thenewstack.io/natural-language-browser-testing/",
+          "summary": "I’ve found a faster way to test my code: describe what I want to test in plain English, run it The post I’m running browser tests from my terminal in natural language appeared first on The New Stack.",
+          "publishedAt": "2026-12-13T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Why I’m returning the hottest cameras of the year",
+          "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+          "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any…",
+          "publishedAt": "2026-12-13T14:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+          "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+          "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the…",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+          "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
+          "summary": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show The post OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack.",
+          "publishedAt": "2026-12-12T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first…",
+          "publishedAt": "2026-12-12T00:36:06.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI-generated tests: When they verify and when they lie",
+          "url": "https://thenewstack.io/ai-generated-tests-false-passes/",
+          "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack.",
+          "publishedAt": "2026-12-11T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "v1.66.0",
+          "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+          "summary": "🔁 More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message. The largest matching count applies, and the…",
+          "publishedAt": "2026-12-10T20:33:27.000Z",
+          "source": "Playwright Releases",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Lessons Learned from the Insurance Domain in API Testing",
+          "url": "https://www.softwaretestingmagazine.com/videos/lessons-learned-from-the-insurance-domain-in-api-testing/",
+          "summary": "Traditional API testing approaches fall short when dealing with complex business domains. While e-commerce APIs typically involve straightforward CRUD operations with simple JSON payloads, complex industries such as insurance present unique challenges with…",
+          "publishedAt": "2026-12-09T13:31:54.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Google’s Nano Banana 3 Makes AI Images Easier to Edit",
+          "url": "https://www.techrepublic.com/article/news-google-nano-banana-3-image-editing/",
+          "summary": "Google’s Nano Banana 3 adds layered image editing and editable text via API. See how businesses can access it, what it costs, and what to test first. The post Google’s Nano Banana 3 Makes AI Images Easier to Edit appeared first on TechRepublic.",
+          "publishedAt": "2026-12-08T19:09:18.000Z",
+          "source": "TechRepublic Developer",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+          "url": "https://testguild.com/podcast/a615-tommy/",
+          "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
+          "publishedAt": "2026-12-08T18:01:46.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+          "url": "https://testguild.com/podcast/n201-dec07/",
+          "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
+          "publishedAt": "2026-12-07T21:15:36.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "A Practical Test for Saved Playwright Logins",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/a-practical-test-for-saved-playwright-logins/",
+          "summary": "You ran a local Chromium fixture with a session cookie, a localStorage marker, an IndexedDB entry and an unsubmitted form field. The default Playwright export restored the cookie and localStorage in a fresh context. Enabling IndexedDB in the export…",
+          "publishedAt": "2026-12-07T15:33:21.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+          "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
+          "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure appeared first on The New Stack.",
+          "publishedAt": "2026-12-12T17:00:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Improvements to GitHub Copilot usage reporting",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting…",
+          "publishedAt": "2026-12-12T00:11:13.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+          "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+          "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone…",
+          "publishedAt": "2026-12-11T15:19:49.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+          "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+          "summary": "Terraform Enterprise 2.1 introduces new capabilities to strengthen infrastructure governance, streamline automation, and simplify enterprise infrastructure operations.",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "source": "HashiCorp",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+          "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+          "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-11T09:33:14.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Turning watts into tokens without melting the rack",
+          "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+          "summary": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization are shaping AI infrastructure, and why real-time industrial…",
+          "publishedAt": "2026-12-11T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+          "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability. By Mark Silvester",
+          "publishedAt": "2026-12-10T20:10:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
+          "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
+          "summary": "AWS CloudFormation and AWS CDK now support 88 AWS managed proactive controls for data protection and business continuity. The controls run before any resource changes to help developers and AI agents catch common deployment mistakes, such as deleting a…",
+          "publishedAt": "2026-12-09T18:50:31.000Z",
+          "source": "AWS DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ito.ai is Joining Docker",
+          "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+          "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the…",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "December patches for Azure DevOps Server",
+          "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+          "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published…",
+          "publishedAt": "2026-12-09T01:09:05.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Use Docker Sandboxes with Aider",
+          "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+          "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
+          "publishedAt": "2026-12-08T14:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Build a Container Runtime in Go",
+          "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "summary": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "publishedAt": "2026-12-07T22:53:45.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "How a Single Leaked Token Can Be Traded for the Next One",
+          "url": "https://dev.to/nullcipher2shell/how-a-single-leaked-token-can-be-traded-for-the-next-one-41hk",
+          "summary": "Credential Broker — BreachLab Ghost Level 13 → 14 Platform: BreachLab Track: Ghost Level: 13 → 14 Challenge Name: Credential Broker Category: Network Service Interaction pts + 5 First Blood Bonus Date Completed: 2026-12-14 Challenge Description A…",
+          "publishedAt": "2026-12-14T07:40:42.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+          "summary": "",
+          "publishedAt": "2026-12-14T00:31:21.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "publishedAt": "2026-12-13T15:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment…",
+          "publishedAt": "2026-12-12T19:13:02.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "publishedAt": "2026-12-12T11:14:55.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+          "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+          "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-12T10:06:50.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "publishedAt": "2026-12-11T21:49:15.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "VMware now requires “entitlement-verified logins” to access support articles",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+          "publishedAt": "2026-12-11T21:21:37.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+          "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+          "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+          "publishedAt": "2026-12-11T21:13:30.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Bamboo issues second security alert in two months after account breach",
+          "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+          "summary": "The latest breach affected accounts on Bamboo’s own platform, where customers buy and sell shares, and withdraw money. It comes as the firm expands access to Nigeria’s stock market.",
+          "publishedAt": "2026-12-11T18:36:11.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+          "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+          "publishedAt": "2026-12-11T18:26:41.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Kotak Mahindra Bank services disrupted nationwide; UPI, mobile banking, ATMs hit by technical glitch",
+          "url": "https://yourstory.com/2026/12/kotak-mahindra-bank-services-disrupted-nationwide",
+          "summary": "Kotak Mahindra Bank customers across India faced disruptions to UPI, net banking, mobile apps and ATM services following a technical glitch after scheduled maintenance.",
+          "publishedAt": "2026-12-14T07:32:06.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26",
+          "url": "https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/",
+          "summary": "Insurtech startup Coverfox Insurance Broking is targeting ₹450 Cr in revenue in FY27 after its operating revenue more than tripled…",
+          "publishedAt": "2026-12-14T07:08:21.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "SpiceJet appoints new statutory auditors amid Rs 5,500 Cr fundraising push",
+          "url": "https://yourstory.com/2026/12/spicejet-appoints-new-statutory-auditors-amid-rs-5500-cr-fundraising-push",
+          "summary": "The cash-strapped airline aims to submit its June quarter financial results by December 31 as it seeks fresh capital to restore operations.",
+          "publishedAt": "2026-12-14T07:04:26.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+          "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+          "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
+          "publishedAt": "2026-12-14T06:12:56.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "MeitY Eases CCTV Rules To Address Component Shortages",
+          "url": "https://inc42.com/buzz/meity-eases-cctv-rules-to-address-component-shortages/",
+          "summary": "The Ministry of Electronics and Information Technology (MeitY) has allowed manufacturers to replace certain memory components in already-certified CCTV cameras,…",
+          "publishedAt": "2026-12-14T05:51:06.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
+          "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/",
+          "summary": "India’s largest airline IndiGo said it has restored its systems after a Microsoft Azure outage disrupted its operations, leading to…",
+          "publishedAt": "2026-12-14T05:41:58.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "94% of digital payment users surveyed want to block transactions within minutes of suspected fraud",
+          "url": "https://yourstory.com/2026/12/94-of-digital-payment-users-surveyed-block-transactions-minutes-suspected-fraud",
+          "summary": "A LocalCircles survey finds that 94 per cent of digital payment users polled want to be able to block transactions within minutes of a suspected fraud, as comments on the RBI’s draft “Stop Switch” rules close today.",
+          "publishedAt": "2026-12-14T05:18:52.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports",
+          "url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/",
+          "summary": "Users across several countries, including India, reported disruptions to Meta-owned WhatsApp, Instagram, Facebook, and Messenger today. Outage tracker Downdetector recorded…",
+          "publishedAt": "2026-12-14T05:13:44.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
+          "url": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
+          "summary": "ICANN officer points out that European courts are weakening DNS resilience",
+          "publishedAt": "2026-12-14T04:50:21.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+          "publishedAt": "2026-12-14T04:45:19.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+          "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+          "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+          "publishedAt": "2026-12-14T01:08:39.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Should India's bank customers be worried about their money?",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+          "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+          "publishedAt": "2026-12-13T23:34:11.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
