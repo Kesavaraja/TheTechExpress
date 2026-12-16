@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T12:16:55.077Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 38,
+    "fetched": 3739,
+    "published": 58,
+    "sources": 23,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403",
+      "Wamda: HTTP 504"
+    ]
+  },
+  "lead": {
+    "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+    "url": "https://www.ycombinator.com/companies/truevault",
+    "summary": "",
+    "publishedAt": "2026-12-16T12:00:12.000Z",
+    "source": "Hacker News",
+    "region": "Global",
+    "desk": "Development"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Monorepo code review: how to set different rules per folder",
+          "url": "https://dev.to/ed_dfreitas/monorepo-code-review-how-to-set-different-rules-per-folder-45el",
+          "summary": "In a monorepo, a single PR can touch code owned by several teams. Change the return shape of a function in packages/shared and you can break apps/web and services/payments without a single file from either one showing up in the diff. Each folder also tends…",
+          "publishedAt": "2026-12-16T12:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "What did you delete that made your project better?",
+          "url": "https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a",
+          "summary": "Deleting code feels like admitting the hours were wasted, so most of us keep the feature, the abstraction, the half-finished page — just in case. I have written 1,268 comments here and the pattern I keep seeing in my own work is that the delete key did…",
+          "publishedAt": "2026-12-16T11:34:05.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+          "summary": "",
+          "publishedAt": "2026-12-16T09:15:56.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+          "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and…",
+          "publishedAt": "2026-12-16T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
+          "url": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity. By Venkat…",
+          "publishedAt": "2026-12-16T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Security through obscurity is over: All software must now be open source",
+          "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+          "summary": "Until we adopt radical transparency, the security beatings will continue",
+          "publishedAt": "2026-12-16T08:32:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "AI Startups Bet Beyond The Core",
+          "url": "https://inc42.com/features/ai-startups-bet-beyond-the-core/",
+          "summary": "For decades, the software industry followed a fairly simple playbook: build a product, find a market and scale. Expansion into…",
+          "publishedAt": "2026-12-16T05:30:22.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "url": "https://github.com/yazinsai/localgpt",
+          "summary": "",
+          "publishedAt": "2026-12-16T04:35:52.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "summary": "Muse app will be available only on iOS in India at launch",
+          "publishedAt": "2026-12-16T03:42:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Secret scanning adds detectors for Datadog and Siemens",
+          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+          "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-16T02:20:04.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "On-demand secret scanning expands to VS Code Chat",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code…",
+          "publishedAt": "2026-12-16T02:12:13.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "How to Verify Packet Capture Completeness During Load Tests",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-to-verify-packet-capture-completeness-during-load-tests/",
+          "summary": "A missing packet in a trace does not prove that your application lost data. Under load, packets can disappear from capture records because a monitoring port, interface, kernel buffer, or storage device cannot keep up. Before treating a trace gap as…",
+          "publishedAt": "2026-12-16T11:10:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+          "publishedAt": "2026-12-15T23:33:33.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+          "url": "https://testguild.com/podcast/a616-dan/",
+          "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+          "publishedAt": "2026-12-15T19:21:32.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Bluesky gets an edit button",
+          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+          "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you…",
+          "publishedAt": "2026-12-15T19:15:36.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Can Help You Test Every Channel, But Only with the Right Data",
+          "url": "https://sdtimes.com/automation/ai-can-help-you-test-every-channel-but-only-with-the-right-data/",
+          "summary": "Customers now reach the same business through voice, chat, mobile, the web, and AI agents acting on their behalf. Most discussions about testing in this world come back to one question: how do we cover all of it? AI makes that coverage easier to generate…",
+          "publishedAt": "2026-12-15T17:07:55.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+          "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+          "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
+          "publishedAt": "2026-12-14T19:42:07.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "The Tests Pass, but the Dependency is Still Wrong",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/the-tests-pass-but-the-dependency-is-still-wrong/",
+          "summary": "This software testing tutorial discusses what happens when there is a gap in the tests: a feature behaves correctly, but its new import breaks a module boundary the team wanted to protect. The tutorial starts with a tiny Python project, adds the unwanted…",
+          "publishedAt": "2026-12-14T17:01:42.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Bankrupt Polteq Test Services Activities Taken Over by Pancompany",
+          "url": "https://www.softwaretestingmagazine.com/news/bankrupt-polteq-test-services-activities-taken-over-by-pancompany/",
+          "summary": "Dutch IT service provider Pancompany has reached an agreement with the bankruptcy trustee of the insolvent firm Polteq Test Services regarding the acquisition of a portion of its business operations and commercial portfolio. This acquisition helps…",
+          "publishedAt": "2026-12-14T08:51:13.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "v1.66.0",
+          "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+          "summary": "🔁 More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message. The largest matching count applies, and the…",
+          "publishedAt": "2026-12-10T20:33:27.000Z",
+          "source": "Playwright Releases",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Lessons Learned from the Insurance Domain in API Testing",
+          "url": "https://www.softwaretestingmagazine.com/videos/lessons-learned-from-the-insurance-domain-in-api-testing/",
+          "summary": "Traditional API testing approaches fall short when dealing with complex business domains. While e-commerce APIs typically involve straightforward CRUD operations with simple JSON payloads, complex industries such as insurance present unique challenges with…",
+          "publishedAt": "2026-12-09T13:31:54.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Egyptian fintech Axis raises $34.5 million to expand its digital payments business",
+          "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/",
+          "summary": "Axis has closed a $34.5 million Series A to expand its digital financial services business, strengthen its technology infrastructure, and expand across the country.",
+          "publishedAt": "2026-12-16T09:13:27.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language…",
+          "publishedAt": "2026-12-16T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+          "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
+          "summary": "Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible. The post Why AWS and Hex are betting on DuckDB as AI agents…",
+          "publishedAt": "2026-12-16T00:00:40.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "publishedAt": "2026-12-15T23:48:41.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+          "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in…",
+          "publishedAt": "2026-12-15T21:10:27.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+          "url": "https://thenewstack.io/groundcover-ai-agents-observability/",
+          "summary": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The…",
+          "publishedAt": "2026-12-15T18:45:41.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+          "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
+          "summary": "Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is The post The stitched-together AI search pilot is dead. Here’s what comes next. appeared first on The New Stack.",
+          "publishedAt": "2026-12-15T16:55:39.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ops agents have arrived. The operating model hasn’t.",
+          "url": "https://thenewstack.io/multicloud-ai-ops-agents/",
+          "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn’t. appeared first on The New Stack.",
+          "publishedAt": "2026-12-15T16:20:18.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+          "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+          "publishedAt": "2026-12-15T13:21:46.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Data is a civil liberties issue",
+          "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+          "summary": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why…",
+          "publishedAt": "2026-12-15T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "OpenEverest 2.0: Reimagining Kubernetes DBaaS and AI Workload Orchestration",
+          "url": "https://sdtimes.com/data/openeverest-2-0-reimagining-kubernetes-dbaas-and-ai-workload-orchestration/",
+          "summary": "The Database-as-a-Service (DBaaS) landscape on Kubernetes has reached a key turning point with the release of the OpenEverest 2.0 alpha. Initially launched inside Percona in 2023 as Percona Everest, the platform was conceived to let organizations run…",
+          "publishedAt": "2026-12-14T19:17:17.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+          "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+          "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone…",
+          "publishedAt": "2026-12-11T15:19:49.000Z",
+          "source": "Microsoft DevOps",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+          "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+          "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+          "publishedAt": "2026-12-16T11:45:00.000Z",
+          "source": "The Register Security",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+          "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-16T11:31:30.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+          "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-16T11:18:31.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Pwned Rewind: Your Data Breach History in Review",
+          "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+          "summary": "",
+          "publishedAt": "2026-12-16T10:19:51.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CoinDCX elevates Mridul Gupta as CEO, co-founder Sumit Gupta steps aside",
+          "url": "https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside",
+          "summary": "Co-founders Sumit Gupta and Neeraj Khandelwal will remain shareholders and board members, focusing on group strategy, long-term investments, governance and security.",
+          "publishedAt": "2026-12-16T10:18:04.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+          "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+          "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+          "publishedAt": "2026-12-16T10:14:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+          "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-16T09:30:43.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+          "url": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per…",
+          "publishedAt": "2026-12-16T08:47:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+          "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+          "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+          "publishedAt": "2026-12-16T07:42:40.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Beyond the fix: Nigeria’s immigration breach leaves unanswered questions",
+          "url": "https://techcabal.com/2026/12/16/nigeria-immigration-breach-accountability/",
+          "summary": "Researcher Eaton Zveare’s Black Hat Europe report exposed deep flaws in Nigeria’s passport and border systems. Patching them is only the start—who accessed millions of records?",
+          "publishedAt": "2026-12-16T06:55:19.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+          "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+          "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+          "publishedAt": "2026-12-16T03:50:45.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+          "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+          "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+          "publishedAt": "2026-12-15T22:27:20.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Before you add an index to MySQL, check these three things",
+          "url": "https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1",
+          "summary": "A query is slow, someone adds an index, and the query is still slow. Or it gets faster for a week and then stops. This happens a lot because the index was a guess. MySQL's optimization chapter says to measure first. The fastest measurement is the execution…",
+          "publishedAt": "2026-12-16T12:02:05.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Hindsight: Agent Memory That Learns, Not Just Recalls",
+          "url": "https://dev.to/noor4tech/hindsight-agent-memory-that-learns-not-just-recalls-12b7",
+          "summary": "The short version: Hindsight is an agent memory system that stores facts and experiences in banks, then rebuilds them as evidence-backed observations and mental models instead of replaying the conversation. It hit position 4 on GitHub Trending on 10…",
+          "publishedAt": "2026-12-16T12:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Weekly scheduled AI scans for repositories",
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+          "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories…",
+          "publishedAt": "2026-12-16T11:50:25.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+          "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network",
+          "summary": "The startup plans to launch its first satellite in 2027 for an in-orbit demonstration,, while a global constellation of 250 satellites is targeted by 2033.",
+          "publishedAt": "2026-12-16T11:30:17.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Startup news and updates: daily roundup (December 16, 2026)",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-16-2026",
+          "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Wednesday, December 16, 2026.",
+          "publishedAt": "2026-12-16T11:26:57.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+          "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+          "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-16T11:08:31.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
+          "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+          "summary": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B program",
+          "publishedAt": "2026-12-16T11:00:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+          "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
+          "summary": "Bengaluru-based medtech distributor GenWorks Health has raised ₹65 Cr ($7.1 Mn) in a fresh equity funding round led by existing…",
+          "publishedAt": "2026-12-16T10:46:34.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "From Diwali tradition to year-round sales: How Shripad Steel Home took its brass miniatures online",
+          "url": "https://yourstory.com/2026/12/from-diwali-tradition-to-year-round-sales-how-shripad-steel-home-took-its-brass-miniatures-online",
+          "summary": "Solapur-based Shripad Steel Home moved from steel utensils to miniature brass cookware before expanding online. Shripad Dattatray Ige explains how a website built on Hostinger helped it reach customers across India.",
+          "publishedAt": "2026-12-16T10:39:53.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion",
+          "url": "https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/",
+          "summary": "Bokra has raised $7.4 million in a Pre-Series A funding round to strengthen its operations in Egypt and expand to Nigeria in 2027.",
+          "publishedAt": "2026-12-16T10:08:40.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        },
+        {
+          "title": "Introducing AI @ Work",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+          "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building…",
+          "publishedAt": "2026-12-16T10:00:00.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta",
+          "url": "https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/",
+          "summary": "IRDAI-backed digital insurance marketplace Bima Sugam has officially commenced operations, over two years after the IRDAI cleared its establishment. The…",
+          "publishedAt": "2026-12-16T09:44:17.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
