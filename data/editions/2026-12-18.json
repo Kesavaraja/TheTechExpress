@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:02:39.757Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3761,
+    "published": 59,
+    "sources": 23,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Three critical VMware vulns allow attackers to execute code on the host",
+    "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+    "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+    "publishedAt": "2026-12-18T06:11:16.000Z",
+    "source": "The Register",
+    "region": "Europe",
+    "desk": "Development"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Sizing a server for self-hosted AI coding CLIs",
+          "url": "https://dev.to/space_app_fc7f6872808dc84/sizing-a-server-for-self-hosted-ai-coding-clis-2a59",
+          "summary": "Disclosure: I build SpaceApp, a self-hosted, MIT-licensed workspace for running AI coding CLIs in rooms: https://github.com/oll4com/spaceapp?utm_source=devto&utm_campaign=mktpostezkvyF6dWRoz The models run at your provider. The machine at home or in the…",
+          "publishedAt": "2026-12-18T08:01:43.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Offline grammar checkers for Mac in 2026: what actually runs on your Mac",
+          "url": "https://dev.to/jack_reacherrr/offline-grammar-checkers-for-mac-in-2026-what-actually-runs-on-your-mac-ld2",
+          "summary": "Disclosure: I make Brisktype, one of the apps below. I've kept every claim to what each app's own website says, checked in December 2026. Most grammar checkers send what you type to a server. That's fine for a tweet. It's less fine for a client contract, a…",
+          "publishedAt": "2026-12-18T08:01:40.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "A practical prepaid-balance checklist before your first metered API request",
+          "url": "https://dev.to/anwkjfh/a-practical-prepaid-balance-checklist-before-your-first-metered-api-request-1h97",
+          "summary": "Add prepaid balance through the platform’s plan and billing page before sending production traffic to a pay-as-you-go API, then confirm that the account shows available funds, the API key is valid, and a small request completes successfully. This funding…",
+          "publishedAt": "2026-12-18T08:00:54.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "GCC, Clang and Rust string sorting is quadratically slow",
+          "url": "https://github.com/tczajka/slow-sort",
+          "summary": "",
+          "publishedAt": "2026-12-18T02:14:33.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics…",
+          "publishedAt": "2026-12-18T00:58:37.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "GitHub Copilot app versions now available in the usage metrics API",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+          "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-18T00:46:43.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from…",
+          "publishedAt": "2026-12-17T23:34:10.000Z",
+          "source": "GitHub Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found…",
+          "publishedAt": "2026-12-17T22:00:03.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "List GitHub Code Quality findings with the GitHub MCP server",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+          "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the…",
+          "publishedAt": "2026-12-17T21:38:38.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+          "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+          "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+          "publishedAt": "2026-12-17T21:30:07.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+          "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+          "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of The post OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster appeared…",
+          "publishedAt": "2026-12-17T21:07:15.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try…",
+          "publishedAt": "2026-12-18T02:01:55.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+          "summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+          "publishedAt": "2026-12-18T01:00:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Onboarding a Contract QA Engineer: Hand Over the Contract, Not Just the Test Suite",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/onboarding-a-contract-qa-engineer-hand-over-the-contract-not-just-the-test-suite/",
+          "summary": "Software testing teams that bring in a contract QA engineer for a release crunch should do more than just hand over a test suite. In this article, Dave Wilson proposes an onboarding approach that gives the QA contractor a one-page behavior contract, keeps…",
+          "publishedAt": "2026-12-16T23:10:02.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "The Proof Gap: The State of Test Automation 2027",
+          "url": "https://testguild.com/state-of-test-automation-2027/",
+          "summary": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+          "publishedAt": "2026-12-16T22:57:52.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "How to Verify Packet Capture Completeness During Load Tests",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-to-verify-packet-capture-completeness-during-load-tests/",
+          "summary": "A missing packet in a trace does not prove that your application lost data. Under load, packets can disappear from capture records because a monitoring port, interface, kernel buffer, or storage device cannot keep up. Before treating a trace gap as…",
+          "publishedAt": "2026-12-16T11:10:08.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+          "publishedAt": "2026-12-15T23:33:33.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+          "url": "https://testguild.com/podcast/a616-dan/",
+          "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+          "publishedAt": "2026-12-15T19:21:32.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "AI Can Help You Test Every Channel, But Only with the Right Data",
+          "url": "https://sdtimes.com/test/ai-can-help-you-test-every-channel-but-only-with-the-right-data/",
+          "summary": "Customers now reach the same business through voice, chat, mobile, the web, and AI agents acting on their behalf. Most discussions about testing in this world come back to one question: how do we cover all of it? AI makes that coverage easier to generate…",
+          "publishedAt": "2026-12-15T17:07:55.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+          "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything…",
+          "publishedAt": "2026-12-15T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "The Tests Pass, but the Dependency is Still Wrong",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/the-tests-pass-but-the-dependency-is-still-wrong/",
+          "summary": "This software testing tutorial discusses what happens when there is a gap in the tests: a feature behaves correctly, but its new import breaks a module boundary the team wanted to protect. The tutorial starts with a tiny Python project, adds the unwanted…",
+          "publishedAt": "2026-12-14T17:01:42.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Bankrupt Polteq Test Services Activities Taken Over by Pancompany",
+          "url": "https://www.softwaretestingmagazine.com/news/bankrupt-polteq-test-services-activities-taken-over-by-pancompany/",
+          "summary": "Dutch IT service provider Pancompany has reached an agreement with the bankruptcy trustee of the insolvent firm Polteq Test Services regarding the acquisition of a portion of its business operations and commercial portfolio. This acquisition helps…",
+          "publishedAt": "2026-12-14T08:51:13.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+          "summary": "The fresh capital will be deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and accelerating its geographical…",
+          "publishedAt": "2026-12-18T04:30:30.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Use Docker Sandboxes with Cline",
+          "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
+          "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
+          "publishedAt": "2026-12-17T19:30:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+          "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with…",
+          "publishedAt": "2026-12-17T17:45:23.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Docker Sandboxes Now Come with Built-in Inference",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
+          "publishedAt": "2026-12-17T16:30:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+          "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+          "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-17T05:31:30.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Introducing ADE: Turn ideas into apps and agents inside Cribl",
+          "url": "https://sdtimes.com/agentic-ai/introducing-ade-turn-ideas-into-apps-and-agents-inside-cribl/",
+          "summary": "Cribl today announced the release of its Agentic Development Environment (ADE) in Cribl Cloud version 4.21.2. The tool enables enterprise teams to build applications, embedded agents, and workflows using natural language prompts within the platform…",
+          "publishedAt": "2026-12-16T20:01:04.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+          "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/",
+          "summary": "A Kubernetes role can let a deployment bot update an application. That’s useful right up until someone asks a more The post Kubernetes 1.38 conditional authorization, explained with Cedar appeared first on The New Stack.",
+          "publishedAt": "2026-12-16T17:00:32.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+          "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions…",
+          "publishedAt": "2026-12-16T14:56:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "What does a container host actually need? The Bottlerocket approach",
+          "url": "https://thenewstack.io/bottlerocket-minimal-container-os/",
+          "summary": "Containers were supposed to make the machine underneath fade into the background. You package your application once, ship it anywhere, The post What does a container host actually need? The Bottlerocket approach appeared first on The New Stack.",
+          "publishedAt": "2026-12-16T14:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep…",
+          "publishedAt": "2026-12-16T13:30:00.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language…",
+          "publishedAt": "2026-12-16T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Data is a civil liberties issue",
+          "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+          "summary": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why…",
+          "publishedAt": "2026-12-15T08:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
+          "url": "https://yourstory.com/2026/11/iit-madras-shaastra-defence-intelligence-summit-2027",
+          "summary": "IIT Madras will host the Defence Intelligence Summit 2027 from January 2–4, exploring deep tech, cyber intelligence, and security.",
+          "publishedAt": "2026-12-18T07:56:51.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "👨🏿‍🚀TechCabal Daily – PAPSS-ing around",
+          "url": "https://techcabal.com/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-papss-ing-around/",
+          "summary": "In today's edition: MTN discloses Iran sanctions breach || PAPSS expands in Uganda || M-PESA expands across East Africa || Who secured the bag? 💰",
+          "publishedAt": "2026-12-18T06:04:10.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The Hacker News community in your city",
+          "url": "https://meet.hn",
+          "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+          "publishedAt": "2026-12-18T04:55:30.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+          "url": "https://arxiv.org/abs/2612.26424",
+          "summary": "",
+          "publishedAt": "2026-12-18T02:53:49.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How to Handle Errors and Retries in n8n Workflows",
+          "url": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+          "summary": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+          "publishedAt": "2026-12-18T01:30:53.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "publishedAt": "2026-12-18T00:32:48.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+          "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+          "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+          "publishedAt": "2026-12-18T00:01:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+          "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+          "publishedAt": "2026-12-17T22:35:32.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "publishedAt": "2026-12-17T20:58:38.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "publishedAt": "2026-12-17T20:52:29.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Keycloak authentication bypass/account takeover vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+          "summary": "https://cert.europa.eu/publications/security-advisories/2026...",
+          "publishedAt": "2026-12-17T20:44:55.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How enterprises can close the data compliance gap in the age of AI",
+          "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
+          "summary": "Most large enterprises aren’t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand The post How enterprises can close the data compliance gap in the age of AI appeared first on The New Stack.",
+          "publishedAt": "2026-12-17T19:50:04.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Stream live video through Cloudflare MoQ relays with Ant Media Server",
+          "url": "https://dev.to/yashtandon0105/stream-live-video-through-cloudflare-moq-relays-with-ant-media-server-598c",
+          "summary": "A single Media over QUIC (MoQ) relay is enough to get a live stream playing in a browser. The bandwidth adds up when every viewer connects to that same relay. At 3 Mbps per viewer, 300 viewers can use roughly 900 Mbps of outbound bandwidth before protocol…",
+          "publishedAt": "2026-12-18T08:01:21.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "publishedAt": "2026-12-18T07:06:04.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+          "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+          "summary": "VC firm Blume Ventures is set to close its fifth flagship fund, Fund V, at ₹2,400 Cr (about $260 Mn)…",
+          "publishedAt": "2026-12-18T06:31:11.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Cashfree CEO Akash Sinha says company is not for sale",
+          "url": "https://yourstory.com/2026/12/cashfree-ceo-akash-sinha-company-is-not-for-sale-no-acquisition-deal-signed",
+          "summary": "Cashfree CEO Akash Sinha says the company is not for sale and has signed no acquisition agreement, calling the repeated takeover reports \"motivated\".",
+          "publishedAt": "2026-12-18T05:42:31.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan Default",
+          "url": "https://inc42.com/buzz/moodys-cuts-ola-consumers-rating-to-lowest-grade-after-66-mn-loan-default/",
+          "summary": "Moody’s Ratings has downgraded Ola Consumer parent ANI Technologies’ corporate family rating to ‘C’, its lowest category, from ‘Caa1’ after…",
+          "publishedAt": "2026-12-18T05:36:36.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+          "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+          "summary": "No wonder revenue grew 366 percent and margins were vast",
+          "publishedAt": "2026-12-18T05:24:13.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
+          "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/",
+          "summary": "Fintech startup Cashfree has rejected reports that it is in acquisition talks with Paytm, saying it is not for sale…",
+          "publishedAt": "2026-12-18T05:23:37.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+          "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+          "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
+          "publishedAt": "2026-12-18T04:59:43.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+          "url": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+          "summary": "Recent experiments with OpenAI’s latest flagship model, GPT-6.3 Astra, suggest it may be capable of both, raising fresh privacy concerns.",
+          "publishedAt": "2026-12-18T03:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Crypto thefts soar past $9bn to new high, researchers say",
+          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+          "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+          "publishedAt": "2026-12-18T02:13:28.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "publishedAt": "2026-12-18T01:32:25.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "publishedAt": "2026-12-18T01:02:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
