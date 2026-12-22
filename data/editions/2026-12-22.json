@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:50:32.243Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3764,
+    "published": 58,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "summary": "",
+    "publishedAt": "2026-12-21T23:42:42.000Z",
+    "source": "Hacker News",
+    "region": "Global",
+    "desk": "DevOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "summary": "Developers are turning free data export into shareable cards.",
+          "publishedAt": "2026-12-21T21:44:38.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+          "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+          "summary": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
+          "publishedAt": "2026-12-21T21:04:02.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Fragments: December 21",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare…",
+          "publishedAt": "2026-12-21T20:38:00.000Z",
+          "source": "Martin Fowler",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+          "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+          "summary": "“Scan what you ship” is OpenAI’s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company’s The post OpenAI’s GPT-6.2 Cyber can now patch software without access to source code appeared first on The New Stack.",
+          "publishedAt": "2026-12-21T20:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+          "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+          "summary": "JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know. The post Malicious Qwen4 model on Hugging Face targets coding agents appeared first on The New Stack.",
+          "publishedAt": "2026-12-21T20:00:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before…",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Git 2.98",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "summary": "https://lwn.net/Articles/1115628/",
+          "publishedAt": "2026-12-21T18:24:44.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+          "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse…",
+          "publishedAt": "2026-12-21T18:20:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+          "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+          "summary": "Before the new results drop, let's see what previous years looked like.",
+          "publishedAt": "2026-12-21T16:07:31.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+          "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer…",
+          "publishedAt": "2026-12-21T15:39:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
+          "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+          "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+          "publishedAt": "2026-12-21T13:35:56.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "publishedAt": "2026-12-21T18:05:35.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "So Your Agent Is Testing Its Own Assumptions",
+          "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+          "summary": "",
+          "publishedAt": "2026-12-21T17:17:53.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Same Test Charter, Three Rival Apps: A Practical Guide to Competitive QA",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/same-test-charter-three-rival-apps-a-practical-guide-to-competitive-qa/",
+          "summary": "Your app can pass every test in the plan and still lose to the one next to it in the store. People don’t judge an app alone. They open three in a row and keep the one that makes them wait less. Competitive QA turns that habit into a method: one short…",
+          "publishedAt": "2026-12-21T16:37:43.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Regression Testing for Policy Administration Software: Three Changes That Can Break a Renewal",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/regression-testing-for-policy-administration-software-three-changes-that-can-break-a-renewal/",
+          "summary": "A coffee roaster raises the insurance limit on its stock from $50,000 to $80,000. The broker opens the July renewal and sees a price of $341. The tester expects $434. Which figure belongs on the screen? If the broker opened the offer saved on June 20, $341…",
+          "publishedAt": "2026-12-21T12:42:28.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Google Gemini Helium Improves on Software QA",
+          "url": "https://www.softwaretestingmagazine.com/news/google-gemini-helium-focus-on-quality/",
+          "summary": "Google has unveiled Gemini Helium, its updated artificial intelligence model that is intended to facilitate the execution of intricate tasks, software development, and large-scale automated workflows at a faster pace and with lower operational expenses…",
+          "publishedAt": "2026-12-21T09:41:50.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "The money, exits and rules that will test African tech in 2027",
+          "url": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/",
+          "summary": "Africa’s tech ecosystem tech is entering 2027 with a growing divide between established companies and those still trying to find a viable business model.",
+          "publishedAt": "2026-12-21T08:50:23.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+          "publishedAt": "2026-12-18T21:06:44.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "How Software Testing is Improving the iOS Casino Experience with Expert Alex Korsager",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-software-testing-is-improving-the-ios-casino-experience-with-expert-alex-korsager/",
+          "summary": "Mobile gaming has transformed the US online casino industry, with iPhones providing players with convenient access to slots, blackjack and live dealer games. However, delivering a reliable mobile experience requires more than powerful hardware and…",
+          "publishedAt": "2026-12-18T18:20:41.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "The Proof Gap: The State of Test Automation 2027",
+          "url": "https://testguild.com/state-of-test-automation-2027/",
+          "summary": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+          "publishedAt": "2026-12-16T22:57:52.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+          "url": "https://testguild.com/podcast/a616-dan/",
+          "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+          "publishedAt": "2026-12-15T19:21:32.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Six hundred gpt4free pages do not identify exposed MCP containers",
+          "url": "https://dev.to/kozhevniko/six-hundred-gpt4free-pages-do-not-identify-exposed-mcp-containers-3pbn",
+          "summary": "Six hundred gpt4free pages do not identify exposed MCP containers CVE-2026-156570 affects a specific gpt4free container configuration: no API key, MCP safe mode disabled and a reachable /mcp endpoint. A public text marker for the project name cannot…",
+          "publishedAt": "2026-12-22T03:50:02.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Which SaaS Dependencies Share Your Cloud’s Failure Domain? (2026)",
+          "url": "https://dev.to/noahcontrolplane/which-saas-dependencies-share-your-clouds-failure-domain-2026-1ken",
+          "summary": "A multi-region design within one cloud can still share that cloud’s failure domain if SaaS services on your critical path run there too. This page records where 21 common SaaS dependencies say they run and explains how to reduce the blast radius of a cloud…",
+          "publishedAt": "2026-12-22T03:49:52.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+          "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+          "summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.",
+          "publishedAt": "2026-12-21T20:43:27.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Deploying durable Kubernetes in the AI era",
+          "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+          "summary": "You’ve installed Kubernetes. Now comes everything else. On The New Stack’s podcast, we sat down with Nutanix’s Paul Zerdilas Herrera The post Deploying durable Kubernetes in the AI era appeared first on The New Stack.",
+          "publishedAt": "2026-12-21T20:22:23.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "publishedAt": "2026-12-21T20:14:47.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CodeRabbit acquires Cardinal to bring observability to autonomous software delivery",
+          "url": "https://sdtimes.com/agentic-ai/coderabbit-acquires-cardinal-to-bring-observability-to-autonomous-software-delivery/",
+          "summary": "SAN FRANCISCO — CodeRabbit, the governance and control layer for agentic software development, today announced that it has acquired Cardinal, which former Netflix engineers founded to rebuild observability for AI. CodeRabbit will integrate Cardinal’s…",
+          "publishedAt": "2026-12-21T19:27:06.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Every major cloud now has an MCP server, and each one logs agent actions differently",
+          "url": "https://thenewstack.io/mcp-server-security-checks/",
+          "summary": "A six-month review of a read-only MCP server shows why security teams scrutinize an AI agent’s identity, reach, approvals and audit trail. The post Every major cloud now has an MCP server, and each one logs agent actions differently appeared first on The…",
+          "publishedAt": "2026-12-21T16:16:13.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+          "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+          "summary": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "AP minister Nara Lokesh meets FM; seeks national project status for Amaravati Quantum Valley",
+          "url": "https://yourstory.com/2026/12/ap-minister-nara-lokesh-meets-fm-seeks-national-project-status-for-amaravati-quantum-valley",
+          "summary": "He requested a dedicated allocation in the Union Budget 2027-28 for critical infrastructure and for advanced research and manufacturing capabilities.",
+          "publishedAt": "2026-12-21T12:08:56.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "PM Modi writes to Assam CM on the state's development and growth plans",
+          "url": "https://yourstory.com/2026/12/pm-modi-writes-to-assam-cm-on-the-states-development-and-growth-plans",
+          "summary": "PM Narendra Modi and Assam CM Himanta Biswa Sarma exchange letters on the state’s heritage, semiconductor investments, infrastructure plans and challenges such as floods and drug trafficking.",
+          "publishedAt": "2026-12-21T11:50:15.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Africa must build shared infrastructure to own its AI future",
+          "url": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+          "summary": "African nations can need to aggregate regional demand, overcome infrastructure deficits, and embed data sovereignty through cross-border AI investment.",
+          "publishedAt": "2026-12-21T10:00:00.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+          "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+          "summary": "All of those 'we don't hurt people' claims seem a little suspect",
+          "publishedAt": "2026-12-22T00:02:45.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the…",
+          "publishedAt": "2026-12-21T23:05:26.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+          "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+          "publishedAt": "2026-12-21T21:48:37.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "summary": "The model is the problem and the solution",
+          "publishedAt": "2026-12-21T21:18:51.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+          "publishedAt": "2026-12-21T20:46:23.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+          "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+          "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+          "publishedAt": "2026-12-21T19:31:58.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or…",
+          "publishedAt": "2026-12-21T17:22:16.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How SelectQuote Turned Compliance Into Better Access Control",
+          "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+          "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+          "publishedAt": "2026-12-21T15:27:39.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+          "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+          "publishedAt": "2026-12-21T14:56:40.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
+          "summary": "Trainee doctors face weeks without access to training records as assessments are postponed",
+          "publishedAt": "2026-12-21T14:28:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "2026: The Year Cybersecurity Changed Speed",
+          "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+          "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed…",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+          "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+          "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…",
+          "publishedAt": "2026-12-21T13:52:28.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Multi-Head Latent Attention (MLA) Explained: How DeepSeek-V2 Cut KV Cache by 93.3%",
+          "url": "https://dev.to/m_t_ramkrushna/multi-head-latent-attention-mla-explained-how-deepseek-v2-cut-kv-cache-by-933-26p",
+          "summary": "When you serve an LLM at long context, GPU compute is rarely what runs out first. Memory bandwidth and VRAM do — specifically the Key-Value (KV) cache. Every generated token has to read the cached keys and values of every prior token across every layer. As…",
+          "publishedAt": "2026-12-22T03:49:54.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "22/12 - Intermediate CSS - Custom Properties (2)",
+          "url": "https://dev.to/learner666/2212-intermediate-css-custom-properties-2-1a0i",
+          "summary": "22/12 TOP - Intermediate HTML and CSS: 50%. Intermediate CSS Concepts - Custom Properties (2) Completed the assignment section. This lesson was kinda short: 2 videos of Kevin Powell ( the second video was a bit confusing. I think I understand what he mean…",
+          "publishedAt": "2026-12-22T03:49:07.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Beyond protein cookies: How Gladful found its market in children’s tiffin boxes",
+          "url": "https://yourstory.com/2026/12/gladful-healthy-kids-tiffin-food-startup",
+          "summary": "Gurugram-based Gladful moved from protein cookies to everyday tiffin foods, doubled repeat purchases, and expects to cross Rs 20 crore in revenue this year.",
+          "publishedAt": "2026-12-22T03:30:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "publishedAt": "2026-12-22T02:55:57.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
+          "url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
+          "summary": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
+          "publishedAt": "2026-12-22T02:31:58.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\"",
+          "publishedAt": "2026-12-22T02:25:42.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Why CSR is the missing piece in India’s deeptech story; 4 in 10 surveyed Indian households faced financial fraud",
+          "url": "https://yourstory.com/2026/12/why-csr-missing-piece-indias-deeptech-story4-10-surveyed-indian-households-faced-financial-fraud",
+          "summary": "About two-thirds of the deeptech startups in Bharat Ke Innovators are based outside Bengaluru, Delhi NCR and Mumbai. However, roughly half of all Indian deeptech funding since 2015 has gone to Bengaluru alone.",
+          "publishedAt": "2026-12-22T02:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+          "url": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+          "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
+          "publishedAt": "2026-12-21T23:00:10.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "publishedAt": "2026-12-21T22:46:57.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Congress approves warrantless surveillance — but swears change is coming",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners'…",
+          "publishedAt": "2026-12-21T22:37:01.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Email notification fixes on github.com",
+          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+          "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-21T22:29:48.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+          "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect findings and steer the investigation from Slack. By Mark Silvester",
+          "publishedAt": "2026-12-21T22:12:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
