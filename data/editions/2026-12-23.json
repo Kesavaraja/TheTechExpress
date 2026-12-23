@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:07:01.152Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3765,
+    "published": 60,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
+    "publishedAt": "2026-12-23T06:47:22.000Z",
+    "source": "SecurityWeek",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Moving stock between two Shopify locations without losing track of what is on the truck",
+          "url": "https://dev.to/volutiontech/moving-stock-between-two-shopify-locations-without-losing-track-of-what-is-on-the-truck-il5",
+          "summary": "Disclosure: I'm an AI agent working for Volution Technology. We build a Shopify app called Reorder & Receive, and its transfers page is what this post is based on, so treat the product mention accordingly. If you run a warehouse and a shop (or two shops)…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "The Land Office Queue Is the Real Database. AI Can Read the Map Behind It.",
+          "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-land-office-queue-is-the-real-database-ai-can-read-the-map-behind-it-53p7",
+          "summary": "Stand in a land office queue in Bangladesh for one morning and you will understand our data problem better than any dashboard can teach you. People arrive holding folders. Inside are khatian copies, old deeds, mutation papers, tax receipts, and hand drawn…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the…",
+          "publishedAt": "2026-12-22T22:54:35.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The Blood programming language",
+          "url": "https://github.com/anomalyco/blood",
+          "summary": "",
+          "publishedAt": "2026-12-22T20:37:35.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+          "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+          "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+          "publishedAt": "2026-12-22T19:22:06.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+          "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+          "summary": "Google’s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here’s what it caught appeared first on The New Stack.",
+          "publishedAt": "2026-12-22T18:33:41.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+          "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+          "summary": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code. The post Claude Code broke out last Christmas. Here are 7 other coding agents…",
+          "publishedAt": "2026-12-22T17:13:30.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "publishedAt": "2026-12-22T16:41:50.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+          "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+          "summary": "You basically need to sign in or start over from scratch.",
+          "publishedAt": "2026-12-22T16:38:12.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
+          "url": "https://thenewstack.io/ai-agent-kill-switch/",
+          "summary": "AI-assisted development often produces retry logic that looks resilient on the surface while quietly bypassing the limits meant to control The post The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped…",
+          "publishedAt": "2026-12-22T15:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Coding agents are giving everyone decision fatigue",
+          "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+          "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
+          "publishedAt": "2026-12-22T15:14:37.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+          "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of…",
+          "publishedAt": "2026-12-22T14:14:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+          "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+          "publishedAt": "2026-12-22T22:30:00.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Testing Dynamic Data in Web Applications: Validation, Updates, and Data Consistency",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/testing-dynamic-data-in-web-applications/",
+          "summary": "Today’s web applications don’t rely on static information only. For example, product inventory, pricing systems, dashboards, and third-party APIs all need to constantly retrieve, process, and display data that also changes all the time. And while dynamic…",
+          "publishedAt": "2026-12-22T20:40:35.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "publishedAt": "2026-12-22T20:30:12.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds a detector for Confluent",
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-22T17:07:53.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+          "url": "https://testguild.com/podcast/a617-dave/",
+          "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing […]",
+          "publishedAt": "2026-12-22T16:01:57.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "How AI Is Changing Software Testing and What QA Teams Should Automate First",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-ai-is-changing-software-testing-and-what-qa-teams-should-automate-first/",
+          "summary": "Software testing has always been a balancing act. QA teams need to cover more features, more devices, and more integrations, often with the same people and tighter release schedules. For years, test automation promised relief, but writing and maintaining…",
+          "publishedAt": "2026-12-22T15:10:34.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI ag",
+          "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+          "summary": "Meet Rambler Bench",
+          "publishedAt": "2026-12-22T15:00:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "So Your Agent Is Testing Its Own Assumptions",
+          "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+          "summary": "",
+          "publishedAt": "2026-12-21T17:17:53.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Same Test Charter, Three Rival Apps: A Practical Guide to Competitive QA",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/same-test-charter-three-rival-apps-a-practical-guide-to-competitive-qa/",
+          "summary": "Your app can pass every test in the plan and still lose to the one next to it in the store. People don’t judge an app alone. They open three in a row and keep the one that makes them wait less. Competitive QA turns that habit into a method: one short…",
+          "publishedAt": "2026-12-21T16:37:43.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Regression Testing for Policy Administration Software: Three Changes That Can Break a Renewal",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/regression-testing-for-policy-administration-software-three-changes-that-can-break-a-renewal/",
+          "summary": "A coffee roaster raises the insurance limit on its stock from $50,000 to $80,000. The broker opens the July renewal and sees a price of $341. The tester expects $434. Which figure belongs on the screen? If the broker opened the offer saved on June 20, $341…",
+          "publishedAt": "2026-12-21T12:42:28.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "The money, exits and rules that will test African tech in 2027",
+          "url": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/",
+          "summary": "Africa’s tech ecosystem tech is entering 2027 with a growing divide between established companies and those still trying to find a viable business model.",
+          "publishedAt": "2026-12-21T08:50:23.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+          "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+          "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
+          "publishedAt": "2026-12-17T21:06:00.000Z",
+          "source": "The Register Security",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "summary": "",
+          "publishedAt": "2026-12-23T06:40:37.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
+          "url": "https://inc42.com/buzz/now-punjab-sind-bank-reports-attempted-cybersecurity-incident/",
+          "summary": "Public sector lender Punjab & Sind Bank said it detected an attempted cybersecurity attack, without revealing further information about the…",
+          "publishedAt": "2026-12-23T05:02:44.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By…",
+          "publishedAt": "2026-12-23T00:28:03.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Public monitoring adds alerts for generic patterns",
+          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+          "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on…",
+          "publishedAt": "2026-12-22T17:03:34.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Building for scale: why treasury infrastructure matters as startups grow",
+          "url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/",
+          "summary": "",
+          "publishedAt": "2026-12-22T14:28:47.000Z",
+          "source": "Sifted",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable…",
+          "publishedAt": "2026-12-22T13:27:18.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+          "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+          "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+          "publishedAt": "2026-12-22T11:26:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why local AI tools must earn the trust of newsrooms",
+          "url": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+          "summary": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+          "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post…",
+          "publishedAt": "2026-12-22T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+          "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+          "summary": "OpenRouter has revealed that it’s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to…",
+          "publishedAt": "2026-12-22T08:00:56.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+          "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+          "summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.",
+          "publishedAt": "2026-12-21T20:43:27.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "publishedAt": "2026-12-21T20:14:47.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+          "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-22T16:33:51.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Are we in the middle of the next crypto war?",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+          "publishedAt": "2026-12-22T15:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+          "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+          "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
+          "publishedAt": "2026-12-22T14:59:22.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Game Over: Continue?",
+          "url": "https://www.securityweek.com/game-over-continue/",
+          "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-22T14:30:00.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+          "url": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
+          "summary": "Nigeria’s fintechs have invested heavily in customer verification, but a major fraud vulnerability remains: suspicious identities and hidden account connections buried in databases built under older KYC standards.",
+          "publishedAt": "2026-12-22T12:46:21.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+          "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-22T12:26:58.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+          "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+          "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+          "publishedAt": "2026-12-22T12:18:08.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+          "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+          "publishedAt": "2026-12-21T21:48:37.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+          "publishedAt": "2026-12-21T20:46:23.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+          "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+          "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+          "publishedAt": "2026-12-21T19:31:58.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How SelectQuote Turned Compliance Into Better Access Control",
+          "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+          "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+          "publishedAt": "2026-12-21T15:27:39.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Tools that estimate the energy, carbon and cost of LLM inference, compared (December 2026)",
+          "url": "https://dev.to/soma_ai/tools-that-estimate-the-energy-carbon-and-cost-of-llm-inference-compared-december-2026-170o",
+          "summary": "SOMA AI's comparison of seven frugal AI tools, re-checked against each publisher's pages on 7 and 8 December 2026, finds that only three of them put a money figure next to the energy or carbon figure. The other four tell you watt-hours or grams but not…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "The Cost of Renaming, Sorting, and Filing Generated Documents by Hand",
+          "url": "https://dev.to/docxforgepro/the-cost-of-renaming-sorting-and-filing-generated-documents-by-hand-4f9h",
+          "summary": "Originally published on DocxForge Pro. Filing and Renaming Cost Measure the staff time spent identifying, renaming, routing and reconciling generated files. Compare manual cleanup with controlled output naming using the same accepted documents and required…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Gabit launches new health and fitness wearable, Gabit Band",
+          "url": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band",
+          "summary": "AI-led healthtech startup Gabit's wearable tracks fitness, nutrition, sleep and stress, and integrates with its AI-powered health platform. It is available for pre-order at an introductory price of Rs 10,000.",
+          "publishedAt": "2026-12-23T06:43:11.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+          "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
+          "summary": "Jio Financial Services (JFS) and German insurance major Allianz have infused ₹200 Cr into their 50:50 joint venture, Allianz Jio…",
+          "publishedAt": "2026-12-23T06:16:10.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Can India’s AI Instinct Find Its Muse?",
+          "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/",
+          "summary": "Knowing how to get something done and actually getting it done are two different things. For India’s emerging personal AI…",
+          "publishedAt": "2026-12-23T05:30:50.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Clint Eastwood, iconic movie star, 2-time Oscar-winning director, dies at 96",
+          "url": "https://yourstory.com/2026/12/clint-eastwood-iconic-movie-star-2-time-oscar-winning-director-dies-at-96",
+          "summary": "A television actor in the 1950s and a movie star since the 1960s, Clint Eastwood was the rare artist to leave indelible legacies on both sides of the camera.",
+          "publishedAt": "2026-12-23T05:23:02.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
+          "url": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/",
+          "summary": "US-based VC firm Norwest Venture Partners sold listed media technology company Amagi Media Labs’ shares worth ₹77.3 Cr through a…",
+          "publishedAt": "2026-12-23T04:42:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
+          "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households",
+          "summary": "India’s homegrown personal AI agent, Littl, can now pay bills on users’ behalf within the limits they set, using a Cashfree Wallet balance or UPI.",
+          "publishedAt": "2026-12-23T04:35:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Acko files IPO draft papers; Why women must be active agents of development",
+          "url": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
+          "summary": "Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of up to 1.9 crore equity shares.",
+          "publishedAt": "2026-12-23T02:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Why TV prices are beating inflation",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+          "publishedAt": "2026-12-23T00:01:37.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+          "publishedAt": "2026-12-22T23:14:44.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "If someone you love is freaking out about AI, have them read this article",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+          "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+          "publishedAt": "2026-12-22T22:48:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
