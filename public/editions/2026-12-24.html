@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tech Express — Thursday, 24 December 2026</title>
+<meta name="description" content="The Tech Express, Thursday, 24 December 2026: 60 stories from 22 technology wires, filed under Development, Testing, DevOps and DevSecOps.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the stories</a>
+
+<header class="masthead">
+  <div class="ear">
+    <span>Vol. I · No. 55</span>
+    <span class="ear-date">Thursday, 24 December 2026</span>
+    <span>Final edition · 08:42 UTC</span>
+  </div>
+  <h1 class="wordmark">The Tech Express</h1>
+  <p class="tagline">All the code that&rsquo;s fit to ship</p>
+  <nav class="rail" aria-label="Desks" id="rail">
+    <a href="#development">Development</a>
+    <a href="#testing">Testing</a>
+    <a href="#devops">DevOps</a>
+    <a href="#devsecops">DevSecOps</a>
+    <a href="#etc">Etc</a>
+    
+  </nav>
+</header>
+
+
+<main id="main">
+  <div class="front">
+    <article class="lead">
+        <p class="kicker">DevSecOps desk</p>
+        <h2 class="lead-title"><a href="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats" target="_blank" rel="noopener noreferrer">[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h2>
+        
+        <p class="byline"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2027-02-09T16:00:00.000Z">9 Feb · 16:00 UTC</time></p>
+      </article>
+    <aside class="ledger" aria-label="In this edition">
+      <h2 class="ledger-title">Inside</h2>
+      <ul class="ledger-list">
+          <li><a href="#development"><span>Development</span><span class="n">12</span></a></li>
+          <li><a href="#testing"><span>Testing</span><span class="n">12</span></a></li>
+          <li><a href="#devops"><span>DevOps</span><span class="n">12</span></a></li>
+          <li><a href="#devsecops"><span>DevSecOps</span><span class="n">11</span></a></li>
+          <li><a href="#etc"><span>Etc</span><span class="n">12</span></a></li>
+      </ul>
+      <dl class="ledger-stats">
+        <div><dt>Stories</dt><dd>60</dd></div>
+        <div><dt>Wires</dt><dd>22</dd></div>
+        <div><dt>Regions</dt><dd>5</dd></div>
+      </dl>
+      <p class="ledger-note">Africa · Asia · Europe · Global · North America</p>
+    </aside>
+  </div>
+
+  <div class="desks">
+    <section class="desk" id="development">
+      <h2 class="desk-title"><span>Development</span><span class="count">12</span></h2>
+      <ol class="stories">
+      <li class="story">
+        <h3 class="story-title"><a href="https://dev.to/jose_pollman_fa7c6ec43cdd/git-250-to-256-keep-your-reflog-for-30-days-not-90-testing-it-with-back-dated-commits-lea" target="_blank" rel="noopener noreferrer">Git 2.50 to 2.56 keep your reflog for 30 days, not 90: testing it with back-dated commits<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The Git manual says gc.reflogExpire defaults to 90 days and gc.reflogExpireUnreachable to 30. From Git 2.50.0 to 2.56.1 the code had those two numbers the wrong way round. Git 2.98, released on 21 December 2026, puts them back. The release notes call it &quot;a…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T08:41:59.000Z">08:41 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://dev.to/ezsender/nyuseureteo-peulraespomdaeryangmeil-balsong-eobceyi-daeryangmeil-balsong-bangbeob-peulraespomsmtpapijace-seobeoreul-bigyohago-ceos-balsongggaji-4aj1" target="_blank" rel="noopener noreferrer">뉴스레터 플랫폼·대량메일 발송 업체의 대량메일 발송 방법 — 플랫폼·SMTP·API·자체 서버를 비교하고 첫 발송까지<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">대량메일 발송 방법을 검색하는 사람은 대개 두 경우입니다. 첫 캠페인을 앞두고 &quot;어디서부터 시작해야 하지&quot; 막막한 경우, 그리고 지금 쓰는 방식(엑셀·메일 계정·외부 도구)이 다음 달 발송량을 못 버틸 것 같아 다른 방법을 찾는 경우입니다. 대량메일 발송 방법은 크게 세 갈래로 갈립니다. 웹 화면에서 보내는 플랫폼(SaaS), 내 서비스에서 호출하는 SMTP·API 연동, 그리고 자체 서버 직접 운영 입니다. 뉴스레터 플랫폼이나 대량메일 발송 업체를 고를…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T08:41:53.000Z">08:41 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://martinfowler.com/fragments/2026-12-21.html" target="_blank" rel="noopener noreferrer">Martin Fowler's Take on Coding in the Age of AI Agents<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T07:52:25.000Z">07:52 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now" target="_blank" rel="noopener noreferrer">The new programming languages are telling you what your job is now<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T07:52:14.000Z">07:52 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is…</p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T07:19:00.000Z">07:19 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c" target="_blank" rel="noopener noreferrer">OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T07:01:01.000Z">07:01 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/" target="_blank" rel="noopener noreferrer">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.</p>
+        <p class="story-meta"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-24T06:29:15.000Z">06:29 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales" target="_blank" rel="noopener noreferrer">India’s EV companies are exploring revenue streams beyond vehicle sales<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">From software subscriptions and battery financing to charging and maintenance, EV makers are trying various ways to monetise their growing customer base. As the market expands and competition intensifies, can companies make money from the vehicles they…</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T05:46:39.000Z">05:46 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/" target="_blank" rel="noopener noreferrer">Did OpenAI just ban Codex from composing music through code?<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Hacker News</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T05:23:39.000Z">05:23 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://thenewstack.io/rust-beats-cuda-gpus/" target="_blank" rel="noopener noreferrer">Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New…</p>
+        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T22:25:48.000Z">23 Dec · 22:25 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331" target="_blank" rel="noopener noreferrer">Developers share 3 ways to keep your AI agents from going rogue<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-23T22:18:13.000Z">23 Dec · 22:18 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck…</p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-23T22:00:00.000Z">23 Dec · 22:00 UTC</time></p>
+      </li>
+      </ol>
+    </section>
+    <section class="desk" id="testing">
+      <h2 class="desk-title"><span>Testing</span><span class="count">12</span></h2>
+      <ol class="stories">
+      <li class="story">
+        <h3 class="story-title"><a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/" target="_blank" rel="noopener noreferrer">Secret scanning adds CrowdStrike and GoDaddy detectors<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.</p>
+        <p class="story-meta"><span class="wire">GitHub Changelog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-23T18:35:45.000Z">23 Dec · 18:35 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Tech Life<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A fictional scenario tests international experts on how to handle an AI emergency.</p>
+        <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T22:30:00.000Z">22 Dec · 22:30 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.softwaretestingmagazine.com/knowledge/testing-dynamic-data-in-web-applications/" target="_blank" rel="noopener noreferrer">Testing Dynamic Data in Web Applications: Validation, Updates, and Data Consistency<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Today’s web applications don’t rely on static information only. For example, product inventory, pricing systems, dashboards, and third-party APIs all need to constantly retrieve, process, and display data that also changes all the time. And while dynamic…</p>
+        <p class="story-meta"><span class="wire">Software Testing Magazine</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T20:40:35.000Z">22 Dec · 20:40 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" target="_blank" rel="noopener noreferrer">SpaceX recovered Starship and its booster together for the first time<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-22T20:30:12.000Z">22 Dec · 20:30 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/" target="_blank" rel="noopener noreferrer">Secret scanning adds a detector for Confluent<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.</p>
+        <p class="story-meta"><span class="wire">GitHub Changelog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-22T17:07:53.000Z">22 Dec · 17:07 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://testguild.com/podcast/a617-dave/" target="_blank" rel="noopener noreferrer">Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing […]</p>
+        <p class="story-meta"><span class="wire">TestGuild</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-22T16:01:57.000Z">22 Dec · 16:01 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.softwaretestingmagazine.com/knowledge/how-ai-is-changing-software-testing-and-what-qa-teams-should-automate-first/" target="_blank" rel="noopener noreferrer">How AI Is Changing Software Testing and What QA Teams Should Automate First<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Software testing has always been a balancing act. QA teams need to cover more features, more devices, and more integrations, often with the same people and tighter release schedules. For years, test automation promised relief, but writing and maintaining…</p>
+        <p class="story-meta"><span class="wire">Software Testing Magazine</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T15:10:34.000Z">22 Dec · 15:10 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029" target="_blank" rel="noopener noreferrer">Why and how &lt;span data-lab-italic_desktop=&quot;italic&quot; class=&quot;italic m-italic&quot;&gt;The Register&lt;/span&gt; created new hardware benchmarks to test CPUs, laptops, and workstations for the AI ag<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Meet Rambler Bench</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T15:00:00.000Z">22 Dec · 15:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/" target="_blank" rel="noopener noreferrer">So Your Agent Is Testing Its Own Assumptions<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Stack Overflow Blog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-21T17:17:53.000Z">21 Dec · 17:17 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.softwaretestingmagazine.com/knowledge/same-test-charter-three-rival-apps-a-practical-guide-to-competitive-qa/" target="_blank" rel="noopener noreferrer">Same Test Charter, Three Rival Apps: A Practical Guide to Competitive QA<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Your app can pass every test in the plan and still lose to the one next to it in the store. People don’t judge an app alone. They open three in a row and keep the one that makes them wait less. Competitive QA turns that habit into a method: one short…</p>
+        <p class="story-meta"><span class="wire">Software Testing Magazine</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-21T16:37:43.000Z">21 Dec · 16:37 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.softwaretestingmagazine.com/knowledge/regression-testing-for-policy-administration-software-three-changes-that-can-break-a-renewal/" target="_blank" rel="noopener noreferrer">Regression Testing for Policy Administration Software: Three Changes That Can Break a Renewal<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A coffee roaster raises the insurance limit on its stock from $50,000 to $80,000. The broker opens the July renewal and sees a price of $341. The tester expects $434. Which figure belongs on the screen? If the broker opened the offer saved on June 20, $341…</p>
+        <p class="story-meta"><span class="wire">Software Testing Magazine</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-21T12:42:28.000Z">21 Dec · 12:42 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387" target="_blank" rel="noopener noreferrer">OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together</p>
+        <p class="story-meta"><span class="wire">The Register Security</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-17T21:06:00.000Z">17 Dec · 21:06 UTC</time></p>
+      </li>
+      </ol>
+    </section>
+    <section class="desk" id="devops">
+      <h2 class="desk-title"><span>DevOps</span><span class="count">12</span></h2>
+      <ol class="stories">
+      <li class="story">
+        <h3 class="story-title"><a href="https://thenewstack.io/agentic-ai-sre-resilience/" target="_blank" rel="noopener noreferrer">Agentic AI resilience requires more than automating SRE firefighting<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack.</p>
+        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T15:00:00.000Z">23 Dec · 15:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">HashiCorp Suspends HCP Terraform After CI Credential Theft<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases…</p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-23T09:00:00.000Z">23 Dec · 09:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/" target="_blank" rel="noopener noreferrer">Public monitoring adds alerts for generic patterns<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">In your enterprise’s &quot;Public monitoring&quot; view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on…</p>
+        <p class="story-meta"><span class="wire">GitHub Changelog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-22T17:03:34.000Z">22 Dec · 17:03 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/" target="_blank" rel="noopener noreferrer">Building for scale: why treasury infrastructure matters as startups grow<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Sifted</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T14:28:47.000Z">22 Dec · 14:28 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108" target="_blank" rel="noopener noreferrer">Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-22T11:26:00.000Z">22 Dec · 11:26 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/" target="_blank" rel="noopener noreferrer">Why local AI tools must earn the trust of newsrooms<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.</p>
+        <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-12-22T10:00:00.000Z">22 Dec · 10:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://thenewstack.io/openrouter-canary-tokens-zdr/" target="_blank" rel="noopener noreferrer">Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">OpenRouter has revealed that it’s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to…</p>
+        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-22T08:00:56.000Z">22 Dec · 08:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/" target="_blank" rel="noopener noreferrer">Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.</p>
+        <p class="story-meta"><span class="wire">Docker Blog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-21T20:43:27.000Z">21 Dec · 20:43 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://sdtimes.com/agentic-ai/coderabbit-acquires-cardinal-to-bring-observability-to-autonomous-software-delivery/" target="_blank" rel="noopener noreferrer">CodeRabbit acquires Cardinal to bring observability to autonomous software delivery<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">SAN FRANCISCO — CodeRabbit, the governance and control layer for agentic software development, today announced that it has acquired Cardinal, which former Netflix engineers founded to rebuild observability for AI. CodeRabbit will integrate Cardinal’s…</p>
+        <p class="story-meta"><span class="wire">SD Times</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-21T19:27:06.000Z">21 Dec · 19:27 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption" target="_blank" rel="noopener noreferrer">Hackers Hit 2 Polish Energy Companies, Cause Disruption<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.</p>
+        <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-18T21:36:22.000Z">18 Dec · 21:36 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://sdtimes.com/devops/the-devops-skills-ai-cant-touch-and-the-ones-it-already-has/" target="_blank" rel="noopener noreferrer">The DevOps skills AI can’t touch (and the ones it already has)<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A new analysis of 182,485 DevOps Engineer job postings from April-June 2026, compared to the same quarter a year earlier, finds AI is not shrinking the DevOps role but splitting it: routine, scriptable skills like Puppet, Ansible, and legacy CI/CD tooling…</p>
+        <p class="story-meta"><span class="wire">SD Times</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-18T17:45:55.000Z">18 Dec · 17:45 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/" target="_blank" rel="noopener noreferrer">What we shipped on Docker Hub in 2026<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026…</p>
+        <p class="story-meta"><span class="wire">Docker Blog</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-18T17:00:00.000Z">18 Dec · 17:00 UTC</time></p>
+      </li>
+      </ol>
+    </section>
+    <section class="desk" id="devsecops">
+      <h2 class="desk-title"><span>DevSecOps</span><span class="count">11</span></h2>
+      <ol class="stories">
+      <li class="story">
+        <h3 class="story-title"><a href="https://dev.to/botticellibots/internet-outages-report-from-torglink-project-12242026-1b3i" target="_blank" rel="noopener noreferrer">Internet outages report from TorgLink project: 12/24/2026<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Internet Disruption Digest — 17–24 December 2026 The week brought no single global blackout. Instead, connectivity failed at several different supplies, a severed fibre route, mobile-network equipment, regional data restrictions and a cyberattack. The…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T08:41:51.000Z">08:41 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/" target="_blank" rel="noopener noreferrer">Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T06:02:22.000Z">06:02 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks" target="_blank" rel="noopener noreferrer">Carnegie Mellon, Duke Face AI-Assisted Cyberattacks<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.</p>
+        <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T20:00:16.000Z">23 Dec · 20:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" target="_blank" rel="noopener noreferrer">Palo Alto Networks to acquire Terra Security to tackle AI security threats<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T18:12:10.000Z">23 Dec · 18:12 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://thenewstack.io/metr-anthropic-agent-monitoring/" target="_blank" rel="noopener noreferrer">Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security…</p>
+        <p class="story-meta"><span class="wire">The New Stack</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T18:11:58.000Z">23 Dec · 18:11 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza" target="_blank" rel="noopener noreferrer">'SyncPress' Campaign Kicks Off WordPress Attackapalooza<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</p>
+        <p class="story-meta"><span class="wire">Dark Reading</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T17:05:31.000Z">23 Dec · 17:05 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener noreferrer">Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T16:43:29.000Z">23 Dec · 16:43 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Anthropic's internal AI agents could cheat safety controls, report says<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future &quot;catastrophic&quot; AI risks.</p>
+        <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-23T12:36:17.000Z">23 Dec · 12:36 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/" target="_blank" rel="noopener noreferrer">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.</p>
+        <p class="story-meta"><span class="wire">SecurityWeek</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T11:49:58.000Z">23 Dec · 11:49 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener noreferrer">Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign…</p>
+        <p class="story-meta"><span class="wire">InfoQ</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-23T11:00:00.000Z">23 Dec · 11:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666" target="_blank" rel="noopener noreferrer">Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The next in our series of festive database solutions for Christmas present delivery</p>
+        <p class="story-meta"><span class="wire">The Register</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-23T10:35:00.000Z">23 Dec · 10:35 UTC</time></p>
+      </li>
+      </ol>
+    </section>
+    <section class="desk" id="etc">
+      <h2 class="desk-title"><span>Etc</span><span class="count">12</span></h2>
+      <ol class="stories">
+      <li class="story">
+        <h3 class="story-title"><a href="https://dev.to/dot_phil/turning-a-list-of-eu-websites-into-legal-names-and-vies-checked-vat-ids-286k" target="_blank" rel="noopener noreferrer">Turning a list of EU websites into legal names and VIES-checked VAT IDs<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">This morning I ran ten inputs through EU Company Resolver, an Apify actor I built. Five came back with a legal name and a VAT ID that VIES called valid. One site gave no company data, three were unreachable, and one input wasn't a domain at all. One of the…</p>
+        <p class="story-meta"><span class="wire">DEV Community</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T08:41:55.000Z">08:41 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026" target="_blank" rel="noopener noreferrer">Startup news and updates: daily roundup (December 24, 2026)<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T08:12:55.000Z">08:12 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/12/shoffr-faces-co-founder-dispute-amid-cab-service-suspension" target="_blank" rel="noopener noreferrer">Shoffr faces co-founder dispute amid cab service suspension<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">NCLT has directed Shoffr’s respondents to maintain the existing shareholding pattern in a case filed by co-founder Pranath Sisodiya, with arguments scheduled for January 2027.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T06:40:13.000Z">06:40 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/" target="_blank" rel="noopener noreferrer">[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Update | December 24, 2026, 11:00 IST Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T06:15:24.000Z">06:15 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/" target="_blank" rel="noopener noreferrer">Accel-Backed Scripbox Files IPO Papers Via Confidential Route<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T06:03:19.000Z">06:03 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/" target="_blank" rel="noopener noreferrer">10 South African fintechs to watch in 2027<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">From buy-now-pay-later and cross-border payments to digital lending and taxi payments, these 10 South African fintechs are tackling gaps in the country's financial system as they look towards 2027.</p>
+        <p class="story-meta"><span class="wire">TechCabal</span><span class="sep">·</span><span class="region">Africa</span><span class="sep">·</span><time datetime="2026-12-24T06:00:00.000Z">06:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/" target="_blank" rel="noopener noreferrer">MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Shares of MobiKwik, Pine Labs, and Paytm fell up to 6.5% in early trade today after the Centre said yesterday…</p>
+        <p class="story-meta"><span class="wire">Inc42</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T05:21:55.000Z">05:21 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round" target="_blank" rel="noopener noreferrer">Atomberg Innovation raises Rs 81.99 Cr in Series A funding round<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">The round was led by Mirae Asset Venture Investments (India) and Jungle Ventures, with participation from Aar EM Ventures and Inflexor Ventures.</p>
+        <p class="story-meta"><span class="wire">YourStory</span><span class="sep">·</span><span class="region">Asia</span><span class="sep">·</span><time datetime="2026-12-24T04:31:48.000Z">04:31 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp" target="_blank" rel="noopener noreferrer">Expedition debrief: Anthropic partner basecamp<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        
+        <p class="story-meta"><span class="wire">Thoughtworks</span><span class="sep">·</span><span class="region">Global</span><span class="sep">·</span><time datetime="2026-12-24T00:00:00.000Z">00:00 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Musk's SpaceX says it restricted Starlink in Ukraine over drone use<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">In a statement, the company justified its decision by claiming Ukraine had engaged in &quot;extensive&quot; unauthorised drone activity.</p>
+        <p class="story-meta"><span class="wire">BBC Technology</span><span class="sep">·</span><span class="region">Europe</span><span class="sep">·</span><time datetime="2026-12-23T23:54:02.000Z">23 Dec · 23:54 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/" target="_blank" rel="noopener noreferrer">In Memoriam: Clint Eastwood<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.</p>
+        <p class="story-meta"><span class="wire">Ars Technica</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T23:10:59.000Z">23 Dec · 23:10 UTC</time></p>
+      </li>
+      <li class="story">
+        <h3 class="story-title"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener noreferrer">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’<svg class="link-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.1 8.9 8.9 3.1"/><path d="M4.6 3.1h4.3v4.3"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+        <p class="story-dek">&quot;Models are now smarter than people in some important ways,&quot; Altman wrote in a post on X.</p>
+        <p class="story-meta"><span class="wire">TechCrunch</span><span class="sep">·</span><span class="region">North America</span><span class="sep">·</span><time datetime="2026-12-23T22:19:38.000Z">23 Dec · 22:19 UTC</time></p>
+      </li>
+      </ol>
+    </section>
+  </div>
+</main>
+
+<footer class="colophon">
+  <section class="back-issues">
+    <h2>Back Issues</h2>
+    <p class="back-issues-note">Every edition since 1 November 2026.</p>
+    <div class="issue-picker">
+      <label class="issue-label" for="issue-date">Read an issue</label>
+      <input type="date" id="issue-date" min="2026-11-01" max="2026-12-24" value="2026-12-24" data-issue-template="{date}.html" data-issue-dates="2026-11-01,2026-11-02,2026-11-03,2026-11-04,2026-11-05,2026-11-06,2026-11-07,2026-11-08,2026-11-09,2026-11-10,2026-11-11,2026-11-12,2026-11-13,2026-11-14,2026-11-15,2026-11-16,2026-11-17,2026-11-18,2026-11-19,2026-11-20,2026-11-21,2026-11-22,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-27,2026-11-28,2026-11-29,2026-11-30,2026-12-01,2026-12-02,2026-12-03,2026-12-04,2026-12-05,2026-12-06,2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11,2026-12-12,2026-12-13,2026-12-14,2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23,2026-12-24">
+      <span class="issue-hint" id="issue-hint" role="status" aria-live="polite"></span>
+    </div>
+    <script>
+      (function () {
+        var picker = document.getElementById('issue-date');
+        var hint = document.getElementById('issue-hint');
+        if (!picker || !hint) return;
+        var available = new Set(picker.dataset.issueDates.split(','));
+        picker.addEventListener('change', function () {
+          var value = picker.value;
+          if (!value) return;
+          if (!available.has(value)) {
+            var when = new Date(value + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+            hint.textContent = 'No edition on ' + when + '.';
+            return;
+          }
+          hint.textContent = '';
+          window.location.href = picker.dataset.issueTemplate.replace('{date}', value);
+        });
+      })();
+    </script>
+  </section>
+  <div class="imprint">
+    <p class="imprint-mark">The Tech Express</p>
+    <p>Compiled automatically from 40 public RSS wires on Thursday, 24 December 2026. Headlines and excerpts belong to their publishers and link back to the original reporting.</p>
+    <p class="small">39/40 wires answered the phone. 3767 items received, 60 went to press.</p>
+  </div>
+</footer>
+</body>
+</html>
