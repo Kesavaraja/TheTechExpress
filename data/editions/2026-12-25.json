@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:26:07.505Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 39,
+    "fetched": 3767,
+    "published": 60,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403"
+    ]
+  },
+  "lead": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "summary": "",
+    "publishedAt": "2027-02-09T16:00:00.000Z",
+    "source": "Dark Reading",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Callbacks to async/await kept the same errors; the reads were what changed",
+          "url": "https://dev.to/shipstackai/callbacks-to-asyncawait-kept-the-same-errors-the-reads-were-what-changed-2917",
+          "summary": "The Ship Stack Short runs a callback version and an async/await version of the same Node.js file reader on valid JSON, broken JSON and a missing file. All three matched. The thing that actually changed is that the new version starts its reads together. I…",
+          "publishedAt": "2026-12-25T02:19:29.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Measure Your Coding Agent's Cost per Task: Multi-Agent Setups and Messy Code",
+          "url": "https://dev.to/backendautomationlab/measure-your-coding-agents-cost-per-task-multi-agent-setups-and-messy-code-1204",
+          "summary": "Two measurements from December 2026 point at the same operating habit: measure cost per task on your own task set before you scale an agent setup or blame the model. What was measured Microsoft Research's Agensh 1.5 reported, on five tasks, that a 16-agent…",
+          "publishedAt": "2026-12-25T02:19:19.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Meet ActiveAdmin for Rust – A powerful administration framework for Loco.rs",
+          "url": "https://dev.to/tungnt1203/meet-activeadmin-for-rust-a-powerful-administration-framework-for-locors-28jh",
+          "summary": "Building an admin panel shouldn't mean spending countless hours writing repetitive frontend code. That's the idea behind ActiveAdmin, an administration framework designed for Rust applications built with Loco.rs. Inspired by the productivity of established…",
+          "publishedAt": "2026-12-25T02:18:14.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+          "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+          "publishedAt": "2026-12-24T21:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+          "url": "https://github.com/margelo/nitro-ui",
+          "summary": "",
+          "publishedAt": "2026-12-24T18:29:22.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously…",
+          "publishedAt": "2026-12-24T18:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The App Store and the end of software scarcity",
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+          "summary": "",
+          "publishedAt": "2026-12-24T17:56:56.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+          "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+          "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+          "publishedAt": "2026-12-24T16:20:18.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of…",
+          "publishedAt": "2026-12-24T15:30:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Will Instant Househelp Get Its House In Order In 2027?",
+          "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+          "summary": "India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve…",
+          "publishedAt": "2026-12-24T14:48:07.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Credit score and phone could shape car insurance price at Acko",
+          "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+          "summary": "Acko's draft IPO papers show that it prices motor insurance using not only vehicle details but also credit history, app usage, traffic fines and even how price-sensitive a customer is.",
+          "publishedAt": "2026-12-24T13:19:31.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+          "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+          "publishedAt": "2026-12-24T19:24:22.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+          "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring…",
+          "publishedAt": "2026-12-24T11:42:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry…",
+          "publishedAt": "2026-12-24T10:50:37.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing Life Cycle: Six Phases for Reliable QA Processes",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/software-testing-life-cycle-six-phases-for-reliable-qa-processes/",
+          "summary": "A routine release can turn into an expensive outage with a combination of unclear requirements, undocumented exit criteria, and unstable test environments. The CISQ 2022 report found poor software quality cost the U.S. economy $2.41 trillion. A…",
+          "publishedAt": "2026-12-24T10:41:01.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-23T18:35:45.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+          "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+          "publishedAt": "2026-12-22T22:30:00.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Testing Dynamic Data in Web Applications: Validation, Updates, and Data Consistency",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/testing-dynamic-data-in-web-applications/",
+          "summary": "Today’s web applications don’t rely on static information only. For example, product inventory, pricing systems, dashboards, and third-party APIs all need to constantly retrieve, process, and display data that also changes all the time. And while dynamic…",
+          "publishedAt": "2026-12-22T20:40:35.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "publishedAt": "2026-12-22T20:30:12.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds a detector for Confluent",
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-22T17:07:53.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+          "url": "https://testguild.com/podcast/a617-dave/",
+          "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing […]",
+          "publishedAt": "2026-12-22T16:01:57.000Z",
+          "source": "TestGuild",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "How AI Is Changing Software Testing and What QA Teams Should Automate First",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/how-ai-is-changing-software-testing-and-what-qa-teams-should-automate-first/",
+          "summary": "Software testing has always been a balancing act. QA teams need to cover more features, more devices, and more integrations, often with the same people and tighter release schedules. For years, test automation promised relief, but writing and maintaining…",
+          "publishedAt": "2026-12-22T15:10:34.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "So Your Agent Is Testing Its Own Assumptions",
+          "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+          "summary": "",
+          "publishedAt": "2026-12-21T17:17:53.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+          "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+          "publishedAt": "2026-12-24T12:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+          "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+          "summary": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
+          "publishedAt": "2026-12-23T16:04:14.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Agentic AI resilience requires more than automating SRE firefighting",
+          "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+          "summary": "Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack.",
+          "publishedAt": "2026-12-23T15:00:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+          "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases…",
+          "publishedAt": "2026-12-23T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Public monitoring adds alerts for generic patterns",
+          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+          "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on…",
+          "publishedAt": "2026-12-22T17:03:34.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Building for scale: why treasury infrastructure matters as startups grow",
+          "url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/",
+          "summary": "",
+          "publishedAt": "2026-12-22T14:28:47.000Z",
+          "source": "Sifted",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Why local AI tools must earn the trust of newsrooms",
+          "url": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+          "summary": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+          "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+          "summary": "OpenRouter has revealed that it’s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to…",
+          "publishedAt": "2026-12-22T08:00:56.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+          "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+          "summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.",
+          "publishedAt": "2026-12-21T20:43:27.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "CodeRabbit acquires Cardinal to bring observability to autonomous software delivery",
+          "url": "https://sdtimes.com/agentic-ai/coderabbit-acquires-cardinal-to-bring-observability-to-autonomous-software-delivery/",
+          "summary": "SAN FRANCISCO — CodeRabbit, the governance and control layer for agentic software development, today announced that it has acquired Cardinal, which former Netflix engineers founded to rebuild observability for AI. CodeRabbit will integrate Cardinal’s…",
+          "publishedAt": "2026-12-21T19:27:06.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+          "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+          "publishedAt": "2026-12-18T21:36:22.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "The DevOps skills AI can’t touch (and the ones it already has)",
+          "url": "https://sdtimes.com/devops/the-devops-skills-ai-cant-touch-and-the-ones-it-already-has/",
+          "summary": "A new analysis of 182,485 DevOps Engineer job postings from April-June 2026, compared to the same quarter a year earlier, finds AI is not shrinking the DevOps role but splitting it: routine, scriptable skills like Puppet, Ansible, and legacy CI/CD tooling…",
+          "publishedAt": "2026-12-18T17:45:55.000Z",
+          "source": "SD Times",
+          "region": "North America",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+          "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+          "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
+          "publishedAt": "2026-12-25T01:17:38.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "summary": "",
+          "publishedAt": "2026-12-24T19:48:05.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "summary": "",
+          "publishedAt": "2026-12-24T17:05:01.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+          "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+          "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+          "publishedAt": "2026-12-24T14:30:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+          "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+          "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+          "publishedAt": "2026-12-24T14:00:33.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+          "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+          "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain…",
+          "publishedAt": "2026-12-24T13:46:56.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing…",
+          "publishedAt": "2026-12-24T12:34:55.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+          "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+          "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-24T12:34:14.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+          "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+          "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-24T12:25:47.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+          "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-24T12:19:04.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+          "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+          "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-24T08:59:53.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "Full Cone, Restricted, Symmetric: Which NAT Type Survives a Proxy?",
+          "url": "https://dev.to/socks5ip/full-cone-restricted-symmetric-which-nat-type-survives-a-proxy-1hkf",
+          "summary": "Two machines behind NAT cannot reach each other, and a faster line will not help: the blocker is the mapping between them and the platform. A proxy changes who owns that mapping table, not whether one exists. NAT type is two policies, not one score People…",
+          "publishedAt": "2026-12-25T02:19:19.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+          "url": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
+          "summary": "The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder and former NDTV Commerce…",
+          "publishedAt": "2026-12-25T02:07:17.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Flightradar24, but for Indian trains; Bringing men into the family planning conversation",
+          "url": "https://yourstory.com/2026/12/flightradar24-but-for-indian-trains-bringing-men-into-the-family-planning-conversation",
+          "summary": "Launched on December 17, TrainRadar covers 12,411 train services and 8,414 railway stations across India at launch.",
+          "publishedAt": "2026-12-25T02:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+          "url": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+          "summary": "India’s next phase of export growth must go beyond manufacturing and sourcing to building globally recognised consumer brands. Ecommerce, policy support and stronger industry collaboration can help Indian businesses make that transition.",
+          "publishedAt": "2026-12-25T01:40:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "publishedAt": "2026-12-24T22:32:42.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+          "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+          "summary": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New…",
+          "publishedAt": "2026-12-24T20:17:09.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Dutch court bans Meta 'pervert glasses'",
+          "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+          "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+          "publishedAt": "2026-12-24T19:46:48.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot…",
+          "publishedAt": "2026-12-24T19:35:18.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+          "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+          "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a…",
+          "publishedAt": "2026-12-24T19:09:02.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "publishedAt": "2026-12-24T18:44:38.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+          "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+          "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
+          "publishedAt": "2026-12-24T18:28:16.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "Apply mitigations now for this unpatched Windows SMB bug",
+          "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+          "summary": "Publicly disclosed, but no known exploitation - yet",
+          "publishedAt": "2026-12-24T16:48:25.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
