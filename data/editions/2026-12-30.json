@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T06:01:17.339Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 38,
+    "fetched": 3667,
+    "published": 54,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "Middle East",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403",
+      "Contxto: HTTP 525"
+    ]
+  },
+  "lead": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "summary": "",
+    "publishedAt": "2027-02-09T16:00:00.000Z",
+    "source": "Dark Reading",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "Search API for AI Agents: srezai vs Alternatives",
+          "url": "https://dev.to/srezai_ru/search-api-for-ai-agents-srezai-vs-alternatives-1l6p",
+          "summary": "A search API for AI agents is a programmatic interface that retrieves real-time web data to ground LLM responses, reducing hallucinations. When choosing between providers like srezai, Brave, or SerpAPI, prioritize latency under 2 seconds, citation…",
+          "publishedAt": "2026-12-30T06:00:33.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Why Your Laravel throttle:10,1 Route Returns 429 on Request #4 (And How We Fixed 240+ Routes)",
+          "url": "https://dev.to/aydn_acar/why-your-laravel-throttle101-route-returns-429-on-request-4-and-how-we-fixed-240-routes-2ahb",
+          "summary": "If you put ->middleware('throttle:10,1') on a sensitive Laravel endpoint and ->middleware('throttle:60,1') on a dashboard or catalog endpoint, you probably assume each route gets its own bucket. It doesn't. In a large production Laravel app, a user can hit…",
+          "publishedAt": "2026-12-30T06:00:31.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "publishedAt": "2026-12-30T03:43:45.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Google cries thief as attacker steals code from two AI models",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+          "summary": "The FBI is reportedly on the case",
+          "publishedAt": "2026-12-29T23:24:30.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+          "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+          "summary": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request The post A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called appeared first on The New…",
+          "publishedAt": "2026-12-29T22:55:45.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "QCon AI New York 2026: The Future of the Engineering Org",
+          "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+          "publishedAt": "2026-12-29T18:06:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+          "url": "https://thenewstack.io/opencode-code-mode-api/",
+          "summary": "Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack.",
+          "publishedAt": "2026-12-29T17:26:10.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "summary": "",
+          "publishedAt": "2026-12-29T17:06:32.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+          "url": "https://thenewstack.io/claude-opus-vs-fable/",
+          "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack.",
+          "publishedAt": "2026-12-29T16:30:00.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how…",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "source": "GitHub Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "The next wave of software innovation will come from removing layers",
+          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+          "summary": "",
+          "publishedAt": "2026-12-29T15:33:56.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "The results of the 2026 Developer Survey are here!",
+          "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+          "summary": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.",
+          "publishedAt": "2026-12-29T15:00:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+          "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
+          "publishedAt": "2026-12-28T12:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+          "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+          "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+          "publishedAt": "2026-12-27T14:28:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds Anthropic and Baseten detectors",
+          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-26T20:43:11.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+          "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+          "publishedAt": "2026-12-24T19:24:22.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing Life Cycle: Six Phases for Reliable QA Processes",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/software-testing-life-cycle-six-phases-for-reliable-qa-processes/",
+          "summary": "A routine release can turn into an expensive outage with a combination of unclear requirements, undocumented exit criteria, and unstable test environments. The CISQ 2022 report found poor software quality cost the U.S. economy $2.41 trillion. A…",
+          "publishedAt": "2026-12-24T10:41:01.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-23T18:35:45.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Ansible Galaxy ถูกเจาะผ่าน zero-day: 16 นาที 6 คอลเลกชัน และเหตุที่ version pinning ไม่พอ",
+          "url": "https://dev.to/sarantoon/ansible-galaxy-thuukecchaaaphaan-zero-day-16-naathii-6-khlelkchan-aelaehtuthii-version-pinning-aimph-lmm",
+          "summary": "Red Hat ปิดเว็บ Ansible Galaxy ซึ่งเป็น public registry ของ community ตั้งแต่คืนวันที่ 26 ธ.ค. 2026 หลัง Lava Security รายงานว่าพบผู้โจมตีใช้ช่องโหว่ zero-day เขียนโค้ดรันบนเซิร์ฟเวอร์ production ของ Galaxy ได้ตั้งแต่ต้นเดือน [1][2] วันที่ 28 ธ.ค. 2026 ทีม…",
+          "publishedAt": "2026-12-30T06:00:38.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Should you still roll your own AI SRE?",
+          "url": "https://thenewstack.io/diy-ai-sre-limits/",
+          "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack.",
+          "publishedAt": "2026-12-29T17:28:17.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "publishedAt": "2026-12-29T15:45:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+          "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-29T13:00:19.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+          "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental…",
+          "publishedAt": "2026-12-29T11:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+          "url": "https://yourstory.com/2026/12/insurance-infrastructure-firm-bharatsure-acquires-pet-insurance-brand-mellow-care",
+          "summary": "Mellow Care will benefit from the infrastructure and distribution reach of Bharatsure as well as its insurance expertise.",
+          "publishedAt": "2026-12-29T08:43:48.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Nigeria’s data centres form coalition before January 1 CBN deadline",
+          "url": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+          "summary": "Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localising payment data. They aim to…",
+          "publishedAt": "2026-12-28T17:51:24.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "publishedAt": "2026-12-28T15:13:05.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+          "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+          "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+          "publishedAt": "2026-12-28T11:42:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM…",
+          "publishedAt": "2026-12-26T20:19:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+          "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+          "summary": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
+          "publishedAt": "2026-12-23T16:04:14.000Z",
+          "source": "freeCodeCamp News",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Byzanlink secures $4.7 million to automate digital asset management",
+          "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
+          "summary": "UAE-based Web3 and financial infrastructure startup Byzanlink has raised $4.7 million in a seed funding round backed by MH Ventures, Moonhill Capital and Smart IT Frame, alongside strategic angel investors and family offices from the US and MENA. The round…",
+          "publishedAt": "",
+          "source": "Wamda",
+          "region": "Middle East",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and…",
+          "publishedAt": "2026-12-29T23:24:45.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+          "url": "https://pentester.ca/blog/troomi",
+          "summary": "",
+          "publishedAt": "2026-12-29T19:11:52.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+          "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+          "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures,…",
+          "publishedAt": "2026-12-29T18:14:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-29T17:58:28.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+          "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+          "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+          "publishedAt": "2026-12-29T14:30:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-29T10:50:00.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-29T10:25:43.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to…",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "source": "MIT Technology Review",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "FinMin asks PSU banks to step up cyber vigilance",
+          "url": "https://yourstory.com/2026/12/finmin-asks-psu-banks-to-step-up-cyber-vigilance",
+          "summary": "The finance ministry emphasised that financial and data security of customers as top priority for banks.",
+          "publishedAt": "2026-12-29T07:09:13.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "publishedAt": "2026-12-28T22:30:28.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+          "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+          "summary": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+          "publishedAt": "2026-12-28T15:00:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "I judge browser games by their first corner now",
+          "url": "https://dev.to/markjeff/i-judge-browser-games-by-their-first-corner-now-2ebh",
+          "summary": "Keyboard players judge a racing game by the car list. I judge it by the first corner. Not the graphics. Not the speed. Just: how wide is that first turn, and how much room does it give me to be slightly wrong? Quick context, since I made the thing: Hello…",
+          "publishedAt": "2026-12-30T06:00:22.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "The five shifts that will define the future of learning in 2027",
+          "url": "https://yourstory.com/2026/12/the-five-shifts-that-will-define-the-future-of-learning-in-2027",
+          "summary": "As AI reshapes how children learn, schools must look beyond technology and rote memorisation. Five shifts in teaching, learning, AI use and assessment could shape classrooms in 2027, with reasoning and problem-solving at their core. Is this conversation…",
+          "publishedAt": "2026-12-30T05:45:26.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "India’s Defence AI And The Missing Link",
+          "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+          "summary": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may…",
+          "publishedAt": "2026-12-30T05:30:48.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+          "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+          "summary": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to…",
+          "publishedAt": "2026-12-30T04:48:25.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Even Healthcare ends OPD plan renewals, cites RBI guidelines",
+          "url": "https://yourstory.com/2026/12/even-healthcare-ends-opd-plan-renewals",
+          "summary": "Khosla Ventures-backed Even Healthcare has stopped renewing OPD insurance and Even Care plans, citing changes in RBI guidelines.",
+          "publishedAt": "2026-12-30T04:35:41.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+          "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+          "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out…",
+          "publishedAt": "2026-12-30T02:30:51.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+          "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+          "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+          "publishedAt": "2026-12-30T02:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "publishedAt": "2026-12-30T00:02:26.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "publishedAt": "2026-12-29T23:23:56.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
+          "publishedAt": "2026-12-29T22:44:41.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+          "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+          "summary": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
+          "publishedAt": "2026-12-29T21:01:49.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "url": "https://news.ycombinator.com/item?id=51109767",
+          "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like…",
+          "publishedAt": "2026-12-29T20:50:58.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
