@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T09:17:11.182Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 38,
+    "fetched": 3667,
+    "published": 55,
+    "sources": 22,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "Middle East",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403",
+      "Contxto: HTTP 525"
+    ]
+  },
+  "lead": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "summary": "",
+    "publishedAt": "2027-02-09T16:00:00.000Z",
+    "source": "Dark Reading",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "How changing a delivery slot can make a paid order look unpaid",
+          "url": "https://dev.to/fedor_sergeev/how-changing-a-delivery-slot-can-make-a-paid-order-look-unpaid-179h",
+          "summary": "I tried all six ways to interleave two edits to one order. Writing a full copy lost an edit in four runs. Updating only the changed field preserved both edits in all six. At Sergeev Agents Lab we modeled a CRM and 1C in Python. No live software or customer…",
+          "publishedAt": "2026-12-31T09:08:11.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "My 2027 Engineering Goals: Less Sprawl, Deeper Artifacts, and Actually Finishing Things",
+          "url": "https://dev.to/damisile_ayoola/my-2027-engineering-goals-less-sprawl-deeper-artifacts-and-actually-finishing-things-363p",
+          "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 If you saw the 2026 Nigerian developer checklist meme floating around in December, I scored 25 out of 30. On paper, 2026 looks like a clean upward line: two hackathon wins…",
+          "publishedAt": "2026-12-31T09:08:00.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+          "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and…",
+          "publishedAt": "2026-12-31T07:06:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Connection, community: How multi-city art exhibitions strengthen the creative economy",
+          "url": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography",
+          "summary": "In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
+          "publishedAt": "2026-12-31T07:05:23.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+          "url": "https://thenewstack.io/github-stars-ai-agents/",
+          "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack.",
+          "publishedAt": "2026-12-31T00:16:29.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+          "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+          "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack.",
+          "publishedAt": "2026-12-30T20:16:11.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+          "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+          "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram…",
+          "publishedAt": "2026-12-30T17:18:12.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+          "url": "https://thenewstack.io/no-claude-license-mitnc/",
+          "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. The post The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic appeared first on The New Stack.",
+          "publishedAt": "2026-12-30T16:42:24.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-30T16:00:00.000Z",
+          "source": "GitHub Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "6 Best Tools to Pair with Claude Code",
+          "url": "https://www.docker.com/blog/best-tools-claude-code/",
+          "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
+          "publishedAt": "2026-12-30T16:00:00.000Z",
+          "source": "Docker Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Building shared coding guidelines for AI (and people too)",
+          "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+          "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+          "publishedAt": "2026-12-30T15:00:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How is AI changing the way we build software? Essays from software engineers",
+          "url": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+          "summary": "How is AI changing the way we build software? Excerpts from six category winners of our recent essay contest, with links to 80 more by software engineers and experts",
+          "publishedAt": "2026-12-30T13:10:22.000Z",
+          "source": "The Pragmatic Engineer",
+          "region": "Europe",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "My three.js scene kept rendering after I let go of the mouse",
+          "url": "https://dev.to/logicencoder/my-threejs-scene-kept-rendering-after-i-let-go-of-the-mouse-3pjk",
+          "summary": "We have a page with a 3D space station you can turn around. It should sleep until you touch it. Someone turns the station, lets go, and the page goes quiet again. At least that was the plan. Our screenshot test kept timing out on a page built the same way…",
+          "publishedAt": "2026-12-31T09:08:19.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Article: Building a Self-Service Performance Testing Platform",
+          "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted…",
+          "publishedAt": "2026-12-31T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+          "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+          "summary": "Deepinder Goyal and Surobhi Das’s aviation startup LAT Aerospace has completed a multi-flight test campaign with a new sub-scale aircraft,…",
+          "publishedAt": "2026-12-31T07:04:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing and Quality Assurance for Military Drones: Building Reliable Unmanned Systems",
+          "url": "https://www.softwaretestingmagazine.com/news/software-testing-and-quality-assurance-for-military-drones-building-reliable-unmanned-systems/",
+          "summary": "Unmanned aerial vehicles (UAVs) have become increasingly important in modern aviation, defense, surveillance, and reconnaissance. As these systems evolve, their capabilities depend not only on hardware, sensors, and propulsion but also on the quality of…",
+          "publishedAt": "2026-12-30T15:11:10.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+          "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+          "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+          "publishedAt": "2026-12-27T14:28:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds Anthropic and Baseten detectors",
+          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-26T20:43:11.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing Life Cycle: Six Phases for Reliable QA Processes",
+          "url": "https://www.softwaretestingmagazine.com/knowledge/software-testing-life-cycle-six-phases-for-reliable-qa-processes/",
+          "summary": "A routine release can turn into an expensive outage with a combination of unclear requirements, undocumented exit criteria, and unstable test environments. The CISQ 2022 report found poor software quality cost the U.S. economy $2.41 trillion. A…",
+          "publishedAt": "2026-12-24T10:41:01.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+          "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+          "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
+          "publishedAt": "2026-12-31T09:15:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+          "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…",
+          "publishedAt": "2026-12-31T08:35:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+          "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a…",
+          "publishedAt": "2026-12-30T17:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Botswana overhauls outdated 15-year-old telecoms infrastructure rules",
+          "url": "https://techcabal.com/2026/12/30/botswana-new-infrastructure-sharing-rules/",
+          "summary": "Botswana’s revised infrastructure-sharing guidelines take effect in January 2027, requiring telecom operators to negotiate access to towers, fibre and network equipment while giving BOCRA greater powers to resolve disputes.",
+          "publishedAt": "2026-12-30T15:56:23.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "African tech founders, scientists and leaders we lost in 2026",
+          "url": "https://techcabal.com/2026/12/30/african-tech-leaders-lost-2026/",
+          "summary": "Africa’s technology story was shaped by more than its best-known founders. In 2026, the continent lost scientists, engineers, researchers and institution-builders whose work strengthened its digital infrastructure, financial systems, agricultural…",
+          "publishedAt": "2026-12-30T09:44:19.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "publishedAt": "2026-12-29T15:45:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+          "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-29T13:00:19.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+          "url": "https://yourstory.com/2026/12/insurance-infrastructure-firm-bharatsure-acquires-pet-insurance-brand-mellow-care",
+          "summary": "Mellow Care will benefit from the infrastructure and distribution reach of Bharatsure as well as its insurance expertise.",
+          "publishedAt": "2026-12-29T08:43:48.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Nigeria’s data centres form coalition before January 1 CBN deadline",
+          "url": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+          "summary": "Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localising payment data. They aim to…",
+          "publishedAt": "2026-12-28T17:51:24.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "publishedAt": "2026-12-28T15:13:05.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+          "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+          "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+          "publishedAt": "2026-12-28T11:42:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Byzanlink secures $4.7 million to automate digital asset management",
+          "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
+          "summary": "UAE-based Web3 and financial infrastructure startup Byzanlink has raised $4.7 million in a seed funding round backed by MH Ventures, Moonhill Capital and Smart IT Frame, alongside strategic angel investors and family offices from the US and MENA. The round…",
+          "publishedAt": "",
+          "source": "Wamda",
+          "region": "Middle East",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+          "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials…",
+          "publishedAt": "2026-12-31T07:07:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+          "summary": "",
+          "publishedAt": "2026-12-31T06:05:35.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Zoho hit by data breach, customer logins unaffected",
+          "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+          "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+          "publishedAt": "2026-12-31T04:00:18.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "publishedAt": "2026-12-31T01:52:39.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-30T17:34:33.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "publishedAt": "2026-12-30T17:05:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "publishedAt": "2026-12-30T15:32:19.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the…",
+          "publishedAt": "2026-12-30T14:28:47.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+          "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+          "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+          "publishedAt": "2026-12-30T14:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The year AI hacked it all",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups…",
+          "publishedAt": "2026-12-30T12:00:00.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "A use case: a report that is ready before the working day starts",
+          "url": "https://dev.to/myai_run/a-use-case-a-report-that-is-ready-before-the-working-day-starts-4all",
+          "summary": "Build a workflow that starts at 06:30 on weekdays and writes a short report. What happens when a time is missed or a run fails, and how to pause it. This post builds one workflow in myai Flow, named Morning report. At 06:30 from Monday to Friday it takes…",
+          "publishedAt": "2026-12-31T09:07:39.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules",
+          "url": "https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/",
+          "summary": "A Nigerian court has ruled that United Bank for Africa (UBA) acted unlawfully and discriminatorily by requiring blind and visually impaired customers to sign an indemnity before receiving an ATM card. Awarding ₦5 million ($3,581.66) in damages to claimant…",
+          "publishedAt": "2026-12-31T09:00:28.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        },
+        {
+          "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+          "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+          "summary": "Kolkata-based driver booking startup Drivers4Me has raised $2 Mn (around ₹18 Cr) in a pre-Series A funding round co-led by…",
+          "publishedAt": "2026-12-31T08:47:36.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+          "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-31T08:33:19.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Phishers created fake video conference to fool CEO into giving up his password",
+          "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+          "summary": "Be wary when someone asks you to download an update over Telegram",
+          "publishedAt": "2026-12-31T08:30:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
+          "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+          "summary": "Update | December 31, 2026, 12:00 IST CoinSwitch has sought clarity on the applicability of FEMA to virtual digital asset…",
+          "publishedAt": "2026-12-31T06:40:18.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "Snap to pay up to $500M in US child safety settlement",
+          "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+          "summary": "Snap Inc, the parent company of Snapchat, has agreed to pay up to $500 million to settle claims brought by US state authorities over allegations concerning the platform's impact on children and teenagers. Under the agreement announced on December 30, the…",
+          "publishedAt": "2026-12-31T05:50:05.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive, the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and…",
+          "publishedAt": "2026-12-30T22:59:07.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Cryptographic Algorithm Transitions",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "summary": "https://www.reuters.com/business/finance/after-weeks-specula...",
+          "publishedAt": "2026-12-30T22:47:32.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "How to use your Android phone one-handed: 6 settings that make it easier",
+          "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+          "summary": "Whether it’s out of convenience or necessity, using your phone one-handed is easier than ever. Here’s how to set up your device.",
+          "publishedAt": "2026-12-30T22:00:14.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+          "publishedAt": "2026-12-30T21:07:58.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "The Trump Administration doesn't have a science policy; it has four",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "summary": "The administration's approach to science is even more confused than it needs to be.",
+          "publishedAt": "2026-12-30T20:12:33.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
