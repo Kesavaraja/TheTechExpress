@@ -1,0 +1,487 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:36:12.453Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 38,
+    "fetched": 3668,
+    "published": 48,
+    "sources": 18,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "Middle East",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403",
+      "Contxto: HTTP 525"
+    ]
+  },
+  "lead": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "summary": "",
+    "publishedAt": "2027-02-09T16:00:00.000Z",
+    "source": "Dark Reading",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "I'm a 45-year-old math teacher. I lead an AI dev team instead of writing code.",
+          "url": "https://dev.to/spiritgs2002/im-a-45-year-old-math-teacher-i-lead-an-ai-dev-team-instead-of-writing-code-jja",
+          "summary": "I teach math for a living. I don't write production code myself — I lead a small AI dev team instead: I set the direction, break work into tasks, review the output, and decide what ships. That workflow has put three apps on the App Store so far: The 3 apps…",
+          "publishedAt": "2027-01-01T06:32:39.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Engineering coffee orders over GraphQL",
+          "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+          "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+          "publishedAt": "2027-01-01T05:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+          "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+          "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+          "publishedAt": "2027-01-01T03:55:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+          "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+          "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The…",
+          "publishedAt": "2026-12-31T20:54:19.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+          "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint…",
+          "publishedAt": "2026-12-31T19:52:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "publishedAt": "2026-12-31T18:30:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+          "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+          "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever” appeared first on The New Stack.",
+          "publishedAt": "2026-12-31T18:05:29.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Why demand for code is infinite: How AI creates more developer jobs",
+          "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+          "summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+          "publishedAt": "2026-12-31T15:00:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+          "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+          "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
+          "publishedAt": "2026-12-31T12:30:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+          "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably turns intents into outcomes. The best engineer in the room is a force…",
+          "publishedAt": "2026-12-31T11:53:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "2026 In 10 Charts: The Year AI Took Over Everything",
+          "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
+          "summary": "Back in 2021, an Indian startup needed little more than an app, users and a growth chart to land a…",
+          "publishedAt": "2026-12-31T11:12:02.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+          "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-31T10:11:07.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Why the UK has become the cheapest Western testing ground for African startups",
+          "url": "https://techcabal.com/2026/12/31/uk-african-startups/",
+          "summary": "For years, Delaware was the default answer for African founders deciding where to register abroad. Now the UK is slowly changing that.",
+          "publishedAt": "2026-12-31T15:41:02.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+          "publishedAt": "2026-12-31T12:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Article: Building a Self-Service Performance Testing Platform",
+          "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted…",
+          "publishedAt": "2026-12-31T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing and Quality Assurance for Military Drones: Building Reliable Unmanned Systems",
+          "url": "https://www.softwaretestingmagazine.com/news/software-testing-and-quality-assurance-for-military-drones-building-reliable-unmanned-systems/",
+          "summary": "Unmanned aerial vehicles (UAVs) have become increasingly important in modern aviation, defense, surveillance, and reconnaissance. As these systems evolve, their capabilities depend not only on hardware, sensors, and propulsion but also on the quality of…",
+          "publishedAt": "2026-12-30T15:11:10.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds Anthropic and Baseten detectors",
+          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-26T20:43:11.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+          "publishedAt": "2026-12-31T18:05:08.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Your fintech account could automatically repay your bank loan in 2027",
+          "url": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/",
+          "summary": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks.",
+          "publishedAt": "2026-12-31T11:53:55.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Kenya wants to know what makes its mobile money market hard to compete in",
+          "url": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority/",
+          "summary": "The Competition Authority of Kenya will examine bundling, switching costs, infrastructure access and whether stablecoins compete with mobile wallets.",
+          "publishedAt": "2026-12-31T11:21:11.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Should you still roll your own AI SRE?",
+          "url": "https://thenewstack.io/diy-ai-sre-limits/",
+          "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack.",
+          "publishedAt": "2026-12-29T17:28:17.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "publishedAt": "2026-12-29T15:45:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "publishedAt": "2026-12-28T15:13:05.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Byzanlink secures $4.7 million to automate digital asset management",
+          "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
+          "summary": "UAE-based Web3 and financial infrastructure startup Byzanlink has raised $4.7 million in a seed funding round backed by MH Ventures, Moonhill Capital and Smart IT Frame, alongside strategic angel investors and family offices from the US and MENA. The round…",
+          "publishedAt": "",
+          "source": "Wamda",
+          "region": "Middle East",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+          "url": "https://henrygetz.github.io/PhotoBomb3D/",
+          "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant…",
+          "publishedAt": "2027-01-01T06:00:27.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CBN gives banks till September 2027 to move transaction data home",
+          "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+          "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed…",
+          "publishedAt": "2026-12-31T22:43:32.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+          "summary": "Sorry, security teams: You've got a lot of work to do",
+          "publishedAt": "2026-12-31T17:17:01.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data…",
+          "publishedAt": "2026-12-31T16:22:24.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+          "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+          "summary": "",
+          "publishedAt": "2026-12-31T14:30:54.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+          "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+          "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+          "publishedAt": "2026-12-31T14:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack…",
+          "publishedAt": "2026-12-31T10:47:21.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-31T10:30:44.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Zoho hit by data breach, customer logins unaffected",
+          "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+          "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+          "publishedAt": "2026-12-31T04:00:18.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "publishedAt": "2026-12-31T01:52:39.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "I made a small game about working the night signals",
+          "url": "https://dev.to/plainutilitylab/i-made-a-small-game-about-working-the-night-signals-el2",
+          "summary": "Hi, I'm PlainUtilityLab. I make small music tools and, lately, small games. The second one is called Night Signals. You're the signal operator at a station after dark. Trains keep coming, and you tap the yellow switches to send each one to the platform…",
+          "publishedAt": "2027-01-01T06:33:38.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Verificación por SMS para tu agente de IA en 5 minutos con MCP",
+          "url": "https://dev.to/smsbulk_api/verificacion-por-sms-para-tu-agente-de-ia-en-5-minutos-con-mcp-2727",
+          "summary": "Verificación por SMS para tu agente de IA en 5 minutos con MCP Publicado originalmente en inglés: https://dev.to/smsbulk_api/add-phone-verification-to-your-ai-agent-in-5-minutes-with-mcp-1jh6 Si llevas un tiempo usando un agente de IA para programar…",
+          "publishedAt": "2027-01-01T06:32:14.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "How a WhatsApp Auto-Reply System Saves Local Businesses From Losing Night Enquiries",
+          "url": "https://dev.to/shakilmiahofficial/how-a-whatsapp-auto-reply-system-saves-local-businesses-from-losing-night-enquiries-574j",
+          "summary": "Many local businesses do not lose enquiries because their service is poor. They lose them because a customer messages at 10:30 pm, gets no reply, and contacts the next business on the list. A WhatsApp auto-reply system cannot replace a human conversation…",
+          "publishedAt": "2027-01-01T06:32:02.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+          "url": "https://yourstory.com/2027/01/stock-markets-begin-first-trading-session-of-2027-on-bearish-note",
+          "summary": "The 30-share BSE Sensex declined 281.76 points to 81,967.43 during early trade. The 50-share NSE Nifty dropped 108.70 points to 25,201.20.",
+          "publishedAt": "2027-01-01T06:13:08.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+          "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+          "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+          "publishedAt": "2027-01-01T04:31:56.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+          "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+          "summary": "Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI for…",
+          "publishedAt": "2027-01-01T03:30:58.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+          "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+          "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+          "publishedAt": "2027-01-01T01:30:00.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "The government squeezes in one more startup stake before 2027",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "publishedAt": "2027-01-01T00:27:13.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it…",
+          "publishedAt": "2026-12-31T22:33:02.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Open Problems in History",
+          "url": "https://historyproblems.com/about",
+          "summary": "The list is at https://historyproblems.com/",
+          "publishedAt": "2026-12-31T22:28:34.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+          "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+          "summary": "Does vinyl still sound better when the music comes from pixels?",
+          "publishedAt": "2026-12-31T19:42:50.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Etc"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "publishedAt": "2026-12-31T19:27:58.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
