@@ -1,0 +1,514 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:19:51.728Z",
+  "stats": {
+    "wires": 40,
+    "wiresOk": 38,
+    "fetched": 3668,
+    "published": 51,
+    "sources": 19,
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Global",
+      "Middle East",
+      "North America"
+    ],
+    "failures": [
+      "Tech.eu: HTTP 403",
+      "Contxto: HTTP 525"
+    ]
+  },
+  "lead": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "summary": "",
+    "publishedAt": "2027-02-09T16:00:00.000Z",
+    "source": "Dark Reading",
+    "region": "North America",
+    "desk": "DevSecOps"
+  },
+  "sections": [
+    {
+      "name": "Development",
+      "slug": "development",
+      "stories": [
+        {
+          "title": "How Streaming TTS Works Under the Hood",
+          "url": "https://dev.to/voice_developer/how-streaming-tts-works-under-the-hood-4ld5",
+          "summary": "Streaming TTS: What It Means and Why It Matters When you’re building a voice‑enabled app—think chatbots, navigation, or accessibility tools—you quickly realize that latency is everything. If the user has to wait a full second for a single sentence to be…",
+          "publishedAt": "2027-01-02T03:09:32.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "I gave myself $25 a month to win my first coding prize",
+          "url": "https://dev.to/imperiousdom/i-gave-myself-25-a-month-to-win-my-first-coding-prize-2m66",
+          "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 On January 1, I entered twenty archers in a programming competition. Six games later, I had two wins, three losses, one draw and exactly three more Elo points than I…",
+          "publishedAt": "2027-01-02T03:09:22.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "How KNMA’s art exhibitions plant new perspectives on the environment",
+          "url": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
+          "summary": "In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
+          "publishedAt": "2027-01-02T02:00:00.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "Development"
+        },
+        {
+          "title": "Outperforming Rust's HashMap with 300 Lines of C",
+          "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+          "summary": "",
+          "publishedAt": "2027-01-01T23:40:58.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+          "url": "https://www.heliosinc.ai/engineer",
+          "summary": "",
+          "publishedAt": "2027-01-01T21:00:50.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "url": "https://news.ycombinator.com/item?id=51150413",
+          "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver…",
+          "publishedAt": "2027-01-01T18:48:35.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+          "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+          "summary": "OpenAI has started to delete over six months’ worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer appeared first on The…",
+          "publishedAt": "2027-01-01T18:18:05.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+          "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+          "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+          "publishedAt": "2027-01-01T16:30:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "Development"
+        },
+        {
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+          "publishedAt": "2027-01-01T16:21:15.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Development"
+        },
+        {
+          "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+          "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+          "summary": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f... https://archive.is/msGf6",
+          "publishedAt": "2027-01-01T16:00:15.000Z",
+          "source": "Hacker News",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+          "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer…",
+          "publishedAt": "2027-01-01T08:08:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Development"
+        },
+        {
+          "title": "Engineering coffee orders over GraphQL",
+          "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+          "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+          "publishedAt": "2027-01-01T05:40:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Development"
+        }
+      ]
+    },
+    {
+      "name": "Testing",
+      "slug": "testing",
+      "stories": [
+        {
+          "title": "Why the UK has become the cheapest Western testing ground for African startups",
+          "url": "https://techcabal.com/2026/12/31/uk-african-startups/",
+          "summary": "For years, Delaware was the default answer for African founders deciding where to register abroad. Now the UK is slowly changing that.",
+          "publishedAt": "2026-12-31T15:41:02.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Testing"
+        },
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+          "publishedAt": "2026-12-31T12:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Article: Building a Self-Service Performance Testing Platform",
+          "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted…",
+          "publishedAt": "2026-12-31T09:00:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "Testing"
+        },
+        {
+          "title": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+          "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+          "summary": "Deepinder Goyal and Surobhi Das’s aviation startup LAT Aerospace has completed a multi-flight test campaign with a new sub-scale aircraft,…",
+          "publishedAt": "2026-12-31T07:04:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Testing"
+        },
+        {
+          "title": "Software Testing and Quality Assurance for Military Drones: Building Reliable Unmanned Systems",
+          "url": "https://www.softwaretestingmagazine.com/news/software-testing-and-quality-assurance-for-military-drones-building-reliable-unmanned-systems/",
+          "summary": "Unmanned aerial vehicles (UAVs) have become increasingly important in modern aviation, defense, surveillance, and reconnaissance. As these systems evolve, their capabilities depend not only on hardware, sensors, and propulsion but also on the quality of…",
+          "publishedAt": "2026-12-30T15:11:10.000Z",
+          "source": "Software Testing Magazine",
+          "region": "Europe",
+          "desk": "Testing"
+        },
+        {
+          "title": "Secret scanning adds Anthropic and Baseten detectors",
+          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+          "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+          "publishedAt": "2026-12-26T20:43:11.000Z",
+          "source": "GitHub Changelog",
+          "region": "Global",
+          "desk": "Testing"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "slug": "devops",
+      "stories": [
+        {
+          "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+          "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+          "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+          "publishedAt": "2027-01-01T09:27:22.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+          "publishedAt": "2026-12-31T18:05:08.000Z",
+          "source": "ZDNET",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Your fintech account could automatically repay your bank loan in 2027",
+          "url": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/",
+          "summary": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks.",
+          "publishedAt": "2026-12-31T11:53:55.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+          "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+          "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
+          "publishedAt": "2026-12-31T09:15:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+          "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…",
+          "publishedAt": "2026-12-31T08:35:49.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Should you still roll your own AI SRE?",
+          "url": "https://thenewstack.io/diy-ai-sre-limits/",
+          "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack.",
+          "publishedAt": "2026-12-29T17:28:17.000Z",
+          "source": "The New Stack",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "publishedAt": "2026-12-28T15:13:05.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+          "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+          "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+          "publishedAt": "2026-12-28T11:42:00.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevOps"
+        },
+        {
+          "title": "Byzanlink secures $4.7 million to automate digital asset management",
+          "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
+          "summary": "UAE-based Web3 and financial infrastructure startup Byzanlink has raised $4.7 million in a seed funding round backed by MH Ventures, Moonhill Capital and Smart IT Frame, alongside strategic angel investors and family offices from the US and MENA. The round…",
+          "publishedAt": "",
+          "source": "Wamda",
+          "region": "Middle East",
+          "desk": "DevOps"
+        }
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "slug": "devsecops",
+      "stories": [
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the…",
+          "publishedAt": "2027-01-01T21:08:31.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+          "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+          "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of…",
+          "publishedAt": "2027-01-01T08:53:46.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "CBN gives banks till September 2027 to move transaction data home",
+          "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+          "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed…",
+          "publishedAt": "2026-12-31T22:43:32.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+          "summary": "Sorry, security teams: You've got a lot of work to do",
+          "publishedAt": "2026-12-31T17:17:01.000Z",
+          "source": "The Register",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+          "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+          "summary": "",
+          "publishedAt": "2026-12-31T14:30:54.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+          "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+          "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+          "publishedAt": "2026-12-31T14:00:00.000Z",
+          "source": "Dark Reading",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack…",
+          "publishedAt": "2026-12-31T10:47:21.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek.",
+          "publishedAt": "2026-12-31T10:30:44.000Z",
+          "source": "SecurityWeek",
+          "region": "North America",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "source": "BBC Technology",
+          "region": "Europe",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+          "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials…",
+          "publishedAt": "2026-12-31T07:07:00.000Z",
+          "source": "InfoQ",
+          "region": "Global",
+          "desk": "DevSecOps"
+        },
+        {
+          "title": "Zoho hit by data breach, customer logins unaffected",
+          "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+          "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+          "publishedAt": "2026-12-31T04:00:18.000Z",
+          "source": "YourStory",
+          "region": "Asia",
+          "desk": "DevSecOps"
+        }
+      ]
+    },
+    {
+      "name": "Etc",
+      "slug": "etc",
+      "stories": [
+        {
+          "title": "We built an open-source agentic email client that summarizes, replies and automates your inbox",
+          "url": "https://dev.to/innovaly/we-built-an-open-source-agentic-email-client-that-summarizes-replies-and-automates-your-inbox-1n37",
+          "summary": "Most email apps that add AI give you a \"write this for me\" button. We wanted an assistant that could work through the inbox with us: read what came in, tell us what matters, prepare the replies and handle the repetitive parts. So at Innovaly, a small…",
+          "publishedAt": "2027-01-02T03:10:02.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Why I Built a 100% Browser-Local Chess Analyzer, Elo Calculator & OTB Clock (No Signup)",
+          "url": "https://dev.to/kanetools/why-i-built-a-100-browser-local-chess-analyzer-elo-calculator-otb-clock-no-signup-4kdc",
+          "summary": "Most chess players run into the same friction after finishing a rapid or blitz game: you just want to paste a PGN, see where the blunder happened in plain English, or check how many FIDE Elo points you gained—without hitting an account wall on move one. So…",
+          "publishedAt": "2027-01-02T03:08:38.000Z",
+          "source": "DEV Community",
+          "region": "Global",
+          "desk": "Etc"
+        },
+        {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+          "publishedAt": "2027-01-01T19:01:50.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with…",
+          "publishedAt": "2027-01-01T18:03:32.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "publishedAt": "2027-01-01T18:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
+          "url": "https://techcabal.com/2027/01/01/foreign-parents-bail-kenya-units-bank/",
+          "summary": "Foreign parent banks committed more than KES 4.3 billion ($33.1 million) to their Kenyan units in late December, pushing three small lenders toward Kenya's new KES 5 billion ($38.5 million) core capital floor as the deadline expired on December 31.",
+          "publishedAt": "2027-01-01T17:56:43.000Z",
+          "source": "TechCabal",
+          "region": "Africa",
+          "desk": "Etc"
+        },
+        {
+          "title": "Bacterial debris can reset cells' internal clocks",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+          "publishedAt": "2027-01-01T17:01:02.000Z",
+          "source": "Ars Technica",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "publishedAt": "2027-01-01T17:00:00.000Z",
+          "source": "TechCrunch",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have…",
+          "publishedAt": "2027-01-01T16:56:47.000Z",
+          "source": "The Verge",
+          "region": "North America",
+          "desk": "Etc"
+        },
+        {
+          "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+          "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+          "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+          "publishedAt": "2027-01-01T15:36:39.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+          "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+          "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+          "publishedAt": "2027-01-01T15:28:42.000Z",
+          "source": "Inc42",
+          "region": "Asia",
+          "desk": "Etc"
+        },
+        {
+          "title": "No Dumb Questions: What is an MCP server and why do I care?",
+          "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+          "summary": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP…",
+          "publishedAt": "2027-01-01T15:00:00.000Z",
+          "source": "Stack Overflow Blog",
+          "region": "Global",
+          "desk": "Etc"
+        }
+      ]
+    }
+  ]
+}
